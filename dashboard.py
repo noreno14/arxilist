@@ -15,6 +15,9 @@ WORKFLOWS = {"discovery":"Discovery","drain":"Backlog processing","validate":"PR
 
 
 def totals(catalogue, extra):
+    # The initial search-tool directory had no paper identifiers.
+    if any(isinstance(item,list) for item in catalogue["approved"].values()):
+        return None
     approved = {(n.lower(),item["paper"]) for n,item in catalogue["approved"].items()}
     approved.update((d["name"].lower(),d["paper"]) for d in extra if d["status"]=="approved")
     return dict(projects=len({n for n,p in approved}),papers=len({p for n,p in approved}),links=len(approved))
@@ -37,6 +40,8 @@ def growth():
         config = json.loads(git("show",sha+":catalogue.json"))
         extra = json.loads(git("show",sha+":decisions.json")) if "decisions.json" in paths else []
         counts = totals(config,extra)
+        if counts is None:
+            continue
         if not history or any(history[-1][k]!=v for k,v in counts.items()):
             history.append(dict(counts,sha=sha,date=date))
     return history

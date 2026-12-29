@@ -17,3 +17,6 @@ class Dashboard(unittest.TestCase):
         state=dict(repos=rows,pending={"1":[]},blocked=[1,2])
         result=backlog(config,dict(repos={}),state,decisions(config,[]))
         self.assertEqual(result,dict(pairs=1,baseline=0,inspect=1,blocked=2))
+
+    def test_pre_citation_directory(self):
+        self.assertIsNone(totals({"approved":{"lab/a":["Search","Lookup"]}},[]))
