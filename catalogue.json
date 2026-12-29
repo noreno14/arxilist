@@ -27,7 +27,273 @@
       "category": "Scientific discovery",
       "summary": "Identifies research gaps and generates candidate research ideas.",
       "paper": "2602.18920"
+    },
+    "HKUDS/AI-Trader": {
+      "category": "Agents",
+      "summary": "Benchmarks trading decisions made by language model agents.",
+      "paper": "2512.10971"
+    },
+    "HKUDS/Auto-Deep-Research": {
+      "category": "Agents",
+      "summary": "Builds a web research assistant on AutoAgent.",
+      "paper": "2502.05957"
+    },
+    "HKUDS/AutoAgent": {
+      "category": "Agents",
+      "summary": "Creates agent workflows from natural language instructions.",
+      "paper": "2502.05957"
+    },
+    "HKUDS/AutoSwarm": {
+      "category": "Agents",
+      "summary": "Automates coordination among groups of agents.",
+      "paper": "2610.33048"
+    },
+    "HKUDS/CLI-Anything": {
+      "category": "Agents",
+      "summary": "Generates command-line interfaces so agents can operate applications.",
+      "paper": "2606.03854"
+    },
+    "HKUDS/HELIX": {
+      "category": "Agents",
+      "summary": "Optimizes language models and their execution environments together.",
+      "paper": "2608.13951"
+    },
+    "HKUDS/PhoneGo": {
+      "category": "Agents",
+      "summary": "Exposes mobile app operations as commands for phone agents.",
+      "paper": "2609.35671"
+    },
+    "HKUDS/UpSkill": {
+      "category": "Agents",
+      "summary": "Uses AgentBrew to transfer skills from stronger agents.",
+      "paper": "2607.16851"
+    },
+    "HKUDS/Vibe-Trading": {
+      "category": "Agents",
+      "summary": "Provides a trading environment for AI agents.",
+      "paper": "2611.24845"
+    },
+    "HKUDS/DeepResearch-Eval": {
+      "category": "Scientific discovery",
+      "summary": "Scores research reports and checks their factual claims.",
+      "paper": "2510.07861"
+    },
+    "HKUDS/DeepTutor": {
+      "category": "Education",
+      "summary": "Guides learners through course materials with an AI tutor.",
+      "paper": "2604.26962"
+    },
+    "HKUDS/AnyGraph": {
+      "category": "Graph learning",
+      "summary": "Adapts a graph foundation model across different graph domains.",
+      "paper": "2408.10700"
+    },
+    "HKUDS/DiffGraph": {
+      "category": "Graph learning",
+      "summary": "Applies diffusion to heterogeneous graphs.",
+      "paper": "2501.02313"
+    },
+    "HKUDS/GraphAgent": {
+      "category": "Graph learning",
+      "summary": "Uses language agents to analyze graph data.",
+      "paper": "2412.17029"
+    },
+    "HKUDS/GraphEdit": {
+      "category": "Graph learning",
+      "summary": "Uses language models to revise graph connections.",
+      "paper": "2402.15183"
+    },
+    "HKUDS/GraphGPT": {
+      "category": "Graph learning",
+      "summary": "Tunes language models to follow instructions involving graphs.",
+      "paper": "2310.13023"
+    },
+    "HKUDS/HiGPT": {
+      "category": "Graph learning",
+      "summary": "Models graphs containing several types of nodes and edges.",
+      "paper": "2402.16024"
+    },
+    "HKUDS/OpenGraph": {
+      "category": "Graph learning",
+      "summary": "Pretrains graph models for transfer across datasets.",
+      "paper": "2403.01121"
+    },
+    "HKUDS/LightReasoner": {
+      "category": "Language models",
+      "summary": "Uses smaller models to select reasoning steps for training larger models.",
+      "paper": "2510.07962"
+    },
+    "HKUDS/SepLLM": {
+      "category": "Language models",
+      "summary": "Compresses earlier text segments into separator tokens for efficient attention.",
+      "paper": "2412.12094"
+    },
+    "HKUDS/ViMax": {
+      "category": "Multimedia",
+      "summary": "Coordinates agents to generate videos.",
+      "paper": "2606.07649"
+    },
+    "HKUDS/VideoAgent": {
+      "category": "Multimedia",
+      "summary": "Combines video understanding, editing and generation.",
+      "paper": "2606.23327"
+    },
+    "HKUDS/RAG-Anything": {
+      "category": "Retrieval",
+      "summary": "Retrieves evidence across text, tables and images in documents.",
+      "paper": "2510.12323"
+    },
+    "HKUDS/VideoRAG": {
+      "category": "Retrieval",
+      "summary": "Retrieves relevant segments from long videos to answer questions.",
+      "paper": "2502.01549"
+    },
+    "HKUDS/CL4ST": {
+      "category": "Spatiotemporal models",
+      "summary": "Uses contrastive learning to model patterns across time and space.",
+      "paper": "2310.17678"
+    },
+    "HKUDS/EasyST": {
+      "category": "Spatiotemporal models",
+      "summary": "Predicts signals that vary across locations and time.",
+      "paper": "2409.06748"
+    },
+    "HKUDS/FlashST": {
+      "category": "Spatiotemporal models",
+      "summary": "Adapts traffic predictors to new settings with prompt tuning.",
+      "paper": "2405.17898"
+    },
+    "HKUDS/GPT-ST": {
+      "category": "Spatiotemporal models",
+      "summary": "Pretrains graph networks on spatiotemporal data with a generative objective.",
+      "paper": "2311.04245"
+    },
+    "HKUDS/OpenCity": {
+      "category": "Spatiotemporal models",
+      "summary": "Transfers traffic prediction models across cities.",
+      "paper": "2408.10269"
+    },
+    "HKUDS/STExplainer": {
+      "category": "Spatiotemporal models",
+      "summary": "Explains predictions from spatiotemporal graph networks.",
+      "paper": "2310.17149"
+    },
+    "HKUDS/UrbanGPT": {
+      "category": "Spatiotemporal models",
+      "summary": "Uses language models to forecast urban activity.",
+      "paper": "2403.00813"
+    },
+    "HKUDS/AutoCF": {
+      "category": "Recommendation",
+      "summary": "Automates self-supervised learning for collaborative filtering.",
+      "paper": "2303.07797"
+    },
+    "HKUDS/DGNN": {
+      "category": "Recommendation",
+      "summary": "Separates different social influences on recommendations.",
+      "paper": "2303.07810"
+    },
+    "HKUDS/DSL": {
+      "category": "Recommendation",
+      "summary": "Filters noisy social links for recommendation.",
+      "paper": "2305.12685"
+    },
+    "HKUDS/DiffKG": {
+      "category": "Recommendation",
+      "summary": "Uses diffusion to refine knowledge graphs for recommendation.",
+      "paper": "2312.16890"
+    },
+    "HKUDS/DiffMM": {
+      "category": "Recommendation",
+      "summary": "Combines multiple media types with diffusion for recommendation.",
+      "paper": "2406.11781"
+    },
+    "HKUDS/EasyRec": {
+      "category": "Recommendation",
+      "summary": "Encodes recommendation data with a lightweight language model.",
+      "paper": "2408.08821"
+    },
+    "HKUDS/GTE": {
+      "category": "Recommendation",
+      "summary": "Implements a graph-based baseline for studying recommender expressiveness.",
+      "paper": "2308.11127"
+    },
+    "HKUDS/GraphAug": {
+      "category": "Recommendation",
+      "summary": "Augments interaction graphs to train recommenders.",
+      "paper": "2403.16656"
+    },
+    "HKUDS/GraphPro": {
+      "category": "Recommendation",
+      "summary": "Adapts pretrained graph recommenders with prompts.",
+      "paper": "2311.16716"
+    },
+    "HKUDS/LLMRec": {
+      "category": "Recommendation",
+      "summary": "Uses language models to augment recommendation graphs.",
+      "paper": "2311.00423"
+    },
+    "HKUDS/LightGNN": {
+      "category": "Recommendation",
+      "summary": "Simplifies graph neural networks for recommendation.",
+      "paper": "2501.03228"
+    },
+    "HKUDS/MMSSL": {
+      "category": "Recommendation",
+      "summary": "Learns from multiple media types with self-supervision.",
+      "paper": "2302.10632"
+    },
+    "HKUDS/PromptMM": {
+      "category": "Recommendation",
+      "summary": "Distills multimodal recommendation models with prompts.",
+      "paper": "2402.17188"
+    },
+    "HKUDS/RLMRec": {
+      "category": "Recommendation",
+      "summary": "Uses language models to enrich user and item representations.",
+      "paper": "2310.15950"
+    },
+    "HKUDS/RecDiff": {
+      "category": "Recommendation",
+      "summary": "Applies diffusion to social recommendation.",
+      "paper": "2406.01629"
+    },
+    "HKUDS/RecGPT": {
+      "category": "Recommendation",
+      "summary": "Models sequences of user interactions to predict the next item.",
+      "paper": "2506.06270"
+    },
+    "HKUDS/RecLM": {
+      "category": "Recommendation",
+      "summary": "Tunes language models on recommendation instructions.",
+      "paper": "2412.19302"
+    },
+    "HKUDS/SSLRec": {
+      "category": "Recommendation",
+      "summary": "Provides a framework for comparing self-supervised recommenders.",
+      "paper": "2308.05697"
+    },
+    "HKUDS/SelfGNN": {
+      "category": "Recommendation",
+      "summary": "Learns from interaction sequences with a self-supervised graph network.",
+      "paper": "2405.20878"
+    },
+    "HKUDS/SimRec": {
+      "category": "Recommendation",
+      "summary": "Performs collaborative filtering without a graph at inference time.",
+      "paper": "2303.08537"
+    },
+    "HKUDS/XRec": {
+      "category": "Recommendation",
+      "summary": "Generates natural language explanations for recommendations.",
+      "paper": "2406.02377"
     }
   },
-  "rejected": []
+  "rejected": [
+    "HKUDS/Awesome-LLM4Graph-Papers",
+    "HKUDS/Awesome-LLM4Urban-Papers",
+    "HKUDS/Awesome-SSLRec-Papers",
+    "HKUDS/Paper2Slides",
+    "HKUDS/RCL"
+  ]
 }
