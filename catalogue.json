@@ -3,18 +3,31 @@
     "HKUDS"
   ],
   "approved": {
-    "HKUDS/AI-Researcher": [
-      "Search",
-      "Falls back to arXiv for literature searches without API keys."
-    ],
-    "HKUDS/DeepInnovator": [
-      "Datasets",
-      "Downloads papers by arXiv category for research idea generation."
-    ],
-    "HKUDS/Litewrite": [
-      "Writing",
-      "Searches arXiv and imports papers into a writing workspace."
-    ]
+    "HKUDS/LightRAG": {
+      "category": "Retrieval",
+      "summary": "Uses graph indexing and two levels of retrieval for question answering.",
+      "paper": "2410.05779"
+    },
+    "HKUDS/MiniRAG": {
+      "category": "Retrieval",
+      "summary": "Combines text and entities in a graph for retrieval with small language models.",
+      "paper": "2501.06713"
+    },
+    "HKUDS/DeepCode": {
+      "category": "Coding",
+      "summary": "Turns research papers into executable implementations.",
+      "paper": "2512.07921"
+    },
+    "HKUDS/AI-Researcher": {
+      "category": "Scientific discovery",
+      "summary": "Automates research from idea generation through experiments and writing.",
+      "paper": "2505.18705"
+    },
+    "HKUDS/DeepInnovator": {
+      "category": "Scientific discovery",
+      "summary": "Identifies research gaps and generates candidate research ideas.",
+      "paper": "2602.18920"
+    }
   },
   "rejected": []
 }

@@ -1,0 +1,35 @@
+{
+  "history": [],
+  "repos": {
+    "HKUDS/AI-Researcher": {
+      "papers": [
+        "2505.18705"
+      ],
+      "sha": "474aa1cc0faea6881adf1f46166a8e0ac39bf100"
+    },
+    "HKUDS/DeepCode": {
+      "papers": [
+        "2512.07921"
+      ],
+      "sha": "4f7030821f5bf118ee977e13b41482d0fe70b68a"
+    },
+    "HKUDS/DeepInnovator": {
+      "papers": [
+        "2602.18920"
+      ],
+      "sha": "dbc3095f9748113a0b29c1ccd561523a507c8aee"
+    },
+    "HKUDS/LightRAG": {
+      "papers": [
+        "2410.05779"
+      ],
+      "sha": "a8785f259d9d3bc44d8068a5d818fe74625f6719"
+    },
+    "HKUDS/MiniRAG": {
+      "papers": [
+        "2501.06713"
+      ],
+      "sha": "d2a28eb04359e75c690536a4cb81eff542108c8b"
+    }
+  }
+}
