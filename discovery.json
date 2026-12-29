@@ -351,7 +351,19 @@
     "alokyaduvanshi14/dashboard": "1380208958",
     "ely2ba/rl-can-be-unscrambled": "1511873378",
     "shaadam/p31dyslexiadata": "1482923069",
-    "argosresearch/vtab1k-strong-baselines": "1513186633"
+    "argosresearch/vtab1k-strong-baselines": "1513186633",
+    "sorukumar/vow-parallel-collision-lean": "1514160996",
+    "wang748/test_dir": "824097380",
+    "getquoteonline/electronic-components-nsn-distributors-partsquotehub.org": "1016275535",
+    "ganeshnaik-hub/power-bi---crypto_currency_repport": "720553926",
+    "haisesasaki-mw/barcode": "1134743839",
+    "haisesasaki-mw/songtest": "1134734167",
+    "getquoteonline/fast-aerospace-military-parts-fulfillment-valleyofparts.com": "1016284599",
+    "getquoteonline/optiaero.com-nsn-aviation-electronic-parts-supplier-distributor-in-chicago-illinois-usa": "1017501982",
+    "modeldbrepository/184338": "189300323",
+    "modeldbrepository/184322": "189299943",
+    "hkuds/diffmm": "816115701",
+    "hkuds/graphpro": "725510888"
   },
   "repos": {
     "35127847": {
@@ -1857,33 +1869,155 @@
       "first": "2026-12-29",
       "papers": [],
       "remaining": 6
+    },
+    "156246276": {
+      "name": "facebookresearch/text-simplification-evaluation",
+      "created": "2018-11-05T16:14:53Z",
+      "branch": "main",
+      "push": "2023-12-14T12:42:57Z",
+      "checked": "2026-12-29",
+      "stars": 52,
+      "archived": false,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 100,
+      "cache": {
+        "README.md": {
+          "sha": "955937c912de2179b20f374b266b3d7e868aa219",
+          "evidence": {
+            "1901.10746": {
+              "path": "README.md",
+              "context": "cite: L. Martin, S. Humeau, PE. Mazaré, E. De la Clergerie, A. Bordes, B. Sagot, [*Reference-less Quality Estimation of Text Simplification Systems*](https://arxiv.org/abs/1901.10746) ## Author If you have any question, please contact the author: **Louis Martin** ([louismartin@fb.com](mailto:louismartin@fb.com)) ## License See the [LICE",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "dea8863683ea5946fd50184883c9be7a7339e821",
+      "first": "2026-12-29",
+      "papers": [
+        "1901.10746"
+      ],
+      "remaining": 0
+    },
+    "158468845": {
+      "name": "facebookresearch/nevergrad",
+      "created": "2018-11-21T00:33:17Z",
+      "branch": "main",
+      "push": "2026-12-24T14:03:34Z",
+      "checked": "2026-12-29",
+      "stars": 4251,
+      "archived": false,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 75,
+      "cache": {
+        "README.md": {
+          "sha": "57a4237c2f980cac63ba77ca4582aac93059271e",
+          "evidence": {},
+          "links": []
+        },
+        "docs/benchmarking.rst": {
+          "sha": "473d5107ef6f800d990366a91f213073af395f2d",
+          "evidence": {},
+          "links": []
+        },
+        "docs/benchmarks.rst": {
+          "sha": "4d5684ee1ce6606eb71a540ef31883dfa9d02493",
+          "evidence": {
+            "1706.03200": {
+              "path": "docs/benchmarks.rst",
+              "context": "optimum which is translated by a standard centered Gaussian; - 1 useful variable and 10 useless variables (this is a feature selection context as in `<https://arxiv.org/abs/1706.03200>`_); - the sphere function (restricted to the useful variable); We see that: - Quasirandom without scrambling is suboptimal; - Cauchy sampling helps a lot (t",
+              "version": null,
+              "rules": {}
+            },
+            "1707.08481": {
+              "path": "docs/benchmarks.rst",
+              "context": "dimension, scrambling is less necessary (consistently with theory) and LHS becomes weaker as budget increases (consistently with discrepancy results in https://arxiv.org/abs/1707.08481). The following plot was created with command: .. code-block:: bash python -m nevergrad.benchmark doe_dim4 --seed=12 --repetitions=400 --plot .. image::",
+              "version": null,
+              "rules": {}
+            },
+            "1703.03334": {
+              "path": "docs/benchmarks.rst",
+              "context": "ion of continuous variables. .. code-block:: bash python -m nevergrad.benchmark discrete --seed=12 --repetitions=10 --plot We note that `FastGA <https://arxiv.org/abs/1703.03334>`_ performs best. DoubleFastGA corresponds to a mutation rate ranging between 1/dim and (dim-1)/dim instead of 1/dim and 1/2; this is because the original rang",
+              "version": null,
+              "rules": {}
+            },
+            "1606.05551": {
+              "path": "docs/benchmarks.rst",
+              "context": "this is because the original range corresponds to a binary domain whereas we consider arbitrary domains. The simple uniform mixing of mutation rates (`<https://arxiv.org/abs/1606.05551>`_) performs well in several cases. .. image:: resources/small_discrete_r10s12_xpresults_dimension330,namehardleadingones5,useless_variables300.png .. image:",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        },
+        "docs/contributing.rst": {
+          "sha": "897151d044088ff1640fa8d9319e1cad2c1a7bfa",
+          "evidence": {},
+          "links": []
+        },
+        "docs/examples/diversity/Diversity in image generation with Nevergrad.md": {
+          "sha": "25bfe71b9b55c1a6b0723229c9dce0d923b1c270",
+          "evidence": {
+            "2310.12583": {
+              "path": "docs/examples/diversity/Diversity in image generation with Nevergrad.md",
+              "context": "sion: Enhancing Image Diversity in Text-to-Image Generation}, author={Mariia Zameshina and Olivier Teytaud and Laurent Najman}, year={2023}, eprint={2310.12583}, archivePrefix={arXiv}, primaryClass={cs.CV}, url={https://arxiv.org/abs/2310.12583}, } ```",
+              "version": null,
+              "rules": {
+                "structured": 15
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "9548e292b0e18769be33236bee5e51a9b70b05c5",
+      "first": "2026-12-29",
+      "papers": [
+        "1606.05551",
+        "1703.03334",
+        "1706.03200",
+        "1707.08481",
+        "2310.12583"
+      ],
+      "remaining": 17
+    },
+    "158744364": {
+      "name": "facebookresearch/fbooja",
+      "created": "2018-11-22T19:48:50Z",
+      "branch": "main",
+      "push": "2021-11-14T17:44:43Z",
+      "checked": "2026-12-29",
+      "stars": 12,
+      "archived": false,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "f10f97bb2ba13a5472317d870c26e42d4e34b1d2",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "445aaf93ceb82cb8d6f1c0e66256ead0867d14f1",
+      "first": "2026-12-29",
+      "papers": [],
+      "remaining": 0
     }
   },
   "links": {
-    "HKUDS/XRec.": [
-      0,
-      "arxiv:2406.02377"
-    ],
-    "HKUDS/RLMRec.": [
-      0,
-      "arxiv:2310.15950"
-    ],
-    "HKUDS/DiffMM": [
-      0,
-      "arxiv:2406.11781"
-    ],
-    "HKUDS/DiffKG.": [
-      0,
-      "arxiv:2312.16890"
-    ],
-    "HKUDS/DGNN.": [
-      0,
-      "arxiv:2303.07810"
-    ],
-    "HKUDS/GraphPro": [
-      0,
-      "arxiv:2311.16716"
-    ],
     "HKUDS/RecDiff.": [
       0,
       "arxiv:2406.01629"
@@ -1954,126 +2088,6 @@
     ]
   },
   "pending": {
-    "145613394": [
-      "facebookresearch/Non-adversarialTranslation",
-      "facebookresearch",
-      0
-    ],
-    "145619633": [
-      "facebookresearch/GloRe",
-      "facebookresearch",
-      0
-    ],
-    "148153414": [
-      "facebookresearch/SING",
-      "facebookresearch",
-      0
-    ],
-    "148542951": [
-      "facebookresearch/corefnmn",
-      "facebookresearch",
-      0
-    ],
-    "148655352": [
-      "facebookresearch/XNLI",
-      "facebookresearch",
-      0
-    ],
-    "149329703": [
-      "facebookresearch/DME",
-      "facebookresearch",
-      0
-    ],
-    "150335732": [
-      "facebookresearch/WhereDidMyOptimumGo",
-      "facebookresearch",
-      0
-    ],
-    "150338110": [
-      "facebookresearch/qmnist",
-      "facebookresearch",
-      0
-    ],
-    "150647659": [
-      "facebookresearch/deepfloat",
-      "facebookresearch",
-      0
-    ],
-    "151156413": [
-      "facebookresearch/PyTorch-BigGraph",
-      "facebookresearch",
-      0
-    ],
-    "153697606": [
-      "facebookresearch/VideoPose3D",
-      "facebookresearch",
-      0
-    ],
-    "154210636": [
-      "facebookresearch/reward-estimator-corl",
-      "facebookresearch",
-      0
-    ],
-    "154542095": [
-      "facebookresearch/maskrcnn-benchmark",
-      "facebookresearch",
-      0
-    ],
-    "154900564": [
-      "facebookresearch/fastMRI",
-      "facebookresearch",
-      0
-    ],
-    "155267421": [
-      "facebookresearch/AR-Depth",
-      "facebookresearch",
-      0
-    ],
-    "155635819": [
-      "facebookresearch/slbo",
-      "facebookresearch",
-      0
-    ],
-    "156246276": [
-      "facebookresearch/text-simplification-evaluation",
-      "facebookresearch",
-      0
-    ],
-    "158468845": [
-      "facebookresearch/nevergrad",
-      "facebookresearch",
-      0
-    ],
-    "158744364": [
-      "facebookresearch/fbooja",
-      "facebookresearch",
-      0
-    ],
-    "159743342": [
-      "facebookresearch/starcraft_defogger",
-      "facebookresearch",
-      0
-    ],
-    "160090761": [
-      "facebookresearch/foltr-es",
-      "facebookresearch",
-      0
-    ],
-    "161117994": [
-      "facebookresearch/DeepFocus",
-      "facebookresearch",
-      0
-    ],
-    "161254542": [
-      "facebookresearch/MoMi",
-      "facebookresearch",
-      0
-    ],
-    "162484235": [
-      "facebookresearch/ActivityNet-Entities",
-      "facebookresearch",
-      0
-    ],
     "162531238": [
       "facebookresearch/randsent",
       "facebookresearch",
@@ -3353,6 +3367,222 @@
       "argosresearch/vtab1k-strong-baselines",
       "arxiv:2612.45329",
       0
+    ],
+    "1514160996": [
+      "sorukumar/vow-parallel-collision-lean",
+      "2612.45388 in:readme",
+      0
+    ],
+    "824097380": [
+      "wang748/test_dir",
+      "2612.45388 in:readme",
+      0
+    ],
+    "1016275535": [
+      "getquoteonline/Electronic-Components-NSN-Distributors-Partsquotehub.org",
+      "2612.45388 in:readme",
+      0
+    ],
+    "720553926": [
+      "Ganeshnaik-hub/Power-BI---Crypto_Currency_repport",
+      "2612.45388 in:readme",
+      0
+    ],
+    "1134743839": [
+      "HaiseSasaki-MW/Barcode",
+      "2612.45386 in:readme",
+      0
+    ],
+    "1134734167": [
+      "HaiseSasaki-MW/SongTest",
+      "2612.45386 in:readme",
+      0
+    ],
+    "1016284599": [
+      "getquoteonline/Fast-Aerospace-Military-Parts-Fulfillment-Valleyofparts.com",
+      "2612.45386 in:readme",
+      0
+    ],
+    "1017501982": [
+      "getquoteonline/Optiaero.com-NSN-Aviation-Electronic-Parts-Supplier-Distributor-in-Chicago-Illinois-USA",
+      "2612.45385 in:readme",
+      0
+    ],
+    "189300323": [
+      "ModelDBRepository/184338",
+      "2612.45385 in:readme",
+      0
+    ],
+    "189299943": [
+      "ModelDBRepository/184322",
+      "2612.45385 in:readme",
+      0
+    ],
+    "816115701": [
+      "HKUDS/DiffMM",
+      "arxiv:2406.11781",
+      0
+    ],
+    "725510888": [
+      "HKUDS/GraphPro",
+      "arxiv:2311.16716",
+      0
+    ],
+    "35127847": [
+      "facebookresearch/CParser",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "54922422": [
+      "facebookresearch/pysparnn",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "58291809": [
+      "facebookresearch/darkforestGo",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "61702909": [
+      "facebookresearch/deepmask",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "63484632": [
+      "facebookresearch/fastText",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "66029808": [
+      "facebookresearch/multipathnet",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "69691737": [
+      "facebookresearch/adaptive-softmax",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "78594383": [
+      "facebookresearch/ResNeXt",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "80774092": [
+      "facebookresearch/TPRNN",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "81227005": [
+      "facebookresearch/faiss",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "84739175": [
+      "facebookresearch/fairseq-lua",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "89266735": [
+      "facebookresearch/ParlAI",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "90197765": [
+      "facebookresearch/clevr-iep",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "91736144": [
+      "facebookresearch/SentEval",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "91736182": [
+      "facebookresearch/InferSent",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "92451791": [
+      "facebookresearch/low-shot-shrink-hallucinate",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "92874033": [
+      "facebookresearch/HVVR",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "93457875": [
+      "facebookresearch/ELF",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "94235039": [
+      "facebookresearch/end-to-end-negotiator",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "95696288": [
+      "facebookresearch/StarSpace",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "96341686": [
+      "facebookresearch/clevr-dataset-gen",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "96553587": [
+      "facebookresearch/SparseConvNet",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "96581737": [
+      "facebookresearch/DrQA",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "98565575": [
+      "facebookresearch/ReAgent",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "110984017": [
+      "facebookresearch/kbc",
+      "facebookresearch",
+      0,
+      true
+    ],
+    "138831170": [
+      "facebookresearch/mmf",
+      "facebookresearch",
+      0,
+      true
     ]
   },
   "cursors": {
@@ -3360,24 +3590,6 @@
     "google-research": 2
   },
   "reverse": [
-    [
-      "2612.45388 in:readme",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
-    [
-      "2612.45386 in:readme",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
-    [
-      "2612.45385 in:readme",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
     [
       "2612.45380 in:readme",
       "2008-01-01",
@@ -3761,27 +3973,165 @@
       "2008-01-01",
       "2026-12-29",
       1
+    ],
+    [
+      "2410.05779 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2412.12094 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2412.17029 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2412.19302 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2501.02313 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2501.03228 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2501.06713 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2502.01549 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2502.05957 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2505.18705 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2506.06270 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2510.07861 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2510.07962 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2510.12323 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2512.07921 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2512.10971 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2602.18920 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2604.26962 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2606.03854 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2606.07649 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2606.23327 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2607.16851 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2608.13951 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2609.35671 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2610.33048 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "2611.24845 in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
     ]
   ],
   "search": [
-    [
-      "arxiv \"implementation of\" in:readme",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
-    [
-      "arxiv \"paper and code\" in:readme",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
-    [
-      "arxiv in:readme topic:rag",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
     [
       "arxiv in:readme topic:ai-agents",
       "2008-01-01",
@@ -3901,6 +4251,42 @@
       "2017-07-01",
       "2026-12-29",
       1
+    ],
+    [
+      "arxiv \"implementation of\" in:readme",
+      "2008-01-01",
+      "2017-06-30",
+      1
+    ],
+    [
+      "arxiv \"implementation of\" in:readme",
+      "2017-07-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv \"paper and code\" in:readme",
+      "2008-01-01",
+      "2017-06-30",
+      1
+    ],
+    [
+      "arxiv \"paper and code\" in:readme",
+      "2017-07-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv in:readme topic:rag",
+      "2008-01-01",
+      "2017-06-30",
+      1
+    ],
+    [
+      "arxiv in:readme topic:rag",
+      "2017-07-01",
+      "2026-12-29",
+      1
     ]
   ],
   "history": [
@@ -3951,6 +4337,26 @@
       },
       "queued": 280,
       "matches": 21
+    },
+    {
+      "day": "2026-12-29",
+      "mode": "weekly",
+      "requests": 46,
+      "scanned": 29,
+      "areas": {
+        "Retrieval": 4,
+        "Coding": 1,
+        "Scientific discovery": 3,
+        "Agents": 9,
+        "Education": 1,
+        "Graph learning": 7,
+        "Language models": 2,
+        "Multimedia": 2,
+        "Spatiotemporal models": 7,
+        "Recommendation": 21
+      },
+      "queued": 294,
+      "matches": 23
     }
   ],
   "blocked": [],
@@ -4437,5 +4843,5 @@
     "2408.08821": 90,
     "2408.10269": 90
   },
-  "duplicates": 4
+  "duplicates": 12
 }

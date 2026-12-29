@@ -17,11 +17,11 @@ Education           [................] 1/57
 
 ## Discovery
 
-22 pending pairs · 280 repos awaiting inspection · 0 unresolved search windows
+28 pending pairs · 294 repos awaiting inspection · 0 unresolved search windows
 
 | Source | Inspected | Pairs | Approved | Rejected |
 |---|---:|---:|---:|---:|
-| facebookresearch | 26 | 22 | 0 | 0 |
+| facebookresearch | 29 | 28 | 0 | 0 |
 
 ## Recent runs
 
@@ -30,6 +30,7 @@ Education           [................] 1/57
 | 2026-12-29 | discover | 87 | 23 | 19 | 211 |
 | 2026-12-29 | discover | 36 | 25 | 21 | 286 |
 | 2026-12-29 | papers | 42 | 26 | 21 | 280 |
+| 2026-12-29 | weekly | 46 | 29 | 23 | 294 |
 
 ## Papers with multiple projects
 
@@ -41,4 +42,4 @@ Education           [................] 1/57
 - No discovery decisions yet.
 - Publication timing unavailable until matched metadata arrives.
 - Archived or unavailable repositories: 22
-- Duplicate discovery events: 4 since tracking began.
+- Duplicate discovery events: 12 since tracking began.
