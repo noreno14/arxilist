@@ -214,5 +214,77 @@
     "status": "approved",
     "summary": "Reproduces tensor decomposition experiments for knowledge base completion.",
     "evidence": "README.md"
+  },
+  {
+    "name": "microsoft/delegate52",
+    "paper": "2604.15597",
+    "status": "pending",
+    "score": 100
+  },
+  {
+    "name": "microsoft/RD-Agent",
+    "paper": "2603.01712",
+    "status": "pending",
+    "score": 100
+  },
+  {
+    "name": "microsoft/folx",
+    "paper": "2307.08214",
+    "status": "pending",
+    "score": 85
+  },
+  {
+    "name": "microsoft/Trace",
+    "paper": "2406.16218",
+    "status": "pending",
+    "score": 85
+  },
+  {
+    "name": "microsoft/CoML",
+    "paper": "2304.14979",
+    "status": "pending",
+    "score": 85
+  },
+  {
+    "name": "NVIDIA/torch-harmonics",
+    "paper": "2609.39737",
+    "status": "pending",
+    "score": 85
+  },
+  {
+    "name": "microsoft/nanovppo",
+    "paper": "2501.12948",
+    "status": "pending",
+    "score": 75
+  },
+  {
+    "name": "microsoft/nanovppo",
+    "paper": "2410.01679",
+    "status": "pending",
+    "score": 75
+  },
+  {
+    "name": "microsoft/nanovppo",
+    "paper": "2203.14465",
+    "status": "pending",
+    "score": 75
+  },
+  {
+    "name": "microsoft/acon",
+    "paper": "2510.00615",
+    "status": "pending",
+    "score": 75
+  },
+  {
+    "name": "microsoft/VQ-Diffusion",
+    "paper": "2205.16007",
+    "status": "pending",
+    "score": 75
+  },
+  {
+    "name": "microsoft/TUTA_table_understanding",
+    "paper": "2109.07323",
+    "status": "pending",
+    "score": 75
   }
 ]
