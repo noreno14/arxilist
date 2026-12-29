@@ -32,3 +32,11 @@ Education           [................] 1/57
 ## Papers with multiple projects
 
 - [2502.05957](https://arxiv.org/abs/2502.05957) · 2
+
+## Cross-source quality
+
+- GitHub calls per approval pending the first reviewed discovery.
+- No discovery decisions yet.
+- Publication timing unavailable until matched metadata arrives.
+- Archived or unavailable repositories: 22
+- Duplicate discovery events: 0 since tracking began.

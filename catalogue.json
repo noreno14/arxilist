@@ -11,7 +11,8 @@
     "HKUDS/MiniRAG": {
       "category": "Retrieval",
       "summary": "Combines text and entities in a graph for retrieval with small language models.",
-      "paper": "2501.06713"
+      "paper": "2501.06713",
+      "kind": "official_implementation"
     },
     "HKUDS/DeepCode": {
       "category": "Coding",
@@ -31,27 +32,32 @@
     "HKUDS/AI-Trader": {
       "category": "Agents",
       "summary": "Benchmarks trading decisions made by language model agents.",
-      "paper": "2512.10971"
+      "paper": "2512.10971",
+      "kind": "benchmark"
     },
     "HKUDS/Auto-Deep-Research": {
       "category": "Agents",
       "summary": "Builds a web research assistant on AutoAgent.",
-      "paper": "2502.05957"
+      "paper": "2502.05957",
+      "kind": "integration"
     },
     "HKUDS/AutoAgent": {
       "category": "Agents",
       "summary": "Creates agent workflows from natural language instructions.",
-      "paper": "2502.05957"
+      "paper": "2502.05957",
+      "kind": "framework"
     },
     "HKUDS/AutoSwarm": {
       "category": "Agents",
       "summary": "Automates coordination among groups of agents.",
-      "paper": "2610.33048"
+      "paper": "2610.33048",
+      "kind": "framework"
     },
     "HKUDS/CLI-Anything": {
       "category": "Agents",
       "summary": "Generates command-line interfaces so agents can operate applications.",
-      "paper": "2606.03854"
+      "paper": "2606.03854",
+      "kind": "framework"
     },
     "HKUDS/HELIX": {
       "category": "Agents",
@@ -61,12 +67,14 @@
     "HKUDS/PhoneGo": {
       "category": "Agents",
       "summary": "Exposes mobile app operations as commands for phone agents.",
-      "paper": "2609.35671"
+      "paper": "2609.35671",
+      "kind": "integration"
     },
     "HKUDS/UpSkill": {
       "category": "Agents",
       "summary": "Uses AgentBrew to transfer skills from stronger agents.",
-      "paper": "2607.16851"
+      "paper": "2607.16851",
+      "kind": "integration"
     },
     "HKUDS/Vibe-Trading": {
       "category": "Agents",
@@ -76,7 +84,8 @@
     "HKUDS/DeepResearch-Eval": {
       "category": "Scientific discovery",
       "summary": "Scores research reports and checks their factual claims.",
-      "paper": "2510.07861"
+      "paper": "2510.07861",
+      "kind": "benchmark"
     },
     "HKUDS/DeepTutor": {
       "category": "Education",
@@ -136,12 +145,14 @@
     "HKUDS/VideoAgent": {
       "category": "Multimedia",
       "summary": "Combines video understanding, editing and generation.",
-      "paper": "2606.23327"
+      "paper": "2606.23327",
+      "kind": "framework"
     },
     "HKUDS/RAG-Anything": {
       "category": "Retrieval",
       "summary": "Retrieves evidence across text, tables and images in documents.",
-      "paper": "2510.12323"
+      "paper": "2510.12323",
+      "kind": "framework"
     },
     "HKUDS/VideoRAG": {
       "category": "Retrieval",
@@ -156,17 +167,20 @@
     "HKUDS/EasyST": {
       "category": "Spatiotemporal models",
       "summary": "Predicts signals that vary across locations and time.",
-      "paper": "2409.06748"
+      "paper": "2409.06748",
+      "kind": "framework"
     },
     "HKUDS/FlashST": {
       "category": "Spatiotemporal models",
       "summary": "Adapts traffic predictors to new settings with prompt tuning.",
-      "paper": "2405.17898"
+      "paper": "2405.17898",
+      "kind": "framework"
     },
     "HKUDS/GPT-ST": {
       "category": "Spatiotemporal models",
       "summary": "Pretrains graph networks on spatiotemporal data with a generative objective.",
-      "paper": "2311.04245"
+      "paper": "2311.04245",
+      "kind": "official_implementation"
     },
     "HKUDS/OpenCity": {
       "category": "Spatiotemporal models",
@@ -191,7 +205,8 @@
     "HKUDS/DGNN": {
       "category": "Recommendation",
       "summary": "Separates different social influences on recommendations.",
-      "paper": "2303.07810"
+      "paper": "2303.07810",
+      "kind": "official_implementation"
     },
     "HKUDS/DSL": {
       "category": "Recommendation",
@@ -211,12 +226,14 @@
     "HKUDS/EasyRec": {
       "category": "Recommendation",
       "summary": "Encodes recommendation data with a lightweight language model.",
-      "paper": "2408.08821"
+      "paper": "2408.08821",
+      "kind": "official_implementation"
     },
     "HKUDS/GTE": {
       "category": "Recommendation",
       "summary": "Implements a graph-based baseline for studying recommender expressiveness.",
-      "paper": "2308.11127"
+      "paper": "2308.11127",
+      "kind": "official_implementation"
     },
     "HKUDS/GraphAug": {
       "category": "Recommendation",
@@ -231,7 +248,8 @@
     "HKUDS/LLMRec": {
       "category": "Recommendation",
       "summary": "Uses language models to augment recommendation graphs.",
-      "paper": "2311.00423"
+      "paper": "2311.00423",
+      "kind": "official_implementation"
     },
     "HKUDS/LightGNN": {
       "category": "Recommendation",
@@ -246,7 +264,8 @@
     "HKUDS/PromptMM": {
       "category": "Recommendation",
       "summary": "Distills multimodal recommendation models with prompts.",
-      "paper": "2402.17188"
+      "paper": "2402.17188",
+      "kind": "official_implementation"
     },
     "HKUDS/RLMRec": {
       "category": "Recommendation",
@@ -261,7 +280,8 @@
     "HKUDS/RecGPT": {
       "category": "Recommendation",
       "summary": "Models sequences of user interactions to predict the next item.",
-      "paper": "2506.06270"
+      "paper": "2506.06270",
+      "kind": "official_implementation"
     },
     "HKUDS/RecLM": {
       "category": "Recommendation",
@@ -271,7 +291,8 @@
     "HKUDS/SSLRec": {
       "category": "Recommendation",
       "summary": "Provides a framework for comparing self-supervised recommenders.",
-      "paper": "2308.05697"
+      "paper": "2308.05697",
+      "kind": "framework"
     },
     "HKUDS/SelfGNN": {
       "category": "Recommendation",

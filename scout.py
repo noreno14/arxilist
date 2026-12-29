@@ -1,5 +1,6 @@
 """Bounded discovery. Only persist a batch after all required requests succeed."""
 import base64
+from collections import Counter
 import datetime as dt
 import json
 import re
@@ -111,7 +112,7 @@ def inspect(repo, api, old, depth, source, full=False):
     tests = any(re.match("tests?/|benchmarks?/",p,re.I) for p in files)
     package = any(p in files for p in ("pyproject.toml","package.json","setup.py","Cargo.toml"))
     maturity = 25*sum((software,tests,package,any(p.lower().startswith("readme") for p in files)))
-    return dict(name=name, branch=repo["default_branch"], push=repo["pushed_at"], checked=TODAY,
+    return dict(name=name, created=repo.get("created_at"), branch=repo["default_branch"], push=repo["pushed_at"], checked=TODAY,
                 stars=repo["stargazers_count"], archived=repo["archived"], source=source, depth=depth,
                 software=software, tests=tests, maturity=maturity, cache=cache, revision=tree["sha"],
                 first=old.get("first",TODAY), papers=sorted(hits), remaining=max(0,len(paths)-5)), links
@@ -137,9 +138,14 @@ def run(mode):
             return
         key = str(repo["id"])
         state["ids"][repo["full_name"].lower()] = key
-        if key not in state["repos"] and key not in state["pending"]:
+        if key in state["repos"] or key in state["pending"]:
+            state["duplicates"] = state.get("duplicates",0)+1
+        else:
             state["pending"][key] = [repo["full_name"], source, depth]
 
+    if mode=="weekly":
+        state["search"].extend(state["blocked"])
+        state["blocked"] = []
     if mode=="papers":
         paper_jobs(state,cfg,accepted)
     if mode=="weekly":
@@ -194,7 +200,7 @@ def run(mode):
         old = state["repos"].get(k,{})
         try:
             repo = api("repositories/"+k)
-            if repo["private"] or repo["fork"] or not repo["size"]:
+            if repo["private"] or repo["fork"] or not repo["size"] or (repo["archived"] and not old):
                 if old:
                     old["missing"] = True
                 continue
@@ -212,6 +218,7 @@ def run(mode):
                 if link.lower() not in state["ids"]:
                     state["links"].setdefault(link,[depth+1,name])
     state["history"].append(dict(day=TODAY,mode=mode,requests=requests,scanned=len(state["repos"]),
+                                 areas=dict(Counter(v["category"] for v in pairs.values() if v["status"]=="approved")),
                                  queued=len(state["pending"]),matches=sum(bool(r["papers"]) for r in state["repos"].values())))
     Path("discovery.json").write_text(json.dumps(state,indent=2,ensure_ascii=False)+"\n")
 

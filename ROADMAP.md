@@ -32,3 +32,11 @@ IDs are stable. Priorities indicate delivery order. Each milestone has a release
 Use Git-tracked JSON for portable decisions and snapshots. Add a rebuildable SQLite index when measured lookup latency or file size warrants it. Keep raw upstream code out of the repository. Never execute discovered software. Cache by repository ID, branch revision and blob hash. A missing result from a search is not evidence of deletion.
 
 Discovery runs every 12 hours. Paper monitoring and changed-repository checks run daily. Monday reconciliation covers full scans, reverse searches and historical reporting. Validation runs on pull requests. Publication follows reviewed decisions on main.
+
+## Delivery record · 29 December 2026
+
+- P0-01–05 implemented for bounded batches. The first run saved 23 repositories and three active Faiss pair candidates. Automatic scores remain advisory. Legacy relationships without sufficient evidence remain unclassified.
+- P1-06–08 have scheduled workers, caching and draft generation. Live verification covers discovery and refresh. Verify metadata retrieval, reverse lookup, weekly draft permissions and a reviewed merge separately. The paper feed samples recent entries and the worker limits document depth.
+- P1-09 includes source yield, backlog, rejection counts, activity, repeated papers and snapshot history. Timing and growth need corresponding observations.
+- P2-10 stays disabled until independent human labels support evaluation.
+- P2-11 includes a standalone viewer generated from approved pairs. Hosting is separate.

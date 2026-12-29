@@ -1,6 +1,6 @@
 """Generate review, analytics and an offline catalogue from local snapshots."""
 import datetime as dt
-import html
+import statistics
 import json
 import re
 from collections import Counter
@@ -54,6 +54,7 @@ def publish(readme, review, config, baseline):
     queue, alerts = [], []
     sources = {}
     meta = s.get("papers",{})
+    lags = []
     for k,row in s.get("repos",{}).items():
         n = row["name"]
         source = row["source"]
@@ -67,6 +68,8 @@ def publish(readme, review, config, baseline):
         for pid in row["papers"]:
             stats["pairs"] += 1
             decision = pairs.get((n.lower(),pid))
+            if decision and decision["status"]=="approved" and row.get("created") and meta.get(pid,{}).get("published"):
+                lags.append((dt.date.fromisoformat(row["created"][:10])-dt.date.fromisoformat(meta[pid]["published"])).days)
             if decision:
                 stats[decision["status"]] += 1
                 continue
@@ -94,5 +97,21 @@ def publish(readme, review, config, baseline):
     stats.extend("| {day} | {mode} | {requests} | {scanned} | {matches} | {queued} |".format(**h) for h in history[-30:])
     stats.extend(["","## Papers with multiple projects",""])
     stats.extend(f"- [{p}](https://arxiv.org/abs/{p}) · {c}" for p,c in counts.most_common() if c>1)
+    calls = sum(h["requests"] for h in history)
+    accepted = sum(c["approved"] for c in sources.values())
+    rejected_count = sum(c["rejected"] for c in sources.values())
+    total = accepted+rejected_count
+    stats.extend(["","## Cross-source quality","",
+                  f"- GitHub calls per active approval: {calls/accepted:.1f} ({calls}/{accepted})" if accepted else "- GitHub calls per approval pending the first reviewed discovery.",
+                  f"- Rejected among reviewed pairs: {rejected_count}/{total}" if total else "- No discovery decisions yet.",
+                  f"- Median repository creation relative to publication: {statistics.median(lags):g} days ({len(lags)} pairs)" if lags else "- Publication timing unavailable until matched metadata arrives.",
+                  f"- Archived or unavailable repositories: {len(alerts)}",
+                  f"- Duplicate discovery events: {s.get('duplicates',0)} since tracking began."])
+    if history and history[-1].get("areas"):
+        base = next((h for h in reversed(history[:-1]) if h.get("areas") and h["day"]<history[-1]["day"]),None)
+        if base:
+            stats.extend(["","## Change since "+base["day"],""])
+            for area in sorted(set(areas)|set(base["areas"])):
+                stats.append(f"- {area} {areas[area]-base['areas'].get(area,0):+d}")
     Path("ANALYTICS.md").write_text("\n".join(stats)+"\n")
     return readme,review

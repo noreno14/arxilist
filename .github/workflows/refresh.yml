@@ -22,6 +22,7 @@ jobs:
       - run: python3 refresh.py --scan
         env:
           GH_TOKEN: ${{ github.token }}
+      - run: python3 smoke.py
       - name: Save snapshot
         run: |
           git config user.name 'github-actions[bot]'
