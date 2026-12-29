@@ -234,7 +234,106 @@
     "nvidia/instant-nurec": "1246936444",
     "nvidia/ising-decoding": "1171196334",
     "nvidia/symnmf-factors": "1311287704",
-    "nvidia/atom-game": "1429957135"
+    "nvidia/atom-game": "1429957135",
+    "google-research/batch-ppo": "102891202",
+    "google-research/google-research": "151619717",
+    "google-research/language": "153201352",
+    "google-research/data-driven-advection": "154404273",
+    "google-research/bert": "154747577",
+    "google-research/policy-learning-landscape": "155471249",
+    "google-research/lottery-ticket-hypothesis": "155907788",
+    "google-research/autoconj": "159893103",
+    "google-research/exoplanet-ml": "160404738",
+    "google-research/nasbench": "162748370",
+    "google-research/arxiv-latex-cleaner": "164580722",
+    "google-research/tensorflow_constrained_optimization": "167427139",
+    "google-research/disentanglement_lib": "169910003",
+    "google-research/computation-thru-dynamics": "170367659",
+    "google-research/planet": "170441842",
+    "google-research/episodic-curiosity": "171925742",
+    "google-research/meta-dataset": "174000899",
+    "google-research/morph-net": "175291625",
+    "google-research/lingvo-lab": "179392361",
+    "google-research/proteinfer": "183466056",
+    "google-research/tensor2robot": "186457418",
+    "google-research/mixmatch": "186900783",
+    "google-research/turkish-morphology": "187641602",
+    "google-research/adapter-bert": "187853985",
+    "google-research/football": "190005983",
+    "google-research/mnist-c": "190091116",
+    "google-research/clevr_robot_env": "192429643",
+    "google-research/uda": "192635589",
+    "google-research/tf-slim": "194179660",
+    "google-research/batch_rl": "198726920",
+    "google-research/gestalt": "202051185",
+    "google-research/robel-scenes": "205263437",
+    "google-research/robel": "205263667",
+    "google-research/valan": "208890430",
+    "google-research/task_adaptation": "209604654",
+    "google-research/recsim": "210723324",
+    "google-research/swift-tfp": "213456189",
+    "google-research/seed_rl": "215027338",
+    "google-research/receptive_field": "215152113",
+    "google-research/text-to-text-transfer-transformer": "215890886",
+    "google-research/neural-structural-optimization": "216298671",
+    "google-research/s4l": "217064787",
+    "google-research/dex-lang": "217529714",
+    "google-research/lasertagger": "218764896",
+    "google-research/rigl": "224050000",
+    "google-research/albert": "224296809",
+    "google-research/dreamer": "224920700",
+    "google-research/augmix": "226020168",
+    "google-research/rl-reliability-metrics": "226411041",
+    "google-research/libsoftwaresync": "227694672",
+    "google-research/pddm": "227727603",
+    "google-research/remixmatch": "233144972",
+    "google-research/fixmatch": "235461130",
+    "google-research/self-organising-systems": "238153894",
+    "google-research/noisystudent": "240595880",
+    "google-research/mma": "242226573",
+    "google-research/dads": "243863118",
+    "google-research/sound-separation": "244553757",
+    "google-research/electra": "246201728",
+    "google-research/simclr": "246357476",
+    "google-research/realworldrl_suite": "249493938",
+    "google-research/pegasus": "249885496",
+    "google-research/tapas": "251642256",
+    "google-research/xtreme": "253934093",
+    "google-research/evoflow": "256561102",
+    "google-research/cryptanalytic-model-extraction": "258106503",
+    "google-research/bleurt": "259940805",
+    "google-research/ssl_detection": "261520350",
+    "google-research/relay-policy-learning": "262227450",
+    "google-research/big_transfer": "263163293",
+    "google-research/open-covid-19-data": "265746479",
+    "google-research/lag": "265927873",
+    "google-research/usnea": "267927617",
+    "google-research/fast-soft-sort": "270845191",
+    "google-research/reassessed-imagenet": "271519085",
+    "google-research/generic-adaptive-restarts": "274694071",
+    "google-research/agent-based-epidemic-sim": "275279303",
+    "google-research/torchsde": "277667727",
+    "google-research/kubric": "281770989",
+    "google-research/sputnik": "281986097",
+    "google-research/reverse-engineering-neural-networks": "282023880",
+    "google-research/keyboard_oracle": "284700675",
+    "google-research/dice_rl": "285369787",
+    "google-research/korvapuusti": "285788133",
+    "google-research/unique-randomizer": "285964209",
+    "google-research/seanet": "286759651",
+    "google-research/ml-for-systems-taxonomy": "287389464",
+    "google-research/privatefm": "289127375",
+    "google-research/tensorflow-coder": "289581495",
+    "google-research/accelerated_gbm": "290602419",
+    "google-research/structured-additive-ir": "290962194",
+    "google-research/robustness_metrics": "292792659",
+    "google-research/heldout-influence-estimation": "294830933",
+    "google-research/federated": "295559343",
+    "google-research/si-score": "299657495",
+    "google-research/deep_ope": "299753345",
+    "google-research/weakly_supervised_control": "300748294",
+    "google-research/social_cascades": "302175093",
+    "google-research/math-opt-benchmark": "302431141"
   },
   "repos": {
     "35127847": {
@@ -1451,130 +1550,254 @@
         "1704.00051"
       ],
       "remaining": 0
+    },
+    "98565575": {
+      "name": "facebookresearch/ReAgent",
+      "created": "2017-07-27T17:53:21Z",
+      "branch": "main",
+      "push": "2026-12-18T08:08:35Z",
+      "checked": "2026-12-29",
+      "stars": 3729,
+      "archived": false,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 75,
+      "cache": {
+        "README.md": {
+          "sha": "0e1ed860819396334eca611bf2968cd5a8583cba",
+          "evidence": {
+            "1811.00260": {
+              "path": "README.md",
+              "context": "release post [here](https://research.fb.com/publications/horizon-facebooks-open-source-applied-reinforcement-learning-platform/) and white paper [here](https://arxiv.org/abs/1811.00260). The platform was once named \"Horizon\" but we have adopted the name \"ReAgent\" recently to emphasize its broader scope in decision making and reasoning. ###",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1509.06461": {
+              "path": "README.md",
+              "context": "Policy algorithms: - Discrete-Action [DQN](https://storage.googleapis.com/deepmind-media/dqn/DQNNaturePaper.pdf) - Parametric-Action DQN - [Double DQN](https://arxiv.org/abs/1509.06461), [Dueling DQN](https://arxiv.org/abs/1511.06581), [Dueling Double DQN](https://arxiv.org/abs/1710.02298) - Distributional RL: [C51](https://arxiv.org/abs/1707",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1511.06581": {
+              "path": "README.md",
+              "context": "//storage.googleapis.com/deepmind-media/dqn/DQNNaturePaper.pdf) - Parametric-Action DQN - [Double DQN](https://arxiv.org/abs/1509.06461), [Dueling DQN](https://arxiv.org/abs/1511.06581), [Dueling Double DQN](https://arxiv.org/abs/1710.02298) - Distributional RL: [C51](https://arxiv.org/abs/1707.06887) and [QR-DQN](https://arxiv.org/abs/1710.1",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1710.02298": {
+              "path": "README.md",
+              "context": "er.pdf) - Parametric-Action DQN - [Double DQN](https://arxiv.org/abs/1509.06461), [Dueling DQN](https://arxiv.org/abs/1511.06581), [Dueling Double DQN](https://arxiv.org/abs/1710.02298) - Distributional RL: [C51](https://arxiv.org/abs/1707.06887) and [QR-DQN](https://arxiv.org/abs/1710.10044) - [Twin Delayed DDPG](https://arxiv.org/abs/1802.0",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1707.06887": {
+              "path": "README.md",
+              "context": "org/abs/1509.06461), [Dueling DQN](https://arxiv.org/abs/1511.06581), [Dueling Double DQN](https://arxiv.org/abs/1710.02298) - Distributional RL: [C51](https://arxiv.org/abs/1707.06887) and [QR-DQN](https://arxiv.org/abs/1710.10044) - [Twin Delayed DDPG](https://arxiv.org/abs/1802.09477) (TD3) - [Soft Actor-Critic](https://arxiv.org/abs/1801.",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1710.10044": {
+              "path": "README.md",
+              "context": "v.org/abs/1511.06581), [Dueling Double DQN](https://arxiv.org/abs/1710.02298) - Distributional RL: [C51](https://arxiv.org/abs/1707.06887) and [QR-DQN](https://arxiv.org/abs/1710.10044) - [Twin Delayed DDPG](https://arxiv.org/abs/1802.09477) (TD3) - [Soft Actor-Critic](https://arxiv.org/abs/1801.01290) (SAC) - [Critic Regularized Regression](",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1802.09477": {
+              "path": "README.md",
+              "context": "v.org/abs/1710.02298) - Distributional RL: [C51](https://arxiv.org/abs/1707.06887) and [QR-DQN](https://arxiv.org/abs/1710.10044) - [Twin Delayed DDPG](https://arxiv.org/abs/1802.09477) (TD3) - [Soft Actor-Critic](https://arxiv.org/abs/1801.01290) (SAC) - [Critic Regularized Regression](https://arxiv.org/abs/2006.15134) (CRR) - [Proximal Poli",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1801.01290": {
+              "path": "README.md",
+              "context": ".org/abs/1707.06887) and [QR-DQN](https://arxiv.org/abs/1710.10044) - [Twin Delayed DDPG](https://arxiv.org/abs/1802.09477) (TD3) - [Soft Actor-Critic](https://arxiv.org/abs/1801.01290) (SAC) - [Critic Regularized Regression](https://arxiv.org/abs/2006.15134) (CRR) - [Proximal Policy Optimization Algorithms](https://arxiv.org/abs/1707.06347)",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "2006.15134": {
+              "path": "README.md",
+              "context": "n Delayed DDPG](https://arxiv.org/abs/1802.09477) (TD3) - [Soft Actor-Critic](https://arxiv.org/abs/1801.01290) (SAC) - [Critic Regularized Regression](https://arxiv.org/abs/2006.15134) (CRR) - [Proximal Policy Optimization Algorithms](https://arxiv.org/abs/1707.06347) (PPO) RL for recommender systems: - [Seq2Slate](https://arxiv.org/abs/181",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1707.06347": {
+              "path": "README.md",
+              "context": "//arxiv.org/abs/1801.01290) (SAC) - [Critic Regularized Regression](https://arxiv.org/abs/2006.15134) (CRR) - [Proximal Policy Optimization Algorithms](https://arxiv.org/abs/1707.06347) (PPO) RL for recommender systems: - [Seq2Slate](https://arxiv.org/abs/1810.02019) - [SlateQ](https://arxiv.org/abs/1905.12767) Counterfactual Evaluation: -",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1810.02019": {
+              "path": "README.md",
+              "context": "rg/abs/2006.15134) (CRR) - [Proximal Policy Optimization Algorithms](https://arxiv.org/abs/1707.06347) (PPO) RL for recommender systems: - [Seq2Slate](https://arxiv.org/abs/1810.02019) - [SlateQ](https://arxiv.org/abs/1905.12767) Counterfactual Evaluation: - [Doubly Robust](https://arxiv.org/abs/1612.01205) (for bandits) - [Doubly Robust](h",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1905.12767": {
+              "path": "README.md",
+              "context": "ptimization Algorithms](https://arxiv.org/abs/1707.06347) (PPO) RL for recommender systems: - [Seq2Slate](https://arxiv.org/abs/1810.02019) - [SlateQ](https://arxiv.org/abs/1905.12767) Counterfactual Evaluation: - [Doubly Robust](https://arxiv.org/abs/1612.01205) (for bandits) - [Doubly Robust](https://arxiv.org/abs/1511.03722) (for sequent",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1612.01205": {
+              "path": "README.md",
+              "context": "der systems: - [Seq2Slate](https://arxiv.org/abs/1810.02019) - [SlateQ](https://arxiv.org/abs/1905.12767) Counterfactual Evaluation: - [Doubly Robust](https://arxiv.org/abs/1612.01205) (for bandits) - [Doubly Robust](https://arxiv.org/abs/1511.03722) (for sequential decisions) - [MAGIC](https://arxiv.org/abs/1604.00923) Multi-Arm and Contex",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1511.03722": {
+              "path": "README.md",
+              "context": "ateQ](https://arxiv.org/abs/1905.12767) Counterfactual Evaluation: - [Doubly Robust](https://arxiv.org/abs/1612.01205) (for bandits) - [Doubly Robust](https://arxiv.org/abs/1511.03722) (for sequential decisions) - [MAGIC](https://arxiv.org/abs/1604.00923) Multi-Arm and Contextual Bandits: - [UCB1](https://www.cs.bham.ac.uk/internal/courses/",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1604.00923": {
+              "path": "README.md",
+              "context": "Doubly Robust](https://arxiv.org/abs/1612.01205) (for bandits) - [Doubly Robust](https://arxiv.org/abs/1511.03722) (for sequential decisions) - [MAGIC](https://arxiv.org/abs/1604.00923) Multi-Arm and Contextual Bandits: - [UCB1](https://www.cs.bham.ac.uk/internal/courses/robotics/lectures/ucb1.pdf) - [MetricUCB](https://arxiv.org/abs/0809.48",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "0809.4882": {
+              "path": "README.md",
+              "context": "iv.org/abs/1604.00923) Multi-Arm and Contextual Bandits: - [UCB1](https://www.cs.bham.ac.uk/internal/courses/robotics/lectures/ucb1.pdf) - [MetricUCB](https://arxiv.org/abs/0809.4882) - [Thompson Sampling](https://web.stanford.edu/~bvr/pubs/TS_Tutorial.pdf) - [LinUCB](https://arxiv.org/abs/1003.0146) Others: - [Cross-Entropy Method](http:",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1003.0146": {
+              "path": "README.md",
+              "context": "/lectures/ucb1.pdf) - [MetricUCB](https://arxiv.org/abs/0809.4882) - [Thompson Sampling](https://web.stanford.edu/~bvr/pubs/TS_Tutorial.pdf) - [LinUCB](https://arxiv.org/abs/1003.0146) Others: - [Cross-Entropy Method](http://web.mit.edu/6.454/www/www_fall_2003/gew/CEtutorial.pdf) - [Synthetic Return for Credit Assignment](https://arxiv.org",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "2102.12425": {
+              "path": "README.md",
+              "context": "1003.0146) Others: - [Cross-Entropy Method](http://web.mit.edu/6.454/www/www_fall_2003/gew/CEtutorial.pdf) - [Synthetic Return for Credit Assignment](https://arxiv.org/abs/2102.12425) ### Installation ReAgent can be installed via. Docker or manually. Detailed instructions on how to install ReAgent can be found [here](docs/installation.rst",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        },
+        "docs/api/modules.rst": {
+          "sha": "3b064fef7cce6e7b481855dc53768b2a6d9a7bb4",
+          "evidence": {},
+          "links": []
+        },
+        "docs/api/reagent.core.rst": {
+          "sha": "cd5688e380c16797f6b9588c8c868cf0f93dffcc",
+          "evidence": {},
+          "links": []
+        },
+        "docs/api/reagent.data.rst": {
+          "sha": "4f9daabf2230a013f182a23d70e990dede7ed949",
+          "evidence": {},
+          "links": []
+        },
+        "docs/api/reagent.evaluation.feature_importance.rst": {
+          "sha": "40e947641ca768439baaea1b06e0efa8525ad419",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "cca98c2d8282348fdea453bd2f3e982a6c69c777",
+      "first": "2026-12-29",
+      "papers": [
+        "0809.4882",
+        "1003.0146",
+        "1509.06461",
+        "1511.03722",
+        "1511.06581",
+        "1604.00923",
+        "1612.01205",
+        "1707.06347",
+        "1707.06887",
+        "1710.02298",
+        "1710.10044",
+        "1801.01290",
+        "1802.09477",
+        "1810.02019",
+        "1811.00260",
+        "1905.12767",
+        "2006.15134",
+        "2102.12425"
+      ],
+      "remaining": 70
+    },
+    "110984017": {
+      "name": "facebookresearch/kbc",
+      "created": "2017-11-16T14:51:38Z",
+      "branch": "main",
+      "push": "2021-08-16T09:12:01Z",
+      "checked": "2026-12-29",
+      "stars": 258,
+      "archived": false,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 75,
+      "cache": {
+        "README.md": {
+          "sha": "571f5c700cd6c851f907c5600b7bc2e6ebbd4917",
+          "evidence": {
+            "1806.07297": {
+              "path": "README.md",
+              "context": "# Knowledge Base Completion (kbc) This code reproduces results in [Canonical Tensor Decomposition for Knowledge Base Completion](https://arxiv.org/abs/1806.07297) (ICML 2018). ## Installation Create a conda environment with pytorch cython and scikit-learn : ``` conda create --name kbc_env python=3.7 source activate kbc",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "implementation": 25
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "248e93136448661cac54020054b929997394f3d2",
+      "first": "2026-12-29",
+      "papers": [
+        "1806.07297"
+      ],
+      "remaining": 0
     }
   },
   "links": {},
   "pending": {
-    "96935397": [
-      "facebookresearch/FaderNetworks",
-      "facebookresearch",
-      0
-    ],
-    "97053285": [
-      "facebookresearch/street-addresses",
-      "facebookresearch",
-      0
-    ],
-    "98442343": [
-      "facebookresearch/supervised-hashing-baselines",
-      "facebookresearch",
-      0
-    ],
-    "98565575": [
-      "facebookresearch/ReAgent",
-      "facebookresearch",
-      0
-    ],
-    "99703433": [
-      "facebookresearch/noise-as-targets",
-      "facebookresearch",
-      0
-    ],
-    "101782647": [
-      "facebookresearch/fairseq",
-      "facebookresearch",
-      0
-    ],
-    "104963629": [
-      "facebookresearch/GCSAL",
-      "facebookresearch",
-      0
-    ],
-    "105919803": [
-      "facebookresearch/Detectron",
-      "facebookresearch",
-      0
-    ],
-    "107314408": [
-      "facebookresearch/SegmPred",
-      "facebookresearch",
-      0
-    ],
-    "108021672": [
-      "facebookresearch/MUSE",
-      "facebookresearch",
-      0
-    ],
-    "109857250": [
-      "facebookresearch/GradientEpisodicMemory",
-      "facebookresearch",
-      0
-    ],
-    "110984017": [
-      "facebookresearch/kbc",
-      "facebookresearch",
-      0
-    ],
-    "112513665": [
-      "facebookresearch/House3D",
-      "facebookresearch",
-      0
-    ],
-    "113603822": [
-      "facebookresearch/py2bpf",
-      "facebookresearch",
-      0
-    ],
-    "113842479": [
-      "facebookresearch/colorlessgreenRNNs",
-      "facebookresearch",
-      0
-    ],
-    "114402137": [
-      "facebookresearch/asynchronousratchetingtree",
-      "facebookresearch",
-      0
-    ],
-    "115025466": [
-      "facebookresearch/MLDoc",
-      "facebookresearch",
-      0
-    ],
-    "116844942": [
-      "facebookresearch/tdfbanks",
-      "facebookresearch",
-      0
-    ],
-    "116881055": [
-      "facebookresearch/CoDraw",
-      "facebookresearch",
-      0
-    ],
-    "118004519": [
-      "facebookresearch/talkthewalk",
-      "facebookresearch",
-      0
-    ],
-    "118165119": [
-      "facebookresearch/poincare-embeddings",
-      "facebookresearch",
-      0
-    ],
-    "119100108": [
-      "facebookresearch/video-nonlocal-net",
-      "facebookresearch",
-      0
-    ],
-    "120494252": [
-      "facebookresearch/TensorComprehensions",
-      "facebookresearch",
-      0
-    ],
-    "121049167": [
-      "facebookresearch/odin",
-      "facebookresearch",
-      0
-    ],
     "122017965": [
       "facebookresearch/mixup-cifar10",
       "facebookresearch",
@@ -2509,31 +2732,509 @@
       "NVIDIA/atom-game",
       "arxiv in:readme org:NVIDIA",
       0
+    ],
+    "102891202": [
+      "google-research/batch-ppo",
+      "google-research",
+      0
+    ],
+    "151619717": [
+      "google-research/google-research",
+      "google-research",
+      0
+    ],
+    "153201352": [
+      "google-research/language",
+      "google-research",
+      0
+    ],
+    "154404273": [
+      "google-research/data-driven-advection",
+      "google-research",
+      0
+    ],
+    "154747577": [
+      "google-research/bert",
+      "google-research",
+      0
+    ],
+    "155471249": [
+      "google-research/policy-learning-landscape",
+      "google-research",
+      0
+    ],
+    "155907788": [
+      "google-research/lottery-ticket-hypothesis",
+      "google-research",
+      0
+    ],
+    "159893103": [
+      "google-research/autoconj",
+      "google-research",
+      0
+    ],
+    "160404738": [
+      "google-research/exoplanet-ml",
+      "google-research",
+      0
+    ],
+    "162748370": [
+      "google-research/nasbench",
+      "google-research",
+      0
+    ],
+    "164580722": [
+      "google-research/arxiv-latex-cleaner",
+      "google-research",
+      0
+    ],
+    "167427139": [
+      "google-research/tensorflow_constrained_optimization",
+      "google-research",
+      0
+    ],
+    "169910003": [
+      "google-research/disentanglement_lib",
+      "google-research",
+      0
+    ],
+    "170367659": [
+      "google-research/computation-thru-dynamics",
+      "google-research",
+      0
+    ],
+    "170441842": [
+      "google-research/planet",
+      "google-research",
+      0
+    ],
+    "171925742": [
+      "google-research/episodic-curiosity",
+      "google-research",
+      0
+    ],
+    "174000899": [
+      "google-research/meta-dataset",
+      "google-research",
+      0
+    ],
+    "175291625": [
+      "google-research/morph-net",
+      "google-research",
+      0
+    ],
+    "179392361": [
+      "google-research/lingvo-lab",
+      "google-research",
+      0
+    ],
+    "183466056": [
+      "google-research/proteinfer",
+      "google-research",
+      0
+    ],
+    "186457418": [
+      "google-research/tensor2robot",
+      "google-research",
+      0
+    ],
+    "186900783": [
+      "google-research/mixmatch",
+      "google-research",
+      0
+    ],
+    "187641602": [
+      "google-research/turkish-morphology",
+      "google-research",
+      0
+    ],
+    "187853985": [
+      "google-research/adapter-bert",
+      "google-research",
+      0
+    ],
+    "190005983": [
+      "google-research/football",
+      "google-research",
+      0
+    ],
+    "190091116": [
+      "google-research/mnist-c",
+      "google-research",
+      0
+    ],
+    "192429643": [
+      "google-research/clevr_robot_env",
+      "google-research",
+      0
+    ],
+    "192635589": [
+      "google-research/uda",
+      "google-research",
+      0
+    ],
+    "194179660": [
+      "google-research/tf-slim",
+      "google-research",
+      0
+    ],
+    "198726920": [
+      "google-research/batch_rl",
+      "google-research",
+      0
+    ],
+    "202051185": [
+      "google-research/gestalt",
+      "google-research",
+      0
+    ],
+    "205263437": [
+      "google-research/robel-scenes",
+      "google-research",
+      0
+    ],
+    "205263667": [
+      "google-research/robel",
+      "google-research",
+      0
+    ],
+    "208890430": [
+      "google-research/valan",
+      "google-research",
+      0
+    ],
+    "209604654": [
+      "google-research/task_adaptation",
+      "google-research",
+      0
+    ],
+    "210723324": [
+      "google-research/recsim",
+      "google-research",
+      0
+    ],
+    "213456189": [
+      "google-research/swift-tfp",
+      "google-research",
+      0
+    ],
+    "215027338": [
+      "google-research/seed_rl",
+      "google-research",
+      0
+    ],
+    "215152113": [
+      "google-research/receptive_field",
+      "google-research",
+      0
+    ],
+    "215890886": [
+      "google-research/text-to-text-transfer-transformer",
+      "google-research",
+      0
+    ],
+    "216298671": [
+      "google-research/neural-structural-optimization",
+      "google-research",
+      0
+    ],
+    "217064787": [
+      "google-research/s4l",
+      "google-research",
+      0
+    ],
+    "217529714": [
+      "google-research/dex-lang",
+      "google-research",
+      0
+    ],
+    "218764896": [
+      "google-research/lasertagger",
+      "google-research",
+      0
+    ],
+    "224050000": [
+      "google-research/rigl",
+      "google-research",
+      0
+    ],
+    "224296809": [
+      "google-research/albert",
+      "google-research",
+      0
+    ],
+    "224920700": [
+      "google-research/dreamer",
+      "google-research",
+      0
+    ],
+    "226020168": [
+      "google-research/augmix",
+      "google-research",
+      0
+    ],
+    "226411041": [
+      "google-research/rl-reliability-metrics",
+      "google-research",
+      0
+    ],
+    "227694672": [
+      "google-research/libsoftwaresync",
+      "google-research",
+      0
+    ],
+    "227727603": [
+      "google-research/pddm",
+      "google-research",
+      0
+    ],
+    "233144972": [
+      "google-research/remixmatch",
+      "google-research",
+      0
+    ],
+    "235461130": [
+      "google-research/fixmatch",
+      "google-research",
+      0
+    ],
+    "238153894": [
+      "google-research/self-organising-systems",
+      "google-research",
+      0
+    ],
+    "240595880": [
+      "google-research/noisystudent",
+      "google-research",
+      0
+    ],
+    "242226573": [
+      "google-research/mma",
+      "google-research",
+      0
+    ],
+    "243863118": [
+      "google-research/dads",
+      "google-research",
+      0
+    ],
+    "244553757": [
+      "google-research/sound-separation",
+      "google-research",
+      0
+    ],
+    "246201728": [
+      "google-research/electra",
+      "google-research",
+      0
+    ],
+    "246357476": [
+      "google-research/simclr",
+      "google-research",
+      0
+    ],
+    "249493938": [
+      "google-research/realworldrl_suite",
+      "google-research",
+      0
+    ],
+    "249885496": [
+      "google-research/pegasus",
+      "google-research",
+      0
+    ],
+    "251642256": [
+      "google-research/tapas",
+      "google-research",
+      0
+    ],
+    "253934093": [
+      "google-research/xtreme",
+      "google-research",
+      0
+    ],
+    "256561102": [
+      "google-research/evoflow",
+      "google-research",
+      0
+    ],
+    "258106503": [
+      "google-research/cryptanalytic-model-extraction",
+      "google-research",
+      0
+    ],
+    "259940805": [
+      "google-research/bleurt",
+      "google-research",
+      0
+    ],
+    "261520350": [
+      "google-research/ssl_detection",
+      "google-research",
+      0
+    ],
+    "262227450": [
+      "google-research/relay-policy-learning",
+      "google-research",
+      0
+    ],
+    "263163293": [
+      "google-research/big_transfer",
+      "google-research",
+      0
+    ],
+    "265746479": [
+      "google-research/open-covid-19-data",
+      "google-research",
+      0
+    ],
+    "265927873": [
+      "google-research/lag",
+      "google-research",
+      0
+    ],
+    "267927617": [
+      "google-research/usnea",
+      "google-research",
+      0
+    ],
+    "270845191": [
+      "google-research/fast-soft-sort",
+      "google-research",
+      0
+    ],
+    "271519085": [
+      "google-research/reassessed-imagenet",
+      "google-research",
+      0
+    ],
+    "274694071": [
+      "google-research/generic-adaptive-restarts",
+      "google-research",
+      0
+    ],
+    "275279303": [
+      "google-research/agent-based-epidemic-sim",
+      "google-research",
+      0
+    ],
+    "277667727": [
+      "google-research/torchsde",
+      "google-research",
+      0
+    ],
+    "281770989": [
+      "google-research/kubric",
+      "google-research",
+      0
+    ],
+    "281986097": [
+      "google-research/sputnik",
+      "google-research",
+      0
+    ],
+    "282023880": [
+      "google-research/reverse-engineering-neural-networks",
+      "google-research",
+      0
+    ],
+    "284700675": [
+      "google-research/keyboard_oracle",
+      "google-research",
+      0
+    ],
+    "285369787": [
+      "google-research/dice_rl",
+      "google-research",
+      0
+    ],
+    "285788133": [
+      "google-research/korvapuusti",
+      "google-research",
+      0
+    ],
+    "285964209": [
+      "google-research/unique-randomizer",
+      "google-research",
+      0
+    ],
+    "286759651": [
+      "google-research/seanet",
+      "google-research",
+      0
+    ],
+    "287389464": [
+      "google-research/ml-for-systems-taxonomy",
+      "google-research",
+      0
+    ],
+    "289127375": [
+      "google-research/privateFM",
+      "google-research",
+      0
+    ],
+    "289581495": [
+      "google-research/tensorflow-coder",
+      "google-research",
+      0
+    ],
+    "290602419": [
+      "google-research/accelerated_gbm",
+      "google-research",
+      0
+    ],
+    "290962194": [
+      "google-research/structured-additive-IR",
+      "google-research",
+      0
+    ],
+    "292792659": [
+      "google-research/robustness_metrics",
+      "google-research",
+      0
+    ],
+    "294830933": [
+      "google-research/heldout-influence-estimation",
+      "google-research",
+      0
+    ],
+    "295559343": [
+      "google-research/federated",
+      "google-research",
+      0
+    ],
+    "299657495": [
+      "google-research/si-score",
+      "google-research",
+      0
+    ],
+    "299753345": [
+      "google-research/deep_ope",
+      "google-research",
+      0
+    ],
+    "300748294": [
+      "google-research/weakly_supervised_control",
+      "google-research",
+      0
+    ],
+    "302175093": [
+      "google-research/social_cascades",
+      "google-research",
+      0
+    ],
+    "302431141": [
+      "google-research/math-opt-benchmark",
+      "google-research",
+      0
     ]
   },
   "cursors": {
-    "facebookresearch": 2
+    "facebookresearch": 2,
+    "google-research": 2
   },
   "reverse": [],
   "search": [
-    [
-      "arxiv in:readme",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
-    [
-      "arxiv \"official implementation\" in:readme",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
-    [
-      "arxiv \"based on\" in:readme",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
     [
       "arxiv \"our paper\" in:readme",
       "2008-01-01",
@@ -2617,6 +3318,42 @@
       "2008-01-01",
       "2026-12-29",
       2
+    ],
+    [
+      "arxiv in:readme",
+      "2008-01-01",
+      "2017-06-30",
+      1
+    ],
+    [
+      "arxiv in:readme",
+      "2017-07-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv \"official implementation\" in:readme",
+      "2008-01-01",
+      "2017-06-30",
+      1
+    ],
+    [
+      "arxiv \"official implementation\" in:readme",
+      "2017-07-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv \"based on\" in:readme",
+      "2008-01-01",
+      "2017-06-30",
+      1
+    ],
+    [
+      "arxiv \"based on\" in:readme",
+      "2017-07-01",
+      "2026-12-29",
+      1
     ]
   ],
   "history": [
@@ -2627,8 +3364,28 @@
       "scanned": 23,
       "queued": 211,
       "matches": 19
+    },
+    {
+      "day": "2026-12-29",
+      "mode": "discover",
+      "requests": 36,
+      "scanned": 25,
+      "areas": {
+        "Retrieval": 4,
+        "Coding": 1,
+        "Scientific discovery": 3,
+        "Agents": 9,
+        "Education": 1,
+        "Graph learning": 7,
+        "Language models": 2,
+        "Multimedia": 2,
+        "Spatiotemporal models": 7,
+        "Recommendation": 21
+      },
+      "queued": 286,
+      "matches": 21
     }
   ],
   "blocked": [],
-  "lab": 1
+  "lab": 2
 }
