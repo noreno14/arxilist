@@ -14,7 +14,13 @@ def visible(body):
 def citations(body, path="README.md"):
     body = visible(body)
     result = {}
+    headings = iter(re.finditer(r"(?m)^#{1,6}\s+(.+)$",body))
+    heading = next(headings,None)
+    section = ""
     for match in CITE.finditer(body):
+        while heading and heading.start()<match.start():
+            section = heading[1][:120]
+            heading = next(headings,None)
         paper = match[1]
         snippet = " ".join(body[max(0, match.start()-160):match.end()+160].split())
         rules = {}
@@ -32,7 +38,7 @@ def citations(body, path="README.md"):
             rules["bibliography"] = -25
         if re.search(r"^#.*awesome.*papers", body[:500], re.I | re.M):
             rules["reading_list"] = -60
-        item = dict(path=path, context=snippet, version=match[2], rules=rules)
+        item = dict(section=section, path=path, context=snippet, version=match[2], rules=rules)
         if paper not in result or sum(rules.values()) > sum(result[paper]["rules"].values()):
             result[paper] = item
     return result

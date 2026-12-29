@@ -12,6 +12,9 @@ from refresh import bar
 from scout import load
 
 
+TITLES = load("titles")
+
+
 def score(row, pid, meta):
     evidence = [(p,e["evidence"][pid]) for p,e in row["cache"].items() if pid in e["evidence"]]
     path, best = max(evidence,key=lambda x:sum(x[1]["rules"].values()))
@@ -21,9 +24,33 @@ def score(row, pid, meta):
     if row["name"].lower() in [n.lower() for n in meta.get("links",[])]:
         rules["backlink"] = 25
     name = re.sub("[^a-z0-9]","",row["name"].split("/")[-1].lower())
-    if len(name)>3 and name in re.sub("[^a-z0-9]","",meta.get("title","").lower()):
+    title = meta.get("title") or TITLES.get(pid,"")
+    if len(name)>3 and name in re.sub("[^a-z0-9]","",title.lower()):
         rules["title"] = 20
-    return max(0,min(100,sum(rules.values()))),path,rules
+    context = best["context"]
+    label = re.search(r"\[([^\[\]]{2,110})\]\(https?://(?:www\.)?arxiv\.org/(?:abs|pdf|html)/"+re.escape(pid)+r"\b",context,re.I)
+    if row["software"]:
+        if "implementation" in rules and "official" not in rules:
+            rules["implementation_with_code"] = 40
+        if re.search(r"white paper|our (?:research )?paper|paper (?:for|describing) this",context,re.I):
+            rules["project_paper"] = 65
+        if "structured" in rules and ("title" in rules or re.search(r"please cite|cite (?:us|this)",context,re.I)):
+            rules["project_citation"] = 50
+        if label and re.search(r"supported (?:algorithms|methods|models)|algorithms supported|implemented methods",best.get("section",""),re.I):
+            rules["supported_method"] = 75
+            brand = title.partition(":")[0]
+            if ":" in title and re.fullmatch(r"[A-Za-z0-9-]{4,}",brand) and brand.lower() not in label[1].lower():
+                rules["check_method_name"] = -65
+        if "official" in rules:
+            rules["official"] = max(35,75-sum(v for k,v in rules.items() if k!="official" and v>0))
+    total = sum(rules.values())
+    if not row["software"] or any(v<0 for v in rules.values()):
+        total = min(total,49)
+    return max(0,min(100,total)),path,rules
+
+
+def eligible(value,rules):
+    return value>=75 and bool(set(rules)&{"official","implementation","project_paper","project_citation","supported_method"})
 
 
 def site(items):

@@ -70,3 +70,24 @@ class Discovery(unittest.TestCase):
             with self.assertRaises(HTTPError):
                 run("discover")
             write.assert_not_called()
+
+    def test_reviewed_cohort(self):
+        from publish import eligible
+        from scout import load
+        cohort=load("calibration")
+        self.assertEqual(len(cohort),22)
+        for case in cohort:
+            pid=case["paper"]
+            row=dict(name=case["name"],software=True,tests=case["tests"],
+                     cache={"README.md":{"evidence":{pid:case}}})
+            value,_,rules=score(row,pid,{})
+            self.assertEqual(eligible(value,rules),case["approved"],pid)
+
+    def test_weak_evidence(self):
+        from publish import eligible
+        for software,body in [(False,"Official implementation arXiv:2410.05779"),
+                              (True,"Official implementation sample input arXiv:2410.05779"),
+                              (True,"# Related work\n[Other](https://arxiv.org/abs/2410.05779)")]:
+            row=dict(name="Org/Repo",software=software,tests=True,cache={"README.md":{"evidence":citations(body)}})
+            value,_,rules=score(row,"2410.05779",{})
+            self.assertFalse(eligible(value,rules))

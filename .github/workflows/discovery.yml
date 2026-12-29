@@ -4,7 +4,7 @@ on:
     inputs:
       mode:
         type: choice
-        options: [discover, daily, papers, weekly]
+        options: [discover, daily, papers, weekly, review]
         default: discover
   schedule:
     - cron: '13 1,13 * * *'
@@ -37,9 +37,10 @@ jobs:
         run: |
           if [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_EVENT_MESSAGE" == "Run arXiv monitoring now" ]]; then MODE=papers; fi
           if [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_EVENT_MESSAGE" == "Run weekly review now" ]]; then MODE=weekly; fi
+          if [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_EVENT_MESSAGE" == "Run weekly review on current evidence" ]]; then MODE=review; fi
           echo "Running $MODE" >> "$GITHUB_STEP_SUMMARY"
           echo "SCAN_MODE=$MODE" >> "$GITHUB_ENV"
-          python3 scout.py "$MODE"
+          if [[ "$MODE" != review ]]; then python3 scout.py "$MODE"; fi
       - run: python3 refresh.py
       - name: Save discovery evidence and reports
         run: |
@@ -49,13 +50,14 @@ jobs:
           git diff --cached --quiet || git commit -m 'Update research evidence and review backlog'
           git push origin HEAD:main
       - name: Open weekly review draft
-        if: env.SCAN_MODE == 'weekly'
+        if: env.SCAN_MODE == 'weekly' || env.SCAN_MODE == 'review'
         run: |
           python3 propose.py
           git diff --quiet decisions.json && exit 0
-          if git ls-remote --exit-code origin refs/heads/review/research >/dev/null; then exit 0; fi
-          git switch -c review/research
+          if [[ -n "$(gh pr list --state open --json headRefName --jq '.[] | select(.headRefName | startswith("review/research-")) | .headRefName')" ]]; then exit 0; fi
+          branch="review/research-$GITHUB_RUN_ID"
+          git switch -c "$branch"
           git add decisions.json
           git commit -m 'Propose high-scoring research connections for human review'
           git push origin HEAD
-          gh pr create --draft --head review/research --base main --title 'Review research connections' --body 'Inspect each proposed pair against DISCOVERY.md. Replace pending decisions with reviewed classifications or remove them before merging. Delete this branch after review.'
+          gh pr create --draft --head "$branch" --base main --title 'Review research connections' --body 'Inspect each proposed pair against DISCOVERY.md. Replace pending decisions with reviewed classifications or remove them before merging. Delete this branch after review.'

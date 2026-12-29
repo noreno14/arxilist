@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 from evidence import decisions
-from publish import score
+from publish import score, eligible
 from scout import load
 
 
@@ -18,7 +18,7 @@ def propose():
             if (name.lower(),pid) in known:
                 continue
             value,_,rules = score(row,pid,state.get("papers",{}).get(pid,{}))
-            if value>=75 and ("official" in rules or "implementation" in rules):
+            if eligible(value,rules):
                 suggestions.append((value,name,pid))
     for value,name,pid in sorted(suggestions,reverse=True)[:12]:
         extra.append(dict(name=name,paper=pid,status="pending",score=value))
