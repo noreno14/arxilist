@@ -1,0 +1,20 @@
+{
+  "organizations": [
+    "HKUDS"
+  ],
+  "approved": {
+    "HKUDS/AI-Researcher": [
+      "Search",
+      "Falls back to arXiv for literature searches without API keys."
+    ],
+    "HKUDS/DeepInnovator": [
+      "Datasets",
+      "Downloads papers by arXiv category for research idea generation."
+    ],
+    "HKUDS/Litewrite": [
+      "Writing",
+      "Searches arXiv and imports papers into a writing workspace."
+    ]
+  },
+  "rejected": []
+}
