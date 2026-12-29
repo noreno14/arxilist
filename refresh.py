@@ -33,7 +33,7 @@ def get(path):
             time.sleep(int(err.headers.get("Retry-After", 2 ** attempt)))
 
 
-def scan(config, state):
+def scan(config, state, full=False):
     old = state["repos"]
     current = {}
     changed = new = 0
@@ -50,7 +50,7 @@ def scan(config, state):
                 prev = old.get(name, {})
                 pushed = repo["pushed_at"]
                 row = dict(prev)
-                if "push" not in prev or pushed != prev["push"] or repo["default_branch"] != prev.get("branch"):
+                if full or "push" not in prev or pushed != prev["push"] or repo["default_branch"] != prev.get("branch"):
                     try:
                         doc = get(f"repos/{name}/readme")
                     except HTTPError as err:
@@ -73,7 +73,7 @@ def scan(config, state):
     state["repos"] = current
     state["history"] = (state["history"] + [dict(
         utc=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-        run=os.getenv("GITHUB_RUN_ID"), scanned=len(current), new=new, changed=changed,
+        full=full, run=os.getenv("GITHUB_RUN_ID"), scanned=len(current), new=new, changed=changed,
         matches=sum(bool(r["papers"]) for r in current.values()))])[-12:]
 
 
@@ -149,7 +149,7 @@ if __name__ == "__main__":
     config = json.loads(Path("catalogue.json").read_text())
     state = json.loads(Path("state.json").read_text())
     if "--scan" in sys.argv:
-        scan(config, state)
+        scan(config, state, full="--full" in sys.argv or os.getenv("GITHUB_EVENT_NAME") in ("workflow_dispatch", "schedule") or not any(h.get("full") for h in state["history"]))
     readme, review = render(config, state)
     Path("README.md").write_text(readme)
     Path("REVIEW.md").write_text(review)
