@@ -17,6 +17,21 @@ if(size()!==data.filter(v=>Object.values(v).join(" ").includes(paper)).length)th
 el("query").value="";
 el("category").value=data[0].category;draw();
 if(size()!==data.filter(v=>v.category===data[0].category).length)throw Error("category");
+el("kind").value=data[0].kind;draw();
+if(size()!==data.filter(v=>v.category===data[0].category&&v.kind===data[0].kind).length)throw Error("combined");
+el("category").value=el("kind").value="";
+el("query").value="https://arxiv.org/pdf/"+paper+"v2.pdf";draw();
+if(size()!==data.filter(v=>v.paper===paper).length)throw Error("paper URL");
+el("query").value="no-results-374962";draw();
+if(size()||el("empty").hidden)throw Error("empty");
+el("query").value="";draw();
+for(const view of ["list","grid"]){
+ el(view).click();
+ if(document.documentElement.scrollWidth>innerWidth)throw Error(view+" overflow");
+}
+const sample=document.querySelector(".art");
+landscape(sample,3);
+if(!sample.style.maskImage)throw Error("pixel scene");
 if(document.documentElement.scrollWidth>innerWidth)throw Error("horizontal overflow");
 document.body.dataset.verified="yes";
 </script>

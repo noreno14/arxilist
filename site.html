@@ -1,34 +1,232 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>arxilist · Research software</title>
+<meta name="theme-color" content="#0e1010">
 <style>
-body{max-width:70rem;margin:auto;padding:4vw;background:#f7f6f0;color:#142e2b;font:17px/1.5 system-ui}
-h1{font: bold 3rem Georgia;margin:0}header{border-bottom:3px solid;padding-bottom:1.4rem}
-input,select{box-sizing:border-box;font:inherit;padding:.6rem;border:1px solid #79918a;background:white;max-width:100%;margin:.3rem 0}
-input{width:24rem;box-sizing:border-box}article{display:grid;grid-template-columns:2fr 4fr 1fr;gap:1rem;padding:1.1rem 0;border-top:1px solid #abc2b8}
-a{color:#006052;font-weight:600;overflow-wrap:anywhere}small{display:block;color:#546862}
-@media(max-width:700px){article{display:block}input,select{width:100%}}
-</style>
-<header><h1>arxilist</h1><p>Research software, linked to the papers behind it.</p>
-<input id="query" type="search" aria-label="Search projects and paper IDs" placeholder="Search projects, methods or arXiv IDs">
-<select id="category" aria-label="Category"><option value="">All categories</option></select>
-<select id="kind" aria-label="Relationship"><option value="">All relationships</option></select></header>
-<p id="count" aria-live="polite"></p><main></main>
+:root{color-scheme:dark;--aqua:#85ced1;--ink:#091819;--line:#393f3e;--muted:#a9b3b0;--mono:13px/1.35 "SFMono-Regular",Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(1240px,91%);background:#0e1010;color:#f1f0e9;font:16px/1.45 Arial,sans-serif}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;background:repeating-linear-gradient(0deg,#0000000c 0 1px,transparent 1px 4px)}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+button,input,select{color:inherit;font:inherit;background:none;border:0;border-radius:0;min-width:0}
+button,select{cursor:pointer}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+nav,.tools,.meta,.foot,.views,.filters,.search{display:flex;align-items:center}
+nav{position:relative;margin:18px 0 0;padding:10px 18px;gap:26px;background:#1a1d1c;border:1px solid #343938;box-shadow:inset 0 0 0 4px #151717,0 5px 14px #0004}
+nav,.tag,.meta,.foot,.tools,.filters,button,kbd{font:var(--mono);letter-spacing:.045em}
+nav,button,.tag,.meta,.foot{text-transform:uppercase}
+.brand{font:bold 23px Georgia,serif;text-transform:lowercase;letter-spacing:-.04em;margin-right:auto}
+.brand b{color:var(--aqua)}
+.logo{position:absolute;left:50%;transform:translateX(-50%);width:35px;fill:var(--aqua)}
+.primary{background:var(--aqua);color:var(--ink);padding:10px 16px;font-weight:bold;clip-path:polygon(5px 0,calc(100% - 5px) 0,calc(100% - 5px) 4px,100% 4px,100% calc(100% - 4px),calc(100% - 5px) calc(100% - 4px),calc(100% - 5px) 100%,5px 100%,5px calc(100% - 4px),0 calc(100% - 4px),0 4px,5px 4px)}
+.primary:hover{background:#ace7e7}
+.primary:focus-visible{outline:3px solid #102326;outline-offset:-6px}header{text-align:center;padding:clamp(38px,5vw,77px) 0 40px;position:relative}
+#sky{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;z-index:-1}
+h1{font:normal clamp(38px,4.9vw,76px)/1.07 Georgia,"Times New Roman",serif;letter-spacing:-.05em;margin:0 auto 15px;text-wrap:balance}
+h1 em{color:var(--aqua);font-weight:normal}
+header p{margin:0 auto 33px;color:#c0c6c2;font-size:clamp(16px,1.35vw,20px);text-wrap:balance}
+form{width:min(840px,100%);margin:auto}
+.search{position:relative;gap:15px;padding:8px 9px 8px 19px;background:#191e1e;border:1px solid #687c7a;box-shadow:0 0 0 4px #0e1010,0 0 0 5px #354342}
+.search:focus-within{border-color:var(--aqua);box-shadow:0 0 0 4px #0e1010,0 0 0 5px var(--aqua)}
+.search svg{width:24px;flex-shrink:0;color:var(--aqua)}
+input{width:100%;font-size:18px;outline:none}
+input::placeholder{color:#aab5b4}
+kbd{padding:1px 7px;border:1px solid #52605e;color:#b1bfbd}
+.search button{height:44px;padding-inline:24px}
+.filters{justify-content:center;gap:12px;margin-top:22px}
+select{max-width:45%;background:#151919;border:1px solid var(--line);padding:10px 9px;min-height:40px}
+select:hover,select.active{border-color:var(--aqua);color:var(--aqua)}
+#reset{color:var(--aqua);padding:10px}
+[hidden]{display:none!important}
+.tools,.meta,.foot{justify-content:space-between}
+.tools{margin:4px 0 18px;color:var(--muted);gap:10px}
+#count{margin:0}
+#count:before{content:"";display:inline-block;width:7px;height:7px;background:var(--aqua);margin-right:10px}
+.views{gap:4px}
+.views button{border:1px solid var(--line);padding:8px 11px;display:flex;align-items:center;gap:8px}
+.views [aria-pressed=true]{color:var(--aqua);border-color:var(--aqua);background:#182728}
+.views svg{width:15px;fill:currentColor}
+main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding-bottom:50px}
+article{position:relative;display:flex;flex-direction:column;min-width:0;padding:21px;background:#161918;border:1px solid #414846;--accent:var(--aqua);--secondary:#b7c1bc;--border:#394442;--corner:#73827f}
+article:before,.search:before{content:"";position:absolute;inset:-5px;background:linear-gradient(var(--corner,var(--aqua)) 0 0) 0 0/9px 9px,linear-gradient(var(--corner,var(--aqua)) 0 0) 100% 0/9px 9px,linear-gradient(var(--corner,var(--aqua)) 0 0) 0 100%/9px 9px,linear-gradient(var(--corner,var(--aqua)) 0 0) 100% 100%/9px 9px;background-repeat:no-repeat;pointer-events:none}
+.meta{color:var(--accent);font-size:12px;gap:6px;flex-wrap:wrap}
+.meta span:last-child{color:var(--secondary);letter-spacing:0}
+.art{width:100%;height:clamp(106px,10.5vw,145px);margin:14px 0 16px;image-rendering:pixelated;color:var(--accent);mask-repeat:no-repeat}
+h2{font:normal clamp(25px,2.1vw,34px)/1.14 Georgia,serif;letter-spacing:-.035em;margin:0;overflow-wrap:anywhere}
+h2 small{font:var(--mono);display:block;letter-spacing:0;color:var(--secondary);margin-bottom:5px}
+.desc{color:var(--secondary);margin:10px 0 22px;overflow-wrap:anywhere}
+.foot{border-top:1px solid var(--border);padding-top:14px;margin-top:auto;gap:10px;flex-wrap:wrap;color:var(--accent)}
+.foot a{padding:3px 0}
+.foot a+a{color:inherit}
+main:not(.list) article:is(:hover,:focus-within),main:not(.list):not(:has(article:hover,article:focus-within)) article:first-child{background:var(--aqua);color:var(--ink);--secondary:#153d3f;--accent:#0a2526;--border:#47898d;--corner:var(--aqua);border-color:var(--ink);box-shadow:0 0 0 3px var(--aqua)}
+main.list{display:block}
+.list article{display:grid;grid-template-columns:1.2fr 2fr 1fr;gap:6px 24px;align-items:center;padding:18px 10px;background:none;border:0;border-top:1px solid var(--line)}
+.list article:hover{background:#181f1f}
+.list .art,.list article:before{display:none}
+.list h2{grid-area:1/1/3/2;font-size:23px}
+.list .desc{grid-column:2;margin:0}
+.list .foot{grid-area:1/3/3/4;border:0;margin:0;padding:0;justify-content:end}
+.list .meta{grid-column:2;justify-content:start;gap:15px}
+#empty{text-align:center;padding:50px 0}
+#empty button{margin-top:24px}
+@media(max-width:980px){main{grid-template-columns:repeat(2,minmax(0,1fr))}.list article{grid-template-columns:1fr 1.5fr}.list .foot{grid-area:3/2;justify-content:start}nav{gap:14px}}
+@media(max-width:720px){body{width:90%}nav{padding:10px 12px;gap:12px;font-size:11px}.logo{position:static;transform:none;width:24px;order:-1}.brand{font-size:21px}nav .primary{padding:9px}header{padding:38px 0 26px}header p{margin-bottom:24px}kbd,.search svg{display:none}.search{padding:6px 6px 6px 11px;gap:3px}.search button{padding:8px 12px;font-size:12px}input{font-size:16px}.filters{gap:8px;flex-wrap:wrap}.filters select{max-width:none;flex:1 1 43%;width:45%;padding:8px 4px;letter-spacing:0}main{grid-template-columns:minmax(0,1fr)}.tools{font-size:12px;letter-spacing:0}.views button{padding:10px}.views span{display:none}.list article{display:flex;align-items:stretch;gap:12px;padding:17px 4px}.list .foot{justify-content:space-between}.art{height:128px}}
+@media(max-width:400px){nav .stats{display:none}.tools{font-size:11px}#count:before{display:none}}
+</style></head>
+<body>
+<nav aria-label="Main"><a class="brand" href="./">arxi<b>list</b></a>
+<svg class="logo" viewBox="0 0 32 32" aria-hidden="true" shape-rendering="crispEdges"><path d="M12 0h8v2h5v3h4v5h2v12h-2v5h-4v3h-5v2h-8v-2H7v-3H3v-5H1V10h2V5h4V2h5z"/><path fill="#102223" d="M7 8h5v4h3v3h2v-3h3V8h5v5h-3v3h-3v2h3v3h3v4h-5v-3h-3v-3h-2v3h-3v3H7v-4h3v-3h3v-2h-3v-3H7z"/></svg>
+<a class="stats" href="https://github.com/noreno14/arxilist/blob/main/ANALYTICS.md">Analytics</a><a class="primary" href="https://github.com/noreno14/arxilist">GitHub ↗</a></nav>
+<header><canvas id="sky" aria-hidden="true"></canvas>
+<h1>Find the code behind <em>the paper.</em></h1>
+<p>Explore research software linked to the arXiv papers it builds on.</p>
+<form role="search">
+<div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg>
+<input id="query" type="search" aria-label="Search projects and paper IDs" placeholder="Search projects, methods or arXiv IDs" autocomplete="off"><kbd>/</kbd><button class="primary">Search</button></div>
+<div class="filters"><select id="category" aria-label="Category"><option value="">All categories</option></select>
+<select id="kind" aria-label="Relationship"><option value="">All relationships</option></select><button id="reset" type="reset" hidden>Clear</button></div>
+</form></header>
+<div class="tools"><p id="count" aria-live="polite"></p><div class="views" role="group" aria-label="Layout">
+<button id="grid" aria-label="Grid view" aria-pressed="true"><svg viewBox="0 0 15 15"><path d="M0 0h6v6H0zM9 0h6v6H9zM0 9h6v6H0zM9 9h6v6H9z"/></svg><span>Grid</span></button>
+<button id="list" aria-label="List view" aria-pressed="false"><svg viewBox="0 0 15 15"><path d="M0 0h15v3H0zM0 6h15v3H0zM0 12h15v3H0z"/></svg><span>List</span></button></div></div>
+<main id="results"></main><section id="empty" hidden><h2>No matching research links</h2><p>Try a shorter query or clear your filters.</p><button class="primary">Clear search</button></section>
 <script>
 const data=/*DATA*/;
 const el=id=>document.getElementById(id);
-for(const field of ["category","kind"]) for(const v of [...new Set(data.map(r=>r[field]))].sort())
- el(field).add(new Option(v==="legacy"?"Unclassified":v.replaceAll("_"," "),v));
-function draw(){
- const main=document.querySelector("main");main.replaceChildren();
- for(const r of data){
- if(["category","kind"].some(k=>el(k).value&&el(k).value!==r[k])||
- !Object.values(r).join(" ").toLowerCase().includes(el("query").value.toLowerCase().trim()))continue;
+// Draw low-resolution, seeded landscapes. The same research pair keeps its scene after filtering.
+function landscape(node,seed,sky=false){
+ const w=sky?520:176,h=sky?154:72;
+ const canvas=sky?node:document.createElement("canvas");
+ canvas.width=w;canvas.height=h;
+ const pen=canvas.getContext("2d");
+ let state=seed;
+ const rand=()=>((state=Math.imul(state,1664525)+1013904223>>>0)/4294967296);
+ function pixel(x,y,a=1,b=1,opacity=1){
+  pen.globalAlpha=opacity;pen.fillStyle="#85ced1";pen.fillRect(Math.round(x),Math.round(y),a,b)
+ }
+ function line(x,y,u,v,alpha=1){
+  const n=Math.max(Math.abs(u-x),Math.abs(v-y),1);
+  for(let i=0;i<=n;i++)pixel(x+(u-x)*i/n,y+(v-y)*i/n,1,1,alpha)
+ }
+ for(let i=0;i<(sky?235:60);i++){
+  const x=rand()*w,y=rand()*h;
+  if(sky&&x>55&&x<w-55)continue;
+  const a=rand()*(sky?.42:.72);
+  pixel(x,y,1,1,a);
+  if(i%14===0){pixel(x-2,y,5,1,a*.65);pixel(x,y-2,1,5,a*.65)}
+ }
+ if(sky)return;
+ const cx=49+Math.floor(rand()*78),cy=19+Math.floor(rand()*8),r=12+Math.floor(rand()*9);
+ for(let y=-r;y<=r;y++)for(let x=-r;x<=r;x++){
+  const d=x*x+y*y,edge=d>(r-1)*(r-1);
+  if(d<=r*r&&(edge||rand()<.52-x/r*.34-y/r*.18))
+   pixel(cx+x,cy+y,1,1,edge?.95:.65+.27*Math.sin(y+seed))
+ }
+ if(seed%3!==1)for(let i=0;i<400;i++){
+  const x=Math.cos(i/63)*r*1.85,y=Math.sin(i/63)*r*.28;
+  if(y>0||x*x+y*y>r*r)pixel(cx+x,cy+y-x*.29,1,2,.86)
+ }
+ for(let k=0;k<3;k++){
+  let y=40+k*11;
+  for(let x=0;x<w;x++){
+   y+=(rand()-.49)*3+(40+k*11-y)*.15;
+   const top=Math.round(y+Math.sin(x*.09+seed+k)*5+Math.cos(x*.17+k)*3);
+   pen.clearRect(x,top,1,h);
+   pixel(x,top,1,1,.4+k*.26);
+   for(let j=top+1;j<h;j++)if(rand()<.4/(1+(j-top)*.22))pixel(x,j,1,1,.3+k*.25)
+  }
+ }
+ const x=cx<88?122:54;
+ if(seed%3===0){
+  for(let i=-15;i<=15;i++){
+   const height=Math.round(Math.sqrt(225-i*i));
+   pen.clearRect(x+i,46-height,1,height+16);
+   pixel(x+i,46-height,1,height,i%4===0?.85:.35)
+  }
+  for(let j=46;j<62;j+=3)pixel(x-16,j,33,1,.84)
+  line(x,36,x+15,23);line(x+1,36,x+16,23)
+  pixel(x-3,52,6,10);pixel(x-18,62,37,2)
+ }else if(seed%3===1){
+  for(let i=0;i<12;i++){
+   const left=x+i*5-30,high=Math.floor(rand()*26)+6;
+   pen.clearRect(left,63-high,5,high);
+   pixel(left,63-high,4,high,.33);pixel(left,63-high,4)
+   for(let j=0;j<high-2;j+=3)if(rand()>.36)pixel(left+1,65-high+j,2)
+   if(i%4===0)pixel(left+2,57-high,1,7)
+  }
+ }else{
+  for(const [offset,height] of [[-18,22],[0,42],[19,27]]){
+   const b=x+offset,t=62-height;
+   for(let j=0;j<height;j+=6){
+    let a=Math.floor(j/7)+1;line(b-a,t+j,b+a,t+j);line(b-a,t+j,b+a,t+j+6);line(b+a,t+j,b-a,t+j+6)
+   }
+   line(b,t,b-6,64);line(b,t,b+6,64);pixel(b,t-7,1,9);pixel(b-1,t-8,3,2)
+  }
+ }
+ for(let i=0;i<22;i++)for(let j=0;j<h;j++)if(rand()>i/22){
+  pen.clearRect(i,j,1,1);pen.clearRect(w-1-i,j,1,1)
+ }
+ node.style.background="var(--accent)";
+ node.style.maskImage="url("+canvas.toDataURL()+")";node.style.maskSize="100% 100%";
+}
+landscape(el("sky"),31,true);
+const observer=new IntersectionObserver(entries=>{
+ for(const item of entries)if(item.isIntersecting){
+  const node=item.target;observer.unobserve(node);landscape(node,Number(node.dataset.seed))
+ }
+},{rootMargin:"240px"});
+const fields=["category","kind"],main=el("results"),query=el("query"),form=document.querySelector("form");
+const pretty=v=>v==="legacy"?"Unclassified":v.replaceAll("_"," ");
+for(const field of fields)for(const v of [...new Set(data.map(r=>r[field]))].sort())
+ el(field).add(new Option(pretty(v),v));
+const rows=data.map((r,i)=>{
  const row=document.createElement("article");
- function add(tag,text,url){const a=document.createElement(tag);a.textContent=text;if(url)a.href=url;row.append(a);return a}
- const a=add("a",r.name,"https://github.com/"+r.name);
- const sub=document.createElement("small");sub.textContent=[r.category,r.maintenance].filter(Boolean).join(" · ");a.append(sub);
- const desc=add("div",r.summary);
- if(r.evidence){const link=document.createElement("a");link.href="https://github.com/"+r.name+"/blob/HEAD/"+r.evidence;link.textContent="Source";desc.append(" ",link)}add("a",r.paper,"https://arxiv.org/abs/"+r.paper);main.append(row)}
- el("count").textContent=new Set([...main.querySelectorAll("article > a:first-child")].map(a=>a.href)).size+" projects · "+main.children.length+" research links"}
-document.addEventListener("input",draw);draw();
-</script></html>
+ function add(parent,tag,text,cls,url){
+  const node=document.createElement(tag);node.textContent=text;
+  if(cls)node.className=cls;if(url)node.href=url;parent.append(node);return node
+ }
+ const meta=add(row,"div","","meta");
+ add(meta,"span",r.category);add(meta,"span",r.maintenance?"Archived":pretty(r.kind));
+ const art=add(row,"div","","art");art.setAttribute("aria-hidden","true");art.dataset.seed=String(i+3);
+ const h=add(row,"h2",""),repo="https://github.com/"+r.name;
+ const [owner,name]=r.name.split("/");
+ const link=add(h,"a","","",repo);add(link,"small",owner+" /");link.append(name+" ↗");
+ add(row,"p",r.summary,"desc");
+ const foot=add(row,"div","","foot");
+ add(foot,"a","arXiv "+r.paper+" ↗","","https://arxiv.org/abs/"+r.paper);
+ add(foot,"a",r.evidence?"Source ↗":"README ↗","",r.evidence?repo+"/blob/HEAD/"+r.evidence:repo+"#readme");
+ const haystack=[r.name,r.summary,r.paper,r.category,pretty(r.kind),r.maintenance].join(" ").toLowerCase();
+ return {r,row,art,haystack}
+});
+function draw(){
+ const terms=query.value.trim().toLowerCase().replace(/(?:https?:\/\/)?(?:www\.)?arxiv\.org\/(?:abs|pdf|html)\/|arxiv:\s*/g,"").replace(/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?(?=$|\s)/g,"$1").split(/\s+/);
+ const projects=new Set(),frag=document.createDocumentFragment();
+ observer.disconnect();
+ for(const {r,row,art,haystack} of rows){
+  if(fields.some(k=>el(k).value&&el(k).value!==r[k])||!terms.every(t=>haystack.includes(t)))continue;
+  projects.add(r.name);frag.append(row);
+  if(!art.style.maskImage)observer.observe(art)
+ }
+ main.replaceChildren(frag);
+ const n=main.childElementCount;
+ el("empty").hidden=n!==0;
+ el("count").textContent=projects.size+" project"+(projects.size===1?"":"s")+" · "+n+" research link"+(n===1?"":"s");
+ el("reset").hidden=!query.value&&!fields.some(k=>el(k).value);
+ for(const k of fields)el(k).classList.toggle("active",Boolean(el(k).value))
+}
+form.addEventListener("input",draw);
+form.onsubmit=e=>{e.preventDefault();draw();el("count").scrollIntoView({block:"start"})};
+form.onreset=()=>requestAnimationFrame(()=>{draw();query.focus()});
+el("empty").querySelector("button").onclick=()=>form.reset();
+for(const view of ["grid","list"])el(view).onclick=()=>{
+ main.classList.toggle("list",view==="list");
+ for(const k of ["grid","list"])el(k).setAttribute("aria-pressed",String(k===view))
+};
+document.addEventListener("keydown",e=>{
+ if(e.key==="/"&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&document.activeElement!==query){e.preventDefault();query.focus()}
+ if(e.key==="Escape"&&document.activeElement===query){query.value="";draw()}
+});
+draw();
+</script></body></html>
