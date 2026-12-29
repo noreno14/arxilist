@@ -53,11 +53,11 @@ jobs:
         if: env.SCAN_MODE == 'weekly' || env.SCAN_MODE == 'review'
         run: |
           python3 propose.py
-          git diff --quiet decisions.json && exit 0
+          if git diff --quiet decisions.json; then echo "No qualifying pairs." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
           if [[ -n "$(gh pr list --state open --json headRefName --jq '.[] | select(.headRefName | startswith("review/research-")) | .headRefName')" ]]; then exit 0; fi
-          branch="review/research-$GITHUB_RUN_ID"
+          branch="review/research-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
           git switch -c "$branch"
           git add decisions.json
           git commit -m 'Propose high-scoring research connections for human review'
           git push origin HEAD
-          gh pr create --draft --head "$branch" --base main --title 'Review research connections' --body 'Inspect each proposed pair against DISCOVERY.md. Replace pending decisions with reviewed classifications or remove them before merging. Delete this branch after review.'
+          gh pr create --draft --head "$branch" --base main --title 'Review research connections' --body 'Inspect each proposed pair against DISCOVERY.md. Replace pending decisions with reviewed classifications or remove them before merging. Delete this branch after review.' | tee -a "$GITHUB_STEP_SUMMARY"
