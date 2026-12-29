@@ -14,6 +14,7 @@ No pending matches in this snapshot.
 
 | UTC | Scanned | Matches | New matches | README changes |
 |---|---:|---:|---:|---:|
+| 2026-12-29T21:20:33+00:00 | 93 | 62 | 0 | 0 |
 | 2026-12-29T21:11:31+00:00 | 93 | 62 | 0 | 0 |
 | 2026-12-29T21:05:45+00:00 | 93 | 62 | 0 | 0 |
 | 2026-12-29T20:56:41+00:00 | 93 | 62 | 0 | 0 |
@@ -22,4 +23,4 @@ No pending matches in this snapshot.
 | 2026-12-29T20:42:36+00:00 | 93 | 62 | 0 | 0 |
 | 2026-12-29T20:39:26+00:00 | 93 | 62 | 57 | 0 |
 
-[Cross-source queue (369 pairs)](DISCOVERY.md)
+[Cross-source queue (0 pairs)](DISCOVERY.md)

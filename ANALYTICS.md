@@ -1,43 +1,61 @@
 # Catalogue analytics
 
-60 projects · 78 approved pairs · 77 distinct papers
+204 projects · 351 approved pairs · 345 distinct papers
 
 ~~~text
-Recommendation      [####............] 21/78
-Reinforcement learning [###.............] 17/78
-Agents              [##..............] 9/78
-Graph learning      [##..............] 8/78
-Spatiotemporal models [#...............] 7/78
-Retrieval           [#...............] 6/78
-Scientific discovery [#...............] 3/78
-Language models     [................] 2/78
-Multimedia          [................] 2/78
-Clustering          [................] 1/78
-Coding              [................] 1/78
-Education           [................] 1/78
+Agents              [##..............] 43/351
+Model efficiency    [##..............] 39/351
+Evaluation          [##..............] 36/351
+Computer vision     [#...............] 29/351
+Reinforcement learning [#...............] 25/351
+Language models     [#...............] 24/351
+Recommendation      [#...............] 23/351
+Scientific computing [#...............] 18/351
+Multimodal models   [#...............] 14/351
+Graph learning      [#...............] 11/351
+Machine learning    [#...............] 11/351
+Scientific discovery [................] 9/351
+Robotics            [................] 8/351
+Retrieval           [................] 7/351
+Spatiotemporal models [................] 7/351
+Video compression   [................] 7/351
+Coding              [................] 6/351
+Video generation    [................] 6/351
+Speech              [................] 5/351
+Image compression   [................] 4/351
+Privacy             [................] 4/351
+Image generation    [................] 3/351
+Multimedia          [................] 2/351
+Optimization        [................] 2/351
+Reasoning           [................] 2/351
+Visualization       [................] 2/351
+Causal inference    [................] 1/351
+Clustering          [................] 1/351
+Education           [................] 1/351
+Programming languages [................] 1/351
 ~~~
 
 ## Discovery
 
-369 pending pairs · 0 repos awaiting inspection · 0 unresolved search windows
+0 pending pairs · 0 repos awaiting inspection · 0 unresolved search windows
 
 | Source | Inspected | Pairs | Approved | Rejected |
 |---|---:|---:|---:|---:|
 | 2612.45385 in:readme | 3 | 0 | 0 | 0 |
 | 2612.45386 in:readme | 3 | 0 | 0 | 0 |
-| 2612.45387 in:readme | 6 | 1 | 0 | 0 |
+| 2612.45387 in:readme | 6 | 1 | 1 | 0 |
 | 2612.45388 in:readme | 4 | 0 | 0 | 0 |
 | 2612.45391 in:readme | 7 | 0 | 0 | 0 |
 | 2612.45392 in:readme | 2 | 0 | 0 | 0 |
-| arxiv in:readme org:NVIDIA | 35 | 94 | 0 | 0 |
-| arxiv in:readme org:microsoft | 100 | 241 | 0 | 0 |
+| arxiv in:readme org:NVIDIA | 35 | 94 | 80 | 14 |
+| arxiv in:readme org:microsoft | 100 | 241 | 168 | 73 |
 | arxiv:2311.16716 | 1 | 1 | 1 | 0 |
 | arxiv:2406.11781 | 1 | 1 | 1 | 0 |
 | arxiv:2612.45329 | 1 | 0 | 0 | 0 |
 | arxiv:2612.45337 | 1 | 0 | 0 | 0 |
 | arxiv:2612.45376 | 1 | 0 | 0 | 0 |
-| facebookresearch | 29 | 28 | 21 | 1 |
-| google-research | 27 | 27 | 0 | 0 |
+| facebookresearch | 29 | 28 | 25 | 3 |
+| google-research | 27 | 27 | 20 | 7 |
 
 ## Recent runs
 
@@ -51,12 +69,16 @@ Education           [................] 1/78
 
 ## Papers with multiple projects
 
+- [2306.03838](https://arxiv.org/abs/2306.03838) · 3
 - [2502.05957](https://arxiv.org/abs/2502.05957) · 2
+- [2508.16401](https://arxiv.org/abs/2508.16401) · 2
+- [2404.06654](https://arxiv.org/abs/2404.06654) · 2
+- [2202.11214](https://arxiv.org/abs/2202.11214) · 2
 
 ## Cross-source quality
 
-- GitHub calls per active approval: 30.6 (703/23)
-- Rejected among reviewed pairs: 1/24
-- Median repository creation relative to publication: 1 days (2 pairs)
+- GitHub calls per active approval: 2.4 (703/296)
+- Rejected among reviewed pairs: 97/393
+- Median repository creation relative to publication: 0 days (3 pairs)
 - Archived or unavailable repositories: 22
 - Duplicate discovery events: 12 since tracking began.
