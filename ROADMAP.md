@@ -44,3 +44,20 @@ Discovery runs every 12 hours. Paper monitoring and changed-repository checks ru
 ### Verification
 
 [Discovery](https://github.com/noreno14/arxilist/actions/runs/52611996304) persisted its second batch. [Refresh](https://github.com/noreno14/arxilist/actions/runs/52611996115) verified the rendered viewer at desktop and mobile widths and saved the baseline. The optional P2-10 evaluator now supports disjoint train/test splits and per-class reporting. Real-world accuracy remains unmeasured.
+
+### Live rollout and review audit · 29 December 2026
+
+[Paper monitoring](https://github.com/noreno14/arxilist/actions/runs/52612949985) saved 70 metadata records, including the recent sample and approved-paper lookups. [Weekly reconciliation](https://github.com/noreno14/arxilist/actions/runs/52613220737) ran the draft step with no qualifying suggestions. No PR was created. Both jobs process bounded batches. An enqueued repository has not necessarily been inspected.
+
+[The 22-pair review](https://github.com/noreno14/arxilist/commit/4407a3421db22faa5c938b13216a208cf39d0e1a) added 21 links across Faiss, kbc and ReAgent. ReAgent is marked archived based on the maintainer notice. The Dueling Double DQN link did not establish the full Rainbow method. Six later discoveries remain separate.
+
+| Heuristic score | Accepted | Rejected |
+|---:|---:|---:|
+| 0 | 1 | 0 |
+| 10 | 16 | 1 |
+| 25 | 1 | 0 |
+| 35 | 3 | 0 |
+
+At 75 points the draft rule recovered 0 of 21 accepted pairs. Precision is undefined because no pairs were suggested. Most observations come from one repository. A lower threshold alone cannot separate the 10-point examples. Evaluate named algorithm lists against implementation evidence on additional independently labeled projects before changing the rule. These are editorial decisions from an assistant review, not independent human labels for a semantic model.
+
+[Pages](https://noreno14.github.io/arxilist/) publishes only the generated viewer after unit and browser tests. The main catalogue remains readable on GitHub.
