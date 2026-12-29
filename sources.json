@@ -1,0 +1,12 @@
+{
+  "labs": ["facebookresearch", "google-research", "allenai", "deepseek-ai", "QwenLM", "THUDM", "OpenBMB", "Stanford-ILIAD"],
+  "queries": [
+    "arxiv in:readme org:microsoft", "arxiv in:readme org:NVIDIA", "arxiv in:readme org:microsoftresearch",
+    "arxiv in:readme", "arxiv \"official implementation\" in:readme", "arxiv \"based on\" in:readme",
+    "arxiv \"our paper\" in:readme", "arxiv \"technical report\" in:readme", "arxiv reimplementation in:readme",
+    "arxiv \"implementation of\" in:readme", "arxiv \"paper and code\" in:readme"
+  ],
+  "topics": ["rag","ai-agents","llm","reasoning","multimodal","reinforcement-learning","inference","robotics"],
+  "categories": ["cs.AI","cs.CL","cs.LG","cs.CV","cs.IR","cs.RO","cs.MA","stat.ML"],
+  "batch": 24
+}

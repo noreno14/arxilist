@@ -9,12 +9,11 @@ from pathlib import Path
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
-ID = r"\d{2}(?:0[1-9]|1[0-2])\.\d{4,5}"
-CITE = re.compile(r"(?:\barxiv\.org/(?:abs|pdf|html)/|\barxiv\s*:\s*|eprint\s*=\s*[{\" ]*)(" + ID + r")(?:v\d+)?\b", re.I)
+from evidence import ID, CITE, visible, decisions
 
 
 def extract(body):
-    matches = list(CITE.finditer(body))
+    matches = list(CITE.finditer(visible(body)))
     # A paper badge near the top is a useful review priority, never proof.
     papers = list(dict.fromkeys(m[1] for m in matches))
     return papers, bool(matches and matches[0].start() < 3000)
@@ -151,9 +150,11 @@ if __name__ == "__main__":
     if "--scan" in sys.argv:
         scan(config, state, full="--full" in sys.argv or os.getenv("GITHUB_EVENT_NAME") in ("workflow_dispatch", "schedule") or not any(h.get("full") for h in state["history"]))
     readme, review = render(config, state)
+    from publish import publish
+    readme, review = publish(readme, review, config, state)
     Path("README.md").write_text(readme)
     Path("REVIEW.md").write_text(review)
     Path("state.json").write_text(json.dumps(state, indent=2, sort_keys=True)+"\n")
     if os.getenv("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as out:
-            out.write(readme.split("## Maintenance")[1].split("~~~text")[1].split("~~~")[0].strip().replace("\n", "  \n"))
+            out.write(readme.split("~~~text")[1].split("~~~")[0].strip().replace("\n", "  \n"))

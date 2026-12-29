@@ -1,0 +1,98 @@
+"""Generate review, analytics and an offline catalogue from local snapshots."""
+import datetime as dt
+import html
+import json
+import re
+from collections import Counter
+from pathlib import Path
+from urllib.parse import quote
+
+from evidence import decisions
+from refresh import bar
+from scout import load
+
+
+def score(row, pid, meta):
+    evidence = [(p,e["evidence"][pid]) for p,e in row["cache"].items() if pid in e["evidence"]]
+    path, best = max(evidence,key=lambda x:sum(x[1]["rules"].values()))
+    rules = best["rules"].copy()
+    if row["tests"]:
+        rules["test_or_benchmark"] = 10
+    if row["name"].lower() in [n.lower() for n in meta.get("links",[])]:
+        rules["backlink"] = 25
+    name = re.sub("[^a-z0-9]","",row["name"].split("/")[-1].lower())
+    if len(name)>3 and name in re.sub("[^a-z0-9]","",meta.get("title","").lower()):
+        rules["title"] = 20
+    return max(0,min(100,sum(rules.values()))),path,rules
+
+
+def site(items):
+    data = json.dumps(items,ensure_ascii=False).replace("<",r"\u003c")
+    template = Path("site.html").read_text()
+    Path("index.html").write_text(template.replace("/*DATA*/",data))
+
+
+def publish(readme, review, config, baseline):
+    s = load("discovery")
+    pairs = decisions(config, load("decisions"))
+    approved = [v for v in pairs.values() if v["status"]=="approved"]
+    rejected = {n.lower() for n in config["rejected"]}
+    items = sorted(approved,key=lambda v:(v["category"],v["name"].lower()))
+    site(items)
+    extra = []
+    for v in items:
+        n,p = v["name"],v["paper"]
+        if config["approved"].get(n,{}).get("paper") != p:
+            extra.append(f"| {v['category']} | [{n}](https://github.com/{n}) | {v['summary']} | [{p}](https://arxiv.org/abs/{p}) |")
+            row = s.get("repos",{}).get(s.get("ids",{}).get(n.lower()),baseline["repos"].get(n,{}))
+            if p not in row.get("papers",[]) or row.get("missing") or row.get("archived"):
+                review += f"\n- Recheck {n} ({p}) — missing, archived or citation changed.\n"
+    if extra:
+        readme = readme.replace("\n\n## Maintenance","\n"+"\n".join(extra)+"\n\n## Maintenance")
+    readme = readme.replace("# arxilist\n","# arxilist\n\n[Roadmap](ROADMAP.md) · [Analytics](ANALYTICS.md) · [Discovery](DISCOVERY.md) · [Offline viewer](index.html)\n")
+    readme = readme.replace("## Maintenance ·","## HKUDS baseline ·")
+    queue, alerts = [], []
+    sources = {}
+    meta = s.get("papers",{})
+    for k,row in s.get("repos",{}).items():
+        n = row["name"]
+        source = row["source"]
+        stats = sources.setdefault(source,Counter())
+        stats["repos"] += 1
+        if row.get("missing") or row["archived"]:
+            alerts.append(n)
+            continue
+        if n.lower() in rejected:
+            continue
+        for pid in row["papers"]:
+            stats["pairs"] += 1
+            decision = pairs.get((n.lower(),pid))
+            if decision:
+                stats[decision["status"]] += 1
+                continue
+            value,path,rules = score(row,pid,meta.get(pid,{}))
+            url = f"https://github.com/{n}/blob/{quote(row['branch'],safe='')}/{quote(path)}"
+            age = (dt.date.today()-dt.date.fromisoformat(row["first"])).days
+            health = max(0,100-(dt.date.today()-dt.date.fromisoformat(row["push"][:10])).days//4)
+            marker = "verify code" if not row["software"] else "review"
+            queue.append((value,f"| {value} | [{n}]({url}) | [{pid}](https://arxiv.org/abs/{pid}) | {marker} | {row['maturity']} | {health} | {age} | {', '.join(rules)} |"))
+    q = ["# Discovery", "", "Scores prioritize inspection. Confirm visible attribution and usable software before approving. Age is days since first inspection. See [policy](CONTRIBUTING.md).","","| Score | Evidence | Paper | Action | Maturity | Activity | Age | Signals |","|---:|---|---|---|---:|---:|---:|---|"]
+    q.extend(line for _,line in sorted(queue,reverse=True))
+    q.extend(["","## Archived or unavailable","",*("- "+n for n in alerts)])
+    Path("DISCOVERY.md").write_text("\n".join(q)+"\n")
+    review += f"\n[Cross-source queue ({len(queue)} pairs)](DISCOVERY.md)\n"
+    counts = Counter(v["paper"] for v in items)
+    areas = Counter(v["category"] for v in items)
+    history = s.get("history",[])
+    stats = ["# Catalogue analytics","",f"{len(set(v['name'].lower() for v in items))} projects · {len(items)} approved pairs · {len(counts)} distinct papers","",
+             "~~~text",*(bar(a,c,len(items)) for a,c in areas.most_common()),"~~~","","## Discovery","",
+             f"{len(queue)} pending pairs · {len(s.get('pending',{}))} repos awaiting inspection · {len(s.get('blocked',[]))} unresolved search windows","",
+             "| Source | Inspected | Pairs | Approved | Rejected |","|---|---:|---:|---:|---:|"]
+    for source,c in sorted(sources.items()):
+        stats.append(f"| {source} | {c['repos']} | {c['pairs']} | {c['approved']} | {c['rejected']} |")
+    stats.extend(["","## Recent runs","","| UTC day | Job | GitHub calls | Inventory | Matches | Backlog |","|---|---|---:|---:|---:|---:|"])
+    stats.extend("| {day} | {mode} | {requests} | {scanned} | {matches} | {queued} |".format(**h) for h in history[-30:])
+    stats.extend(["","## Papers with multiple projects",""])
+    stats.extend(f"- [{p}](https://arxiv.org/abs/{p}) · {c}" for p,c in counts.most_common() if c>1)
+    Path("ANALYTICS.md").write_text("\n".join(stats)+"\n")
+    return readme,review

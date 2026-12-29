@@ -1,5 +1,7 @@
 # arxilist
 
+[Roadmap](ROADMAP.md) · [Analytics](ANALYTICS.md) · [Discovery](DISCOVERY.md) · [Offline viewer](index.html)
+
 Software that implements or builds on research it explicitly cites on arXiv.
 
 | Area | Repository | What it does | Paper |
@@ -62,7 +64,7 @@ Software that implements or builds on research it explicitly cites on arXiv.
 | Spatiotemporal models | [HKUDS/STExplainer](https://github.com/HKUDS/STExplainer) | Explains predictions from spatiotemporal graph networks. | [2310.17149](https://arxiv.org/abs/2310.17149) |
 | Spatiotemporal models | [HKUDS/UrbanGPT](https://github.com/HKUDS/UrbanGPT) | Uses language models to forecast urban activity. | [2403.00813](https://arxiv.org/abs/2403.00813) |
 
-## Maintenance · [Review queue (0)](REVIEW.md)
+## HKUDS baseline · [Review queue (0)](REVIEW.md)
 
 [![Refresh](https://github.com/noreno14/arxilist/actions/workflows/refresh.yml/badge.svg)](https://github.com/noreno14/arxilist/actions/workflows/refresh.yml)
 

@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>arxilist · Research software</title>
+<style>
+body{max-width:70rem;margin:auto;padding:4vw;background:#f7f6f0;color:#142e2b;font:17px/1.5 system-ui}
+h1{font: bold 3rem Georgia;margin:0}header{border-bottom:3px solid;padding-bottom:1.4rem}
+input,select{font:inherit;padding:.6rem;border:1px solid #79918a;background:white;max-width:100%;margin:.3rem 0}
+input{width:24rem;box-sizing:border-box}article{display:grid;grid-template-columns:2fr 4fr 1fr;gap:1rem;padding:1.1rem 0;border-top:1px solid #abc2b8}
+a{color:#006052;font-weight:600;overflow-wrap:anywhere}small{display:block;color:#546862}
+@media(max-width:700px){article{display:block}input,select{width:100%}}
+</style>
+<header><h1>arxilist</h1><p>Research software, linked to the papers behind it.</p>
+<input id="query" type="search" aria-label="Search projects and paper IDs" placeholder="Search projects, methods or arXiv IDs">
+<select id="category" aria-label="Category"><option value="">All categories</option></select>
+<select id="kind" aria-label="Relationship"><option value="">All relationships</option></select></header>
+<p id="count" aria-live="polite"></p><main></main>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+for(const field of ["category","kind"]) for(const v of [...new Set(data.map(r=>r[field]))].sort())
+ el(field).add(new Option(v==="legacy"?"Unclassified":v.replaceAll("_"," "),v));
+function draw(){
+ const main=document.querySelector("main");main.replaceChildren();
+ for(const r of data){
+ if(["category","kind"].some(k=>el(k).value&&el(k).value!==r[k])||
+ !Object.values(r).join(" ").toLowerCase().includes(el("query").value.toLowerCase().trim()))continue;
+ const row=document.createElement("article");
+ function add(tag,text,url){const a=document.createElement(tag);a.textContent=text;if(url)a.href=url;row.append(a);return a}
+ const a=add("a",r.name,"https://github.com/"+r.name);
+ const sub=document.createElement("small");sub.textContent=r.category;a.append(sub);
+ add("div",r.summary);add("a",r.paper,"https://arxiv.org/abs/"+r.paper);main.append(row)}
+ el("count").textContent=main.children.length+" research links"}
+document.addEventListener("input",draw);draw();
+</script></html>
