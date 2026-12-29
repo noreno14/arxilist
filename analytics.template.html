@@ -1,0 +1,170 @@
+#dashboard{display:block;padding-bottom:48px}
+header{padding:42px 0 34px}
+header p{font:var(--mono);margin:0;color:var(--muted)}
+h1{font-size:clamp(38px,4.2vw,62px)}
+h2{font-size:clamp(25px,2.2vw,32px)}
+.metrics,.panels{display:grid;gap:18px}
+.metrics{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:18px}
+.panels{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile{position:relative;background:#161918;border:1px solid #404a48;padding:clamp(16px,1.8vw,26px);min-width:0}
+.tile:before,.tile:after{content:"";position:absolute;background:#657472;width:7px;height:7px}
+.tile:before{top:-3px;left:-3px}.tile:after{right:-3px;bottom:-3px}
+.metric{display:flex;flex-direction:column;justify-content:space-between}
+.metric:first-child{background:var(--aqua);color:var(--ink);border-color:#0f2325;box-shadow:0 0 0 2px var(--aqua)}
+.metric:first-child:before,.metric:first-child:after{background:var(--aqua)}
+.metric strong{font:normal clamp(40px,4.4vw,63px)/1 Georgia,serif;letter-spacing:-.05em;margin:10px 0}
+.metric small,.hint,.stamp{font-size:14px;color:var(--muted)}
+.metric:first-child small{color:#193d40}
+.tag{font-size:12px}
+.titlerow,.line{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.titlerow{flex-wrap:wrap}
+.titlerow a,.titlerow button,.sourceLink{font:var(--mono);color:var(--aqua)}
+.titlerow button{border:1px solid #475653;padding:8px 11px}
+.hint{margin:8px 0 17px}
+.chart{display:flex;align-items:stretch;gap:5px;height:204px;margin:12px 0;overflow-x:auto;background:repeating-linear-gradient(0deg,#2c3433 0 1px,transparent 1px 41px);border-bottom:1px solid #56605e}
+.chart button{font:var(--mono);min-width:40px;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:end;gap:6px;padding:0 2px 6px;letter-spacing:0;text-transform:none;color:#cdd5d1}
+.chart button:focus-visible{outline-offset:-2px}
+.chart button:hover,.chart button[aria-pressed=true]{color:var(--aqua);background:#85ced10c}
+.chart i{width:min(74%,60px);min-height:2px;display:block;background:repeating-linear-gradient(0deg,#57858a 0 6px,transparent 6px 8px)}
+.chart button[aria-pressed=true] i,.chart button:hover i{background:repeating-linear-gradient(0deg,var(--aqua) 0 6px,transparent 6px 8px)}
+.detail{min-height:47px;font:var(--mono);color:#ccd6d2;line-height:1.75}
+.detail a{color:var(--aqua)}
+.line{padding:13px 0;border-top:1px solid #343c3b;flex-wrap:wrap}
+.line b{font:var(--mono);color:var(--aqua)}
+.line:last-child{padding-bottom:0}
+.state{display:inline-flex;align-items:center;gap:7px;font:var(--mono);color:#d5d4cb}
+.state:before{content:"";height:8px;width:8px;background:currentColor}
+.success{color:var(--aqua)}.failure{color:#ffaaa7}.running{color:#e7d699}
+.stamp{display:block;font:12px monospace;margin-top:3px}
+#actions .line{font-size:15px}
+.ticks{height:9px;background:repeating-linear-gradient(to right,#0e1010 0 2px,transparent 2px 7px),#85ced1;margin-top:14px}
+@media(max-width:850px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.panels{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){header{padding:30px 0}.metrics,.panels{gap:12px}.metric{padding:13px}.metric .tag{font-size:11px}.metric small{font-size:12px}.chart{gap:2px}.chart button{min-width:36px;font-size:12px}.line{font-size:14px}.hint{font-size:13px}.detail{font-size:12px}}
+</style></head>
+<body>
+<!--NAV-->
+<header><canvas id="sky" aria-hidden="true"></canvas>
+<h1>Catalogue <em>analytics.</em></h1>
+<p id="time"></p></header>
+<main id="dashboard">
+<div class="metrics" id="totals"></div>
+<div class="panels">
+<section class="tile">
+<div class="titlerow"><h2>Catalogue growth</h2>
+<select id="measure" aria-label="Growth metric"><option value="projects">Projects</option><option value="papers">Papers</option><option value="links">Links</option></select></div>
+<p class="hint">Approved totals after each change. Select a bar for the commit.</p>
+<div class="chart" id="growth" role="group" aria-label="Catalogue changes"></div>
+<div class="detail" id="change" aria-live="polite"></div>
+</section>
+<section class="tile">
+<div class="titlerow"><h2>Discovery trends</h2>
+<select id="series" aria-label="Discovery metric"><option value="matches">Matches</option><option value="scanned">Inventory</option><option value="queued">Backlog</option><option value="requests">API calls</option></select></div>
+<p class="hint" id="caption"></p>
+<div class="chart" id="discovery" role="group" aria-label="Discovery runs"></div>
+<div class="detail" id="run" aria-live="polite"></div>
+</section>
+<section class="tile">
+<div class="titlerow"><h2>GitHub Actions</h2><button id="refresh">Refresh ↻</button></div>
+<p class="hint" role="status" id="sync"></p><div id="actions"></div>
+</section>
+<section class="tile">
+<div class="titlerow"><h2>Review backlog</h2><a href="https://github.com/noreno14/arxilist/blob/main/DISCOVERY.md">Review queue ↗</a></div>
+<p class="hint">Items awaiting inspection or an editorial decision.</p>
+<div id="backlog"></div>
+<div class="ticks" hidden></div>
+</section>
+</div></main>
+<script>
+const snapshot=/*SNAPSHOT*/;
+const el=id=>document.getElementById(id);
+const base="https://github.com/noreno14/arxilist";
+const fmt=n=>n.toLocaleString("en-US");
+const date=t=>new Date(t).toISOString().slice(0,16).replace("T"," ")+" UTC";
+function add(parent,tag,value,cls){
+ const node=document.createElement(tag);node.textContent=value;
+ if(cls)node.className=cls;parent.append(node);return node
+}
+/*SKY*/
+const {current,growth,runs,backlog}=snapshot;
+el("time").textContent="Data snapshot · "+date(snapshot.generated);
+for(const [field,title] of [["projects","Projects"],["papers","Papers"],["links","Research links"],["pairs","Pending pairs"]]){
+ const card=add(el("totals"),"div","","tile metric");
+ add(card,"span",title,"tag");
+ add(card,"strong",fmt(current[field]??backlog.pairs));
+ const prev=growth.at(-2);
+ const difference=prev?current[field]-prev[field]:0;
+ add(card,"small",field==="pairs"?"Cross-source review":prev?(difference>0?"+":"")+fmt(difference)+" vs prior revision":"First recorded total")
+}
+for(const [key,label,path] of [["pairs","Research pairs to review","DISCOVERY.md"],["baseline","HKUDS repositories to review","REVIEW.md"],["inspect","Repositories awaiting inspection","discovery.json"],["blocked","Unresolved search windows","discovery.json"]]){
+ const line=add(el("backlog"),"a","","line");
+ line.href=base+"/blob/main/"+path;
+ add(line,"span",label);add(line,"b",fmt(backlog[key])+" ↗")
+}
+if(Object.values(backlog).every(n=>n===0)){
+ document.querySelector(".ticks").hidden=false;
+ add(el("backlog"),"p","All four queues are clear.","hint")
+}
+function chart(id,items,field,describe){
+ const container=el(id);container.replaceChildren();
+ if(!items.length){container.textContent="No snapshots yet";return}
+ const max=Math.max(1,...items.map(x=>x[field]));
+ items.forEach((row,i)=>{
+  const button=add(container,"button","");
+  const label=String(i+1).padStart(2,"0");
+  button.title=(row.mode?row.day+" · "+row.mode:date(row.date))+" · "+fmt(row[field])+" "+field;
+  button.setAttribute("aria-label",button.title);
+  add(button,"span",fmt(row[field]));
+  add(button,"i","").style.height=Math.round(135*row[field]/max)+"px";
+  add(button,"span",label);
+  button.onclick=()=>{
+   for(const b of container.children)b.setAttribute("aria-pressed",String(b===button));
+   describe(row,label)
+  };
+ });
+ container.lastElementChild.click();container.scrollLeft=container.scrollWidth
+}
+function drawGrowth(){
+ chart("growth",growth,el("measure").value,(r,i)=>{
+  const box=el("change");box.textContent=i+" · "+date(r.date)+" ";
+  if(r.sha)add(box,"a",r.sha.slice(0,7)+" ↗").href=base+"/commit/"+r.sha;
+  add(box,"div",r.projects+" projects · "+r.papers+" papers · "+r.links+" links")
+ })
+}
+function drawDiscovery(){
+ const field=el("series").value;
+ el("caption").textContent=({matches:"Repositories with arXiv references after each run.",scanned:"Total repositories in the discovery inventory after each run.",queued:"Repositories still awaiting inspection after each run.",requests:"GitHub API calls made during each run."})[field];
+ chart("discovery",runs,field,(r,i)=>{
+  const box=el("run");box.textContent=i+" · "+r.day+" · "+r.mode;
+  add(box,"div",r.matches+" matches in "+r.scanned+" repos · "+r.queued+" queued · "+r.requests+" calls")
+ })
+}
+el("measure").onchange=drawGrowth;el("series").onchange=drawDiscovery;
+drawGrowth();drawDiscovery();
+function action(slug,run,live){
+ const link=el("job-"+slug);link.replaceChildren();
+ link.href=base+"/actions/"+(run?"runs/"+run.id:"workflows/"+slug+".yml");
+ const label=add(link,"span",snapshot.workflows[slug]+" ↗");
+ if(run)add(label,"small",(live?"":"Saved · ")+date(run.updated_at),"stamp");
+ const status=run?.conclusion||run?.status||"Unavailable";
+ const tone=status==="success"?"success":["failure","timed_out","action_required"].includes(status)?"failure":run&&!run.conclusion?"running":"";
+ add(link,"span",status.replaceAll("_"," "),"state "+tone)
+}
+const jobs=Object.keys(snapshot.workflows);
+for(const slug of jobs){add(el("actions"),"a","","line").id="job-"+slug;action(slug,snapshot.saved[slug],false)}
+async function update(){
+ const button=el("refresh");button.disabled=true;el("sync").textContent="Checking latest runs…";
+ const live=await Promise.all(jobs.map(async slug=>{
+  try{
+   const url="https://api.github.com/repos/noreno14/arxilist/actions/workflows/"+slug+".yml/runs?per_page=1";
+   const res=await fetch(url,{signal:AbortSignal.timeout(8000),cache:"no-store"});
+   if(!res.ok)throw Error();
+   const run=(await res.json()).workflow_runs[0];if(!run)throw Error();
+   action(slug,run,true);return 1
+  }catch{action(slug,snapshot.saved[slug],false);return 0}
+ }));
+ el("sync").textContent=live.every(Boolean)?"Latest runs checked "+date(Date.now()):"Some live checks failed. Saved runs are marked below.";
+ button.disabled=false
+}
+el("refresh").onclick=update;
+if(location.protocol==="https:")update();else el("sync").textContent="Saved results from the last build.";
+</script></body></html>

@@ -11,4 +11,5 @@ jobs:
           persist-credentials: false
       - run: python3 -m unittest -v
       - run: python3 refresh.py
+      - run: python3 dashboard.py
       - run: python3 smoke.py

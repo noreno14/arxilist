@@ -45,3 +45,31 @@ with tempfile.TemporaryDirectory() as tmp:
         if 'data-verified="yes"' not in result:
             raise RuntimeError(f"Viewer failed at {width}px")
         print(width,count,"entries passed")
+
+if Path("analytics.html").exists():
+    report=Path("analytics.html").read_text()
+    verify="""
+    <script>
+    if(snapshot.current.links!==EXPECTED)throw Error("catalogue mismatch");
+    if(document.querySelectorAll("#actions .line").length!==5)throw Error("actions");
+    if(document.querySelectorAll("#backlog .line").length!==4)throw Error("backlog");
+    el("measure").value="links";drawGrowth();
+    if(!el("change").textContent.includes(EXPECTED+" links"))throw Error("links");
+    if(snapshot.runs.length){
+      el("series").value="queued";drawDiscovery();
+      el("discovery").firstElementChild.click();
+      if(!el("run").textContent.includes(snapshot.runs[0].queued+" queued"))throw Error("trend");
+    }
+    if(document.documentElement.scrollWidth>innerWidth)throw Error("overflow");
+    document.body.dataset.verified="yes";
+    </script>
+    """.replace("EXPECTED",str(count))
+    with tempfile.TemporaryDirectory() as tmp:
+        page=Path(tmp)/"analytics.html"
+        page.write_text(report.replace("</html>",verify+"</html>"))
+        for width in (375,1280):
+            output=subprocess.check_output(["google-chrome","--headless","--disable-gpu",
+                "--window-size="+str(width)+",800","--dump-dom",page.as_uri()],timeout=45,text=True)
+            if 'data-verified="yes"' not in output:
+                raise RuntimeError(f"Analytics failed at {width}px")
+            print(width,"analytics passed")
