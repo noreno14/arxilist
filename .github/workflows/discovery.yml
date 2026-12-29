@@ -37,7 +37,7 @@ jobs:
         run: |
           if [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_EVENT_MESSAGE" == "Run arXiv monitoring now" ]]; then MODE=papers; fi
           if [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_EVENT_MESSAGE" == "Run weekly review now" ]]; then MODE=weekly; fi
-          echo "Running $MODE"
+          echo "Running $MODE" >> "$GITHUB_STEP_SUMMARY"
           echo "SCAN_MODE=$MODE" >> "$GITHUB_ENV"
           python3 scout.py "$MODE"
       - run: python3 refresh.py
