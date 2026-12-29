@@ -4,56 +4,69 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 
 | Score | Evidence | Paper | Action | Maturity | Activity | Age | Signals |
 |---:|---|---|---|---:|---:|---:|---|
-| 70 | [microsoft/acon](https://github.com/microsoft/acon/blob/main/README.md) | [2510.00615](https://arxiv.org/abs/2510.00615) | review | 75 | 0 | 0 | prominent, official, implementation |
-| 70 | [microsoft/SeerAttention](https://github.com/microsoft/SeerAttention/blob/main/README.md) | [2506.08889](https://arxiv.org/abs/2506.08889) | review | 75 | 99 | 0 | prominent, official, implementation |
-| 70 | [microsoft/SeerAttention](https://github.com/microsoft/SeerAttention/blob/main/README.md) | [2410.13276](https://arxiv.org/abs/2410.13276) | review | 75 | 99 | 0 | prominent, official, implementation |
-| 70 | [microsoft/DeepVideoDiscovery](https://github.com/microsoft/DeepVideoDiscovery/blob/main/README.md) | [2505.18079](https://arxiv.org/abs/2505.18079) | review | 50 | 94 | 0 | prominent, official, implementation |
-| 70 | [microsoft/CvT](https://github.com/microsoft/CvT/blob/main/README.md) | [2103.15808](https://arxiv.org/abs/2103.15808) | review | 50 | 0 | 0 | prominent, official, implementation |
-| 45 | [microsoft/folx](https://github.com/microsoft/folx/blob/main/README.md) | [2307.08214](https://arxiv.org/abs/2307.08214) | review | 100 | 93 | 0 | prominent, implementation, test_or_benchmark |
-| 45 | [microsoft/Trace](https://github.com/microsoft/Trace/blob/main/README.md) | [2406.16218](https://arxiv.org/abs/2406.16218) | review | 100 | 52 | 0 | prominent, implementation, test_or_benchmark |
-| 45 | [microsoft/CoML](https://github.com/microsoft/CoML/blob/main/README.md) | [2304.14979](https://arxiv.org/abs/2304.14979) | review | 100 | 94 | 0 | prominent, implementation, test_or_benchmark |
-| 45 | [NVIDIA/torch-harmonics](https://github.com/NVIDIA/torch-harmonics/blob/main/README.md) | [2609.39737](https://arxiv.org/abs/2609.39737) | review | 100 | 97 | 0 | prominent, implementation, test_or_benchmark |
-| 35 | [microsoft/nanovppo](https://github.com/microsoft/nanovppo/blob/main/README.md) | [2501.12948](https://arxiv.org/abs/2501.12948) | review | 50 | 87 | 0 | prominent, implementation |
-| 35 | [microsoft/nanovppo](https://github.com/microsoft/nanovppo/blob/main/README.md) | [2410.01679](https://arxiv.org/abs/2410.01679) | review | 50 | 87 | 0 | prominent, implementation |
-| 35 | [microsoft/nanovppo](https://github.com/microsoft/nanovppo/blob/main/README.md) | [2203.14465](https://arxiv.org/abs/2203.14465) | review | 50 | 87 | 0 | prominent, implementation |
-| 35 | [microsoft/delegate52](https://github.com/microsoft/delegate52/blob/main/README.md) | [2604.15597](https://arxiv.org/abs/2604.15597) | review | 50 | 50 | 0 | prominent, implementation |
-| 35 | [microsoft/VQ-Diffusion](https://github.com/microsoft/VQ-Diffusion/blob/main/readme.md) | [2205.16007](https://arxiv.org/abs/2205.16007) | review | 50 | 0 | 0 | prominent, implementation |
-| 35 | [microsoft/TUTA_table_understanding](https://github.com/microsoft/TUTA_table_understanding/blob/main/README.md) | [2109.07323](https://arxiv.org/abs/2109.07323) | review | 50 | 71 | 0 | prominent, implementation |
-| 35 | [microsoft/TUTA_table_understanding](https://github.com/microsoft/TUTA_table_understanding/blob/main/README.md) | [2010.12537](https://arxiv.org/abs/2010.12537) | review | 50 | 71 | 0 | prominent, implementation |
-| 35 | [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent/blob/main/README.md) | [2603.01712](https://arxiv.org/abs/2603.01712) | review | 100 | 96 | 0 | implementation, test_or_benchmark |
-| 35 | [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent/blob/main/README.md) | [2505.15155](https://arxiv.org/abs/2505.15155) | review | 100 | 96 | 0 | implementation, test_or_benchmark |
-| 35 | [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent/blob/main/README.md) | [2210.09789](https://arxiv.org/abs/2210.09789) | review | 100 | 96 | 0 | implementation, test_or_benchmark |
-| 35 | [microsoft/Peekaboo](https://github.com/microsoft/Peekaboo/blob/main/README.md) | [2312.07509](https://arxiv.org/abs/2312.07509) | review | 50 | 0 | 0 | prominent, implementation |
-| 35 | [microsoft/Hybrid-Computer-Use](https://github.com/microsoft/Hybrid-Computer-Use/blob/main/README.md) | [2610.41432](https://arxiv.org/abs/2610.41432) | review | 100 | 92 | 0 | implementation, test_or_benchmark |
+| 100 | [microsoft/delegate52](https://github.com/microsoft/delegate52/blob/main/README.md) | [2604.15597](https://arxiv.org/abs/2604.15597) | review | 50 | 50 | 0 | prominent, implementation, implementation_with_code, project_paper |
+| 100 | [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent/blob/main/README.md) | [2603.01712](https://arxiv.org/abs/2603.01712) | review | 100 | 96 | 0 | implementation, test_or_benchmark, implementation_with_code, project_paper |
+| 85 | [microsoft/folx](https://github.com/microsoft/folx/blob/main/README.md) | [2307.08214](https://arxiv.org/abs/2307.08214) | review | 100 | 93 | 0 | prominent, implementation, test_or_benchmark, implementation_with_code |
+| 85 | [microsoft/Trace](https://github.com/microsoft/Trace/blob/main/README.md) | [2406.16218](https://arxiv.org/abs/2406.16218) | review | 100 | 52 | 0 | prominent, implementation, test_or_benchmark, implementation_with_code |
+| 85 | [microsoft/CoML](https://github.com/microsoft/CoML/blob/main/README.md) | [2304.14979](https://arxiv.org/abs/2304.14979) | review | 100 | 94 | 0 | prominent, implementation, test_or_benchmark, implementation_with_code |
+| 85 | [NVIDIA/torch-harmonics](https://github.com/NVIDIA/torch-harmonics/blob/main/README.md) | [2609.39737](https://arxiv.org/abs/2609.39737) | review | 100 | 97 | 0 | prominent, implementation, test_or_benchmark, implementation_with_code |
+| 75 | [microsoft/nanovppo](https://github.com/microsoft/nanovppo/blob/main/README.md) | [2501.12948](https://arxiv.org/abs/2501.12948) | review | 50 | 87 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [microsoft/nanovppo](https://github.com/microsoft/nanovppo/blob/main/README.md) | [2410.01679](https://arxiv.org/abs/2410.01679) | review | 50 | 87 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [microsoft/nanovppo](https://github.com/microsoft/nanovppo/blob/main/README.md) | [2203.14465](https://arxiv.org/abs/2203.14465) | review | 50 | 87 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [microsoft/acon](https://github.com/microsoft/acon/blob/main/README.md) | [2510.00615](https://arxiv.org/abs/2510.00615) | review | 75 | 0 | 0 | prominent, official, implementation |
+| 75 | [microsoft/VQ-Diffusion](https://github.com/microsoft/VQ-Diffusion/blob/main/readme.md) | [2205.16007](https://arxiv.org/abs/2205.16007) | review | 50 | 0 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [microsoft/TUTA_table_understanding](https://github.com/microsoft/TUTA_table_understanding/blob/main/README.md) | [2109.07323](https://arxiv.org/abs/2109.07323) | review | 50 | 71 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [microsoft/TUTA_table_understanding](https://github.com/microsoft/TUTA_table_understanding/blob/main/README.md) | [2010.12537](https://arxiv.org/abs/2010.12537) | review | 50 | 71 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [microsoft/SheetBrain](https://github.com/microsoft/SheetBrain/blob/main/README.md) | [2510.19247](https://arxiv.org/abs/2510.19247) | review | 75 | 72 | 0 | test_or_benchmark, project_paper |
+| 75 | [microsoft/SeerAttention](https://github.com/microsoft/SeerAttention/blob/main/README.md) | [2506.08889](https://arxiv.org/abs/2506.08889) | review | 75 | 99 | 0 | prominent, official, implementation |
+| 75 | [microsoft/SeerAttention](https://github.com/microsoft/SeerAttention/blob/main/README.md) | [2410.13276](https://arxiv.org/abs/2410.13276) | review | 75 | 99 | 0 | prominent, official, implementation |
+| 75 | [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent/blob/main/README.md) | [2603.01692](https://arxiv.org/abs/2603.01692) | review | 100 | 96 | 0 | test_or_benchmark, project_paper |
+| 75 | [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent/blob/main/README.md) | [2505.15155](https://arxiv.org/abs/2505.15155) | review | 100 | 96 | 0 | implementation, test_or_benchmark, implementation_with_code |
+| 75 | [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent/blob/main/README.md) | [2210.09789](https://arxiv.org/abs/2210.09789) | review | 100 | 96 | 0 | implementation, test_or_benchmark, implementation_with_code |
+| 75 | [microsoft/Peekaboo](https://github.com/microsoft/Peekaboo/blob/main/README.md) | [2312.07509](https://arxiv.org/abs/2312.07509) | review | 50 | 0 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [microsoft/Hybrid-Computer-Use](https://github.com/microsoft/Hybrid-Computer-Use/blob/main/README.md) | [2610.41432](https://arxiv.org/abs/2610.41432) | review | 100 | 92 | 0 | implementation, test_or_benchmark, implementation_with_code |
+| 75 | [microsoft/DeepVideoDiscovery](https://github.com/microsoft/DeepVideoDiscovery/blob/main/README.md) | [2505.18079](https://arxiv.org/abs/2505.18079) | review | 50 | 94 | 0 | prominent, official, implementation |
+| 75 | [microsoft/CvT](https://github.com/microsoft/CvT/blob/main/README.md) | [2103.15808](https://arxiv.org/abs/2103.15808) | review | 50 | 0 | 0 | prominent, official, implementation |
+| 75 | [microsoft/Agensh](https://github.com/microsoft/Agensh/blob/main/README.md) | [2609.26781](https://arxiv.org/abs/2609.26781) | review | 50 | 100 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [google-research/rigl](https://github.com/google-research/rigl/blob/master/README.md) | [1911.11134](https://arxiv.org/abs/1911.11134) | review | 50 | 0 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [google-research/bleurt](https://github.com/google-research/bleurt/blob/master/README.md) | [2010.12821](https://arxiv.org/abs/2010.12821) | review | 75 | 0 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [google-research/bleurt](https://github.com/google-research/bleurt/blob/master/README.md) | [1810.04805](https://arxiv.org/abs/1810.04805) | review | 75 | 0 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [google-research/augmix](https://github.com/google-research/augmix/blob/master/README.md) | [1912.02781](https://arxiv.org/abs/1912.02781) | review | 50 | 59 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [NVIDIA/whetstone](https://github.com/NVIDIA/whetstone/blob/main/README.md) | [2404.02151](https://arxiv.org/abs/2404.02151) | review | 100 | 97 | 0 | implementation, test_or_benchmark, implementation_with_code |
+| 75 | [NVIDIA/whetstone](https://github.com/NVIDIA/whetstone/blob/main/README.md) | [2307.15043](https://arxiv.org/abs/2307.15043) | review | 100 | 97 | 0 | implementation, test_or_benchmark, implementation_with_code |
+| 75 | [NVIDIA/vid2vid](https://github.com/NVIDIA/vid2vid/blob/master/README.md) | [1808.06601](https://arxiv.org/abs/1808.06601) | review | 50 | 0 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex/blob/main/README.md) | [2410.00037](https://arxiv.org/abs/2410.00037) | review | 50 | 93 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [NVIDIA/ngpt](https://github.com/NVIDIA/ngpt/blob/main/README.md) | [2410.01131](https://arxiv.org/abs/2410.01131) | review | 50 | 0 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [NVIDIA/kvpress](https://github.com/NVIDIA/kvpress/blob/main/README.md) | [2604.25975](https://arxiv.org/abs/2604.25975) | review | 100 | 95 | 0 | implementation, test_or_benchmark, implementation_with_code |
+| 75 | [NVIDIA/kvpress](https://github.com/NVIDIA/kvpress/blob/main/README.md) | [2601.07891](https://arxiv.org/abs/2601.07891) | review | 100 | 95 | 0 | implementation, test_or_benchmark, implementation_with_code |
+| 75 | [NVIDIA/kvpress](https://github.com/NVIDIA/kvpress/blob/main/README.md) | [2509.15038](https://arxiv.org/abs/2509.15038) | review | 100 | 95 | 0 | implementation, test_or_benchmark, implementation_with_code |
+| 75 | [NVIDIA/kvpress](https://github.com/NVIDIA/kvpress/blob/main/README.md) | [2507.08143](https://arxiv.org/abs/2507.08143) | review | 100 | 95 | 0 | implementation, test_or_benchmark, implementation_with_code |
+| 75 | [NVIDIA/kvpress](https://github.com/NVIDIA/kvpress/blob/main/README.md) | [2504.15364](https://arxiv.org/abs/2504.15364) | review | 100 | 95 | 0 | implementation, test_or_benchmark, implementation_with_code |
+| 75 | [NVIDIA/kvpress](https://github.com/NVIDIA/kvpress/blob/main/README.md) | [2410.13846](https://arxiv.org/abs/2410.13846) | review | 100 | 95 | 0 | implementation, test_or_benchmark, implementation_with_code |
+| 75 | [NVIDIA/kvpress](https://github.com/NVIDIA/kvpress/blob/main/README.md) | [2407.21018](https://arxiv.org/abs/2407.21018) | review | 100 | 95 | 0 | implementation, test_or_benchmark, implementation_with_code |
+| 75 | [NVIDIA/garak](https://github.com/NVIDIA/garak/blob/main/README.md) | [2303.18190](https://arxiv.org/abs/2303.18190) | review | 100 | 99 | 0 | implementation, test_or_benchmark, implementation_with_code |
+| 75 | [NVIDIA/diffusion-audio-restoration](https://github.com/NVIDIA/diffusion-audio-restoration/blob/main/README.md) | [2501.11311](https://arxiv.org/abs/2501.11311) | review | 50 | 0 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [NVIDIA/barney](https://github.com/NVIDIA/barney/blob/main/README.md) | [2407.00179](https://arxiv.org/abs/2407.00179) | review | 75 | 100 | 0 | implementation, test_or_benchmark, implementation_with_code |
+| 75 | [NVIDIA/atom-game](https://github.com/NVIDIA/atom-game/blob/main/README.md) | [2506.05536](https://arxiv.org/abs/2506.05536) | review | 50 | 92 | 0 | prominent, implementation, implementation_with_code |
+| 75 | [NVIDIA/RULER](https://github.com/NVIDIA/RULER/blob/main/README.md) | [2404.06654](https://arxiv.org/abs/2404.06654) | review | 50 | 86 | 0 | prominent, project_paper |
+| 65 | [microsoft/fadtk](https://github.com/microsoft/fadtk/blob/main/README.md) | [1812.08466](https://arxiv.org/abs/1812.08466) | review | 75 | 0 | 0 | implementation, implementation_with_code |
+| 65 | [microsoft/DPSDA](https://github.com/microsoft/DPSDA/blob/main/README.md) | [2606.08259](https://arxiv.org/abs/2606.08259) | review | 75 | 97 | 0 | implementation, implementation_with_code |
+| 65 | [microsoft/DPSDA](https://github.com/microsoft/DPSDA/blob/main/README.md) | [2502.05505](https://arxiv.org/abs/2502.05505) | review | 75 | 97 | 0 | implementation, implementation_with_code |
+| 65 | [microsoft/DPSDA](https://github.com/microsoft/DPSDA/blob/main/README.md) | [2403.01749](https://arxiv.org/abs/2403.01749) | review | 75 | 97 | 0 | implementation, implementation_with_code |
+| 65 | [microsoft/DPSDA](https://github.com/microsoft/DPSDA/blob/main/README.md) | [2305.15560](https://arxiv.org/abs/2305.15560) | review | 75 | 97 | 0 | implementation, implementation_with_code |
+| 65 | [google-research/rigl](https://github.com/google-research/rigl/blob/master/README.md) | [1907.04840](https://arxiv.org/abs/1907.04840) | review | 50 | 0 | 0 | implementation, implementation_with_code |
+| 65 | [google-research/rigl](https://github.com/google-research/rigl/blob/master/README.md) | [1810.02340](https://arxiv.org/abs/1810.02340) | review | 50 | 0 | 0 | implementation, implementation_with_code |
+| 65 | [google-research/bleurt](https://github.com/google-research/bleurt/blob/master/README.md) | [2110.06341](https://arxiv.org/abs/2110.06341) | review | 75 | 0 | 0 | implementation, implementation_with_code |
+| 65 | [google-research/bleurt](https://github.com/google-research/bleurt/blob/master/README.md) | [2004.04696](https://arxiv.org/abs/2004.04696) | review | 75 | 0 | 0 | implementation, implementation_with_code |
+| 65 | [NVIDIA/harmonizer](https://github.com/NVIDIA/harmonizer/blob/main/README.md) | [2602.24096](https://arxiv.org/abs/2602.24096) | review | 50 | 92 | 0 | implementation, implementation_with_code |
+| 65 | [NVIDIA/harmonizer](https://github.com/NVIDIA/harmonizer/blob/main/README.md) | [2503.01774](https://arxiv.org/abs/2503.01774) | review | 50 | 92 | 0 | implementation, implementation_with_code |
 | 35 | [microsoft/BC-Bench](https://github.com/microsoft/BC-Bench/blob/main/README.md) | [2608.20851](https://arxiv.org/abs/2608.20851) | review | 100 | 99 | 0 | prominent, structured, test_or_benchmark |
-| 35 | [microsoft/Agensh](https://github.com/microsoft/Agensh/blob/main/README.md) | [2609.26781](https://arxiv.org/abs/2609.26781) | review | 50 | 100 | 0 | prominent, implementation |
-| 35 | [google-research/rigl](https://github.com/google-research/rigl/blob/master/README.md) | [1911.11134](https://arxiv.org/abs/1911.11134) | review | 50 | 0 | 0 | prominent, implementation |
-| 35 | [google-research/bleurt](https://github.com/google-research/bleurt/blob/master/README.md) | [2010.12821](https://arxiv.org/abs/2010.12821) | review | 75 | 0 | 0 | prominent, implementation |
-| 35 | [google-research/bleurt](https://github.com/google-research/bleurt/blob/master/README.md) | [1810.04805](https://arxiv.org/abs/1810.04805) | review | 75 | 0 | 0 | prominent, implementation |
-| 35 | [google-research/augmix](https://github.com/google-research/augmix/blob/master/README.md) | [1912.02781](https://arxiv.org/abs/1912.02781) | review | 50 | 59 | 0 | prominent, implementation |
-| 35 | [NVIDIA/whetstone](https://github.com/NVIDIA/whetstone/blob/main/README.md) | [2404.02151](https://arxiv.org/abs/2404.02151) | review | 100 | 97 | 0 | implementation, test_or_benchmark |
-| 35 | [NVIDIA/whetstone](https://github.com/NVIDIA/whetstone/blob/main/README.md) | [2307.15043](https://arxiv.org/abs/2307.15043) | review | 100 | 97 | 0 | implementation, test_or_benchmark |
-| 35 | [NVIDIA/vid2vid](https://github.com/NVIDIA/vid2vid/blob/master/README.md) | [1808.06601](https://arxiv.org/abs/1808.06601) | review | 50 | 0 | 0 | prominent, implementation |
-| 35 | [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex/blob/main/README.md) | [2410.00037](https://arxiv.org/abs/2410.00037) | review | 50 | 93 | 0 | prominent, implementation |
-| 35 | [NVIDIA/ngpt](https://github.com/NVIDIA/ngpt/blob/main/README.md) | [2410.01131](https://arxiv.org/abs/2410.01131) | review | 50 | 0 | 0 | prominent, implementation |
-| 35 | [NVIDIA/kvpress](https://github.com/NVIDIA/kvpress/blob/main/README.md) | [2604.25975](https://arxiv.org/abs/2604.25975) | review | 100 | 95 | 0 | implementation, test_or_benchmark |
-| 35 | [NVIDIA/kvpress](https://github.com/NVIDIA/kvpress/blob/main/README.md) | [2601.07891](https://arxiv.org/abs/2601.07891) | review | 100 | 95 | 0 | implementation, test_or_benchmark |
-| 35 | [NVIDIA/kvpress](https://github.com/NVIDIA/kvpress/blob/main/README.md) | [2509.15038](https://arxiv.org/abs/2509.15038) | review | 100 | 95 | 0 | implementation, test_or_benchmark |
-| 35 | [NVIDIA/kvpress](https://github.com/NVIDIA/kvpress/blob/main/README.md) | [2507.08143](https://arxiv.org/abs/2507.08143) | review | 100 | 95 | 0 | implementation, test_or_benchmark |
-| 35 | [NVIDIA/kvpress](https://github.com/NVIDIA/kvpress/blob/main/README.md) | [2504.15364](https://arxiv.org/abs/2504.15364) | review | 100 | 95 | 0 | implementation, test_or_benchmark |
-| 35 | [NVIDIA/kvpress](https://github.com/NVIDIA/kvpress/blob/main/README.md) | [2410.13846](https://arxiv.org/abs/2410.13846) | review | 100 | 95 | 0 | implementation, test_or_benchmark |
-| 35 | [NVIDIA/kvpress](https://github.com/NVIDIA/kvpress/blob/main/README.md) | [2407.21018](https://arxiv.org/abs/2407.21018) | review | 100 | 95 | 0 | implementation, test_or_benchmark |
-| 35 | [NVIDIA/garak](https://github.com/NVIDIA/garak/blob/main/README.md) | [2303.18190](https://arxiv.org/abs/2303.18190) | review | 100 | 99 | 0 | implementation, test_or_benchmark |
-| 35 | [NVIDIA/diffusion-audio-restoration](https://github.com/NVIDIA/diffusion-audio-restoration/blob/main/README.md) | [2501.11311](https://arxiv.org/abs/2501.11311) | review | 50 | 0 | 0 | prominent, implementation |
-| 35 | [NVIDIA/barney](https://github.com/NVIDIA/barney/blob/main/README.md) | [2407.00179](https://arxiv.org/abs/2407.00179) | review | 75 | 100 | 0 | implementation, test_or_benchmark |
-| 35 | [NVIDIA/atom-game](https://github.com/NVIDIA/atom-game/blob/main/README.md) | [2506.05536](https://arxiv.org/abs/2506.05536) | review | 50 | 92 | 0 | prominent, implementation |
 | 30 | [y-y-sheng/Look-Ahead-Together-Act-Locally](https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally/blob/main/README.md) | [2612.45387](https://arxiv.org/abs/2612.45387) | review | 100 | 100 | 0 | test_or_benchmark, title |
 | 25 | [microsoft/verus-proof-synthesis](https://github.com/microsoft/verus-proof-synthesis/blob/main/README.md) | [2512.18436](https://arxiv.org/abs/2512.18436) | review | 100 | 69 | 0 | structured, test_or_benchmark |
 | 25 | [microsoft/tale-suite](https://github.com/microsoft/tale-suite/blob/main/README.md) | [2203.07540](https://arxiv.org/abs/2203.07540) | review | 100 | 99 | 0 | structured, test_or_benchmark |
 | 25 | [microsoft/multi-agent-marketplace](https://github.com/microsoft/multi-agent-marketplace/blob/main/README.md) | [2510.25779](https://arxiv.org/abs/2510.25779) | review | 75 | 95 | 0 | prominent, structured |
 | 25 | [microsoft/mattersim](https://github.com/microsoft/mattersim/blob/main/README.md) | [2405.04967](https://arxiv.org/abs/2405.04967) | review | 100 | 99 | 0 | structured, test_or_benchmark |
 | 25 | [microsoft/fides](https://github.com/microsoft/fides/blob/main/README.md) | [2505.23643](https://arxiv.org/abs/2505.23643) | review | 75 | 0 | 0 | prominent, structured |
-| 25 | [microsoft/fadtk](https://github.com/microsoft/fadtk/blob/main/README.md) | [1812.08466](https://arxiv.org/abs/1812.08466) | review | 75 | 0 | 0 | implementation |
 | 25 | [microsoft/chunk-attention](https://github.com/microsoft/chunk-attention/blob/main/README.md) | [2402.15220](https://arxiv.org/abs/2402.15220) | review | 100 | 0 | 0 | structured, test_or_benchmark |
 | 25 | [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning/blob/main/README.md) | [2608.17528](https://arxiv.org/abs/2608.17528) | review | 100 | 98 | 0 | structured, test_or_benchmark |
 | 25 | [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning/blob/main/README.md) | [2508.03680](https://arxiv.org/abs/2508.03680) | review | 100 | 98 | 0 | structured, test_or_benchmark |
@@ -61,23 +74,13 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 25 | [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent/blob/main/README.md) | [2505.14738](https://arxiv.org/abs/2505.14738) | review | 100 | 96 | 0 | structured, test_or_benchmark |
 | 25 | [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent/blob/main/README.md) | [2407.18690](https://arxiv.org/abs/2407.18690) | review | 100 | 96 | 0 | structured, test_or_benchmark |
 | 25 | [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent/blob/main/README.md) | [2404.11276](https://arxiv.org/abs/2404.11276) | review | 100 | 96 | 0 | structured, test_or_benchmark |
-| 25 | [microsoft/DPSDA](https://github.com/microsoft/DPSDA/blob/main/README.md) | [2606.08259](https://arxiv.org/abs/2606.08259) | review | 75 | 97 | 0 | implementation |
-| 25 | [microsoft/DPSDA](https://github.com/microsoft/DPSDA/blob/main/README.md) | [2502.05505](https://arxiv.org/abs/2502.05505) | review | 75 | 97 | 0 | implementation |
-| 25 | [microsoft/DPSDA](https://github.com/microsoft/DPSDA/blob/main/README.md) | [2403.01749](https://arxiv.org/abs/2403.01749) | review | 75 | 97 | 0 | implementation |
-| 25 | [microsoft/DPSDA](https://github.com/microsoft/DPSDA/blob/main/README.md) | [2305.15560](https://arxiv.org/abs/2305.15560) | review | 75 | 97 | 0 | implementation |
 | 25 | [microsoft/AutoSaddler](https://github.com/microsoft/AutoSaddler/blob/main/README.md) | [2608.23041](https://arxiv.org/abs/2608.23041) | review | 100 | 100 | 0 | structured, test_or_benchmark |
 | 25 | [google-research/si-score](https://github.com/google-research/si-score/blob/master/README.md) | [2007.08558](https://arxiv.org/abs/2007.08558) | review | 50 | 61 | 0 | prominent, structured |
-| 25 | [google-research/rigl](https://github.com/google-research/rigl/blob/master/README.md) | [1907.04840](https://arxiv.org/abs/1907.04840) | review | 50 | 0 | 0 | implementation |
-| 25 | [google-research/rigl](https://github.com/google-research/rigl/blob/master/README.md) | [1810.02340](https://arxiv.org/abs/1810.02340) | review | 50 | 0 | 0 | implementation |
-| 25 | [google-research/bleurt](https://github.com/google-research/bleurt/blob/master/README.md) | [2110.06341](https://arxiv.org/abs/2110.06341) | review | 75 | 0 | 0 | implementation |
-| 25 | [google-research/bleurt](https://github.com/google-research/bleurt/blob/master/README.md) | [2004.04696](https://arxiv.org/abs/2004.04696) | review | 75 | 0 | 0 | implementation |
 | 25 | [NVIDIA/torch-harmonics](https://github.com/NVIDIA/torch-harmonics/blob/main/README.md) | [2505.11157](https://arxiv.org/abs/2505.11157) | review | 100 | 97 | 0 | structured, test_or_benchmark |
 | 25 | [NVIDIA/torch-harmonics](https://github.com/NVIDIA/torch-harmonics/blob/main/README.md) | [2402.16845](https://arxiv.org/abs/2402.16845) | review | 100 | 97 | 0 | structured, test_or_benchmark |
 | 25 | [NVIDIA/torch-harmonics](https://github.com/NVIDIA/torch-harmonics/blob/main/README.md) | [2306.03838](https://arxiv.org/abs/2306.03838) | review | 100 | 97 | 0 | structured, test_or_benchmark |
 | 25 | [NVIDIA/makani](https://github.com/NVIDIA/makani/blob/main/README.md) | [2507.12144](https://arxiv.org/abs/2507.12144) | review | 100 | 96 | 0 | structured, test_or_benchmark |
 | 25 | [NVIDIA/kvpress](https://github.com/NVIDIA/kvpress/blob/main/CITATION.cff) | [2510.00636](https://arxiv.org/abs/2510.00636) | review | 100 | 95 | 0 | structured, test_or_benchmark |
-| 25 | [NVIDIA/harmonizer](https://github.com/NVIDIA/harmonizer/blob/main/README.md) | [2602.24096](https://arxiv.org/abs/2602.24096) | review | 50 | 92 | 0 | implementation |
-| 25 | [NVIDIA/harmonizer](https://github.com/NVIDIA/harmonizer/blob/main/README.md) | [2503.01774](https://arxiv.org/abs/2503.01774) | review | 50 | 92 | 0 | implementation |
 | 25 | [NVIDIA/garak](https://github.com/NVIDIA/garak/blob/main/README.md) | [2406.11036](https://arxiv.org/abs/2406.11036) | review | 100 | 99 | 0 | structured, test_or_benchmark |
 | 25 | [NVIDIA/flashdreams](https://github.com/NVIDIA/flashdreams/blob/main/README.md) | [2606.03159](https://arxiv.org/abs/2606.03159) | review | 100 | 94 | 0 | structured, test_or_benchmark |
 | 25 | [NVIDIA/audio-flamingo](https://github.com/NVIDIA/audio-flamingo/blob/main/README.md) | [2404.07616](https://arxiv.org/abs/2404.07616) | verify code | 25 | 6 | 0 | implementation |
@@ -203,7 +206,6 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 10 | [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt/blob/main/README.md) | [2611.41901](https://arxiv.org/abs/2611.41901) | review | 100 | 100 | 0 | test_or_benchmark |
 | 10 | [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt/blob/main/README.md) | [2606.29538](https://arxiv.org/abs/2606.29538) | review | 100 | 100 | 0 | test_or_benchmark |
 | 10 | [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt/blob/main/README.md) | [2605.23899](https://arxiv.org/abs/2605.23899) | review | 100 | 100 | 0 | test_or_benchmark |
-| 10 | [microsoft/SheetBrain](https://github.com/microsoft/SheetBrain/blob/main/README.md) | [2510.19247](https://arxiv.org/abs/2510.19247) | review | 75 | 72 | 0 | test_or_benchmark |
 | 10 | [microsoft/SeqSNN](https://github.com/microsoft/SeqSNN/blob/main/README.md) | [2501.16745](https://arxiv.org/abs/2501.16745) | review | 75 | 96 | 0 | prominent |
 | 10 | [microsoft/SeqSNN](https://github.com/microsoft/SeqSNN/blob/main/README.md) | [2405.14362](https://arxiv.org/abs/2405.14362) | review | 75 | 96 | 0 | prominent |
 | 10 | [microsoft/SeqSNN](https://github.com/microsoft/SeqSNN/blob/main/README.md) | [2402.01533](https://arxiv.org/abs/2402.01533) | review | 75 | 96 | 0 | prominent |
@@ -217,7 +219,6 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 10 | [microsoft/ResearchStudio](https://github.com/microsoft/ResearchStudio/blob/main/README.md) | [2607.04438](https://arxiv.org/abs/2607.04438) | review | 75 | 99 | 0 | prominent |
 | 10 | [microsoft/RepoLaunch](https://github.com/microsoft/RepoLaunch/blob/main/README.md) | [2602.15763](https://arxiv.org/abs/2602.15763) | review | 100 | 99 | 0 | test_or_benchmark |
 | 10 | [microsoft/ReMe](https://github.com/microsoft/ReMe/blob/main/README.md) | [2410.19733](https://arxiv.org/abs/2410.19733) | review | 50 | 0 | 0 | prominent |
-| 10 | [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent/blob/main/README.md) | [2603.01692](https://arxiv.org/abs/2603.01692) | review | 100 | 96 | 0 | test_or_benchmark |
 | 10 | [microsoft/PEACE](https://github.com/microsoft/PEACE/blob/main/README.md) | [2501.06184](https://arxiv.org/abs/2501.06184) | review | 50 | 99 | 0 | prominent |
 | 10 | [microsoft/Orchard-Agentic](https://github.com/microsoft/Orchard-Agentic/blob/main/README.md) | [2605.15040](https://arxiv.org/abs/2605.15040) | review | 50 | 87 | 0 | prominent |
 | 10 | [microsoft/OptiGuide](https://github.com/microsoft/OptiGuide/blob/main/README.md) | [2307.03875](https://arxiv.org/abs/2307.03875) | review | 75 | 99 | 0 | prominent |
@@ -285,7 +286,6 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 10 | [NVIDIA/audio-flamingo](https://github.com/NVIDIA/audio-flamingo/blob/main/README.md) | [2503.03983](https://arxiv.org/abs/2503.03983) | verify code | 25 | 6 | 0 | prominent |
 | 10 | [NVIDIA/audio-flamingo](https://github.com/NVIDIA/audio-flamingo/blob/main/README.md) | [2402.01831](https://arxiv.org/abs/2402.01831) | verify code | 25 | 6 | 0 | prominent |
 | 10 | [NVIDIA/UnsupervisedLandmarkLearning](https://github.com/NVIDIA/UnsupervisedLandmarkLearning/blob/master/README.md) | [2001.09518](https://arxiv.org/abs/2001.09518) | review | 50 | 0 | 0 | prominent |
-| 10 | [NVIDIA/RULER](https://github.com/NVIDIA/RULER/blob/main/README.md) | [2404.06654](https://arxiv.org/abs/2404.06654) | review | 50 | 86 | 0 | prominent |
 | 10 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA/blob/main/README.md) | [2612.29645](https://arxiv.org/abs/2612.29645) | review | 50 | 100 | 0 | prominent |
 | 10 | [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM/blob/main/README.md) | [2611.32057](https://arxiv.org/abs/2611.32057) | review | 100 | 100 | 0 | test_or_benchmark |
 | 10 | [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM/blob/main/README.md) | [1909.08053](https://arxiv.org/abs/1909.08053) | review | 100 | 100 | 0 | test_or_benchmark |
