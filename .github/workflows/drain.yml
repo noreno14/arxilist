@@ -1,0 +1,29 @@
+name: Drain pending repositories
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [drain.py, .github/workflows/drain.yml]
+permissions:
+  contents: write
+concurrency: arxilist-refresh
+jobs:
+  drain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 -m unittest
+      - run: python3 drain.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: python3 refresh.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add discovery.json backlog.json DISCOVERY.md ANALYTICS.md REVIEW.md
+          git diff --cached --quiet || git commit -m 'Record repository inspection outcomes and queue research pairs'
+          git push origin HEAD:main
+          python3 -c 'from scout import load; assert not load("discovery")["pending"]'
