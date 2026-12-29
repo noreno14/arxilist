@@ -1605,7 +1605,8 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Overview"
             },
             "1509.06461": {
               "path": "README.md",
@@ -1613,7 +1614,8 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Algorithms Supported"
             },
             "1511.06581": {
               "path": "README.md",
@@ -1621,7 +1623,8 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Algorithms Supported"
             },
             "1710.02298": {
               "path": "README.md",
@@ -1629,7 +1632,8 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Algorithms Supported"
             },
             "1707.06887": {
               "path": "README.md",
@@ -1637,7 +1641,8 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Algorithms Supported"
             },
             "1710.10044": {
               "path": "README.md",
@@ -1645,7 +1650,8 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Algorithms Supported"
             },
             "1802.09477": {
               "path": "README.md",
@@ -1653,7 +1659,8 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Algorithms Supported"
             },
             "1801.01290": {
               "path": "README.md",
@@ -1661,7 +1668,8 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Algorithms Supported"
             },
             "2006.15134": {
               "path": "README.md",
@@ -1669,7 +1677,8 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Algorithms Supported"
             },
             "1707.06347": {
               "path": "README.md",
@@ -1677,7 +1686,8 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Algorithms Supported"
             },
             "1810.02019": {
               "path": "README.md",
@@ -1685,7 +1695,8 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Algorithms Supported"
             },
             "1905.12767": {
               "path": "README.md",
@@ -1693,7 +1704,8 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Algorithms Supported"
             },
             "1612.01205": {
               "path": "README.md",
@@ -1701,7 +1713,8 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Algorithms Supported"
             },
             "1511.03722": {
               "path": "README.md",
@@ -1709,7 +1722,8 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Algorithms Supported"
             },
             "1604.00923": {
               "path": "README.md",
@@ -1717,7 +1731,8 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Algorithms Supported"
             },
             "0809.4882": {
               "path": "README.md",
@@ -1725,7 +1740,8 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Algorithms Supported"
             },
             "1003.0146": {
               "path": "README.md",
@@ -1733,13 +1749,15 @@
               "version": null,
               "rules": {
                 "prominent": 10
-              }
+              },
+              "section": "Algorithms Supported"
             },
             "2102.12425": {
               "path": "README.md",
               "context": "1003.0146) Others: - [Cross-Entropy Method](http://web.mit.edu/6.454/www/www_fall_2003/gew/CEtutorial.pdf) - [Synthetic Return for Credit Assignment](https://arxiv.org/abs/2102.12425) ### Installation ReAgent can be installed via. Docker or manually. Detailed instructions on how to install ReAgent can be found [here](docs/installation.rst",
               "version": null,
-              "rules": {}
+              "rules": {},
+              "section": "Algorithms Supported"
             }
           },
           "links": []
