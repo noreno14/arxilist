@@ -40,3 +40,7 @@ Discovery runs every 12 hours. Paper monitoring and changed-repository checks ru
 - P1-09 includes source yield, backlog, rejection counts, activity, repeated papers and snapshot history. Timing and growth need corresponding observations.
 - P2-10 stays disabled until independent human labels support evaluation.
 - P2-11 includes a standalone viewer generated from approved pairs. Hosting is separate.
+
+### Verification
+
+[Discovery](https://github.com/noreno14/arxilist/actions/runs/52611996304) persisted its second batch. [Refresh](https://github.com/noreno14/arxilist/actions/runs/52611996115) verified the rendered viewer at desktop and mobile widths and saved the baseline. The optional P2-10 evaluator now supports disjoint train/test splits and per-class reporting. Real-world accuracy remains unmeasured.

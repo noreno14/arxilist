@@ -49,3 +49,24 @@ class Discovery(unittest.TestCase):
         self.assertEqual(api.call_count,2)
         with self.assertRaises(ValueError):
             inspect(repo,lambda p:dict(tree=[],truncated=True),row,2,"test",True)
+
+    def test_semantic_holdout(self):
+        from evaluate import evaluate
+        rows = [dict(name="Org/A",paper="2410.05779",label="integration",split="train"),
+                dict(name="Org/B",paper="2410.05778",label="unrelated",split="train"),
+                dict(name="Org/C",paper="2410.05777",label="integration",split="test")]
+        vectors = [[1,0],[0,1],[1,0]]
+        self.assertEqual(evaluate(rows,vectors)["integration"]["precision"],1)
+        rows[-1]["paper"]=rows[0]["paper"]
+        with self.assertRaises(ValueError):
+            evaluate(rows,vectors)
+
+    def test_missing_evidence(self):
+        from scout import run
+        from urllib.error import HTTPError
+        with unittest.mock.patch("scout.load",side_effect=[{"labs":["Lab"]},{},{"approved":{},"rejected":[]},[]]), \
+             unittest.mock.patch("scout.get",side_effect=HTTPError("test",503,"offline",{},None)), \
+             unittest.mock.patch("scout.Path.write_text") as write:
+            with self.assertRaises(HTTPError):
+                run("discover")
+            write.assert_not_called()
