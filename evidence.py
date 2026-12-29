@@ -50,7 +50,8 @@ def decisions(config, extra):
     banned = {n.lower() for n in config["rejected"]}
     for item in extra:
         key = item["name"].lower(), item["paper"]
-        if key in pairs or item.get("kind") not in TYPES or item["status"] not in ("approved", "rejected"):
+        allowed = TYPES + (["unrelated"] if item["status"] == "rejected" else [])
+        if key in pairs or item.get("kind") not in allowed or item["status"] not in ("approved", "rejected"):
             raise ValueError(key)
         pairs[key] = item
     for (name, paper), item in pairs.items():

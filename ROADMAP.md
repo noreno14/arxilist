@@ -61,3 +61,14 @@ Discovery runs every 12 hours. Paper monitoring and changed-repository checks ru
 At 75 points the draft rule recovered 0 of 21 accepted pairs. Precision is undefined because no pairs were suggested. Most observations come from one repository. A lower threshold alone cannot separate the 10-point examples. Evaluate named algorithm lists against implementation evidence on additional independently labeled projects before changing the rule. These are editorial decisions from an assistant review, not independent human labels for a semantic model.
 
 [Pages](https://noreno14.github.io/arxilist/) publishes only the generated viewer after unit and browser tests. The main catalogue remains readable on GitHub.
+
+## Weekly review rollout
+
+[Backlog run](https://github.com/noreno14/arxilist/actions/runs/52614250793) processed 294 IDs. Of these, 196 were inspected and 98 archived repositories were skipped. The [weekly review job](https://github.com/noreno14/arxilist/actions/runs/52615620974) opened [draft 2](https://github.com/noreno14/arxilist/pull/2). Its 12 proposals are a shortlist. All 369 pending pairs received individual decisions based on published documentation and available source evidence. Upstream projects were not executed.
+
+| Calibration cohort | Eligible and accepted | Eligible and declined | Other accepted | Other declined |
+|---|---:|---:|---:|---:|
+| Original 22 | 21 | 0 | 0 | 1 |
+| Further 369 | 126 | 0 | 147 | 96 |
+
+Both groups informed tuning. These are replay counts before the 12-item draft limit. They do not predict performance on new sources. The remaining 147 positives explain why lower-scoring items must remain available for review. Titles supply evidence for name comparisons. Editorial decisions never feed the score.

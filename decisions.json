@@ -216,75 +216,3228 @@
     "evidence": "README.md"
   },
   {
-    "name": "microsoft/delegate52",
-    "paper": "2604.15597",
-    "status": "pending",
-    "score": 100
+    "name": "facebookresearch/nevergrad",
+    "paper": "1606.05551",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "docs/benchmarks.rst",
+    "category": "Optimization",
+    "summary": "Benchmarks mixtures of mutation rates in discrete optimization."
   },
   {
-    "name": "microsoft/RD-Agent",
-    "paper": "2603.01712",
-    "status": "pending",
-    "score": 100
+    "name": "facebookresearch/nevergrad",
+    "paper": "1703.03334",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "docs/benchmarks.rst",
+    "category": "Optimization",
+    "summary": "Benchmarks FastGA with heavy-tailed mutation rates."
   },
   {
-    "name": "microsoft/folx",
-    "paper": "2307.08214",
-    "status": "pending",
-    "score": 85
+    "name": "facebookresearch/nevergrad",
+    "paper": "1706.03200",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "docs/benchmarks.rst",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
   },
   {
-    "name": "microsoft/Trace",
-    "paper": "2406.16218",
-    "status": "pending",
-    "score": 85
+    "name": "facebookresearch/nevergrad",
+    "paper": "1707.08481",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "docs/benchmarks.rst",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
   },
   {
-    "name": "microsoft/CoML",
-    "paper": "2304.14979",
-    "status": "pending",
-    "score": 85
+    "name": "facebookresearch/nevergrad",
+    "paper": "2310.12583",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "docs/examples/diversity/Diversity in image generation with Nevergrad.md",
+    "category": "Image generation",
+    "summary": "Demonstrates how to increase diversity in generated images."
   },
   {
-    "name": "NVIDIA/torch-harmonics",
-    "paper": "2609.39737",
-    "status": "pending",
-    "score": 85
+    "name": "facebookresearch/text-simplification-evaluation",
+    "paper": "1901.10746",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Evaluates text simplification without a reference rewrite."
   },
   {
-    "name": "microsoft/nanovppo",
-    "paper": "2501.12948",
-    "status": "pending",
-    "score": 75
+    "name": "google-research/agent-based-epidemic-sim",
+    "paper": "2104.08415",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Reproduces experiments on risk scores for contact tracing."
   },
   {
-    "name": "microsoft/nanovppo",
-    "paper": "2410.01679",
-    "status": "pending",
-    "score": 75
+    "name": "google-research/augmix",
+    "paper": "1912.02781",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Implements AugMix to improve robustness to image corruption."
   },
   {
-    "name": "microsoft/nanovppo",
-    "paper": "2203.14465",
-    "status": "pending",
-    "score": 75
+    "name": "google-research/bleurt",
+    "paper": "1810.04805",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Uses BERT representations to score generated text."
+  },
+  {
+    "name": "google-research/bleurt",
+    "paper": "1904.09675",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "google-research/bleurt",
+    "paper": "2004.04696",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Reproduces BLEURT evaluation of generated text."
+  },
+  {
+    "name": "google-research/bleurt",
+    "paper": "2010.12821",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Uses RemBERT for multilingual quality estimation."
+  },
+  {
+    "name": "google-research/bleurt",
+    "paper": "2110.06341",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Provides multilingual BLEURT evaluation models."
+  },
+  {
+    "name": "google-research/dex-lang",
+    "paper": "2104.05372",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Programming languages",
+    "summary": "Implements Dex for array programming and differentiation."
+  },
+  {
+    "name": "google-research/dice_rl",
+    "paper": "1906.04733",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Reinforcement learning",
+    "summary": "Estimates stationary distribution corrections with DualDICE."
+  },
+  {
+    "name": "google-research/dice_rl",
+    "paper": "2001.01866",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Reinforcement learning",
+    "summary": "Applies convex duality to offline policy evaluation."
+  },
+  {
+    "name": "google-research/dice_rl",
+    "paper": "2002.09072",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Reinforcement learning",
+    "summary": "Implements GenDICE for offline estimation."
+  },
+  {
+    "name": "google-research/federated",
+    "paper": "1912.04977",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "google-research/federated",
+    "paper": "2107.06917",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "google-research/federated",
+    "paper": "2206.09262",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "google-research/federated",
+    "paper": "2303.00654",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "google-research/lasertagger",
+    "paper": "1909.01187",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Uses tagging operations to rewrite text with LaserTagger."
+  },
+  {
+    "name": "google-research/ml-for-systems-taxonomy",
+    "paper": "2004.10746",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "bibliography.bib",
+    "reason": "Bibliography, report or project pointer. No local implementation verified."
+  },
+  {
+    "name": "google-research/ml-for-systems-taxonomy",
+    "paper": "2008.01040",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "bibliography.bib",
+    "reason": "Bibliography, report or project pointer. No local implementation verified."
+  },
+  {
+    "name": "google-research/morph-net",
+    "paper": "1711.06798",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Model efficiency",
+    "summary": "Learns network structure under resource constraints."
+  },
+  {
+    "name": "google-research/morph-net",
+    "paper": "2006.09581",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Model efficiency",
+    "summary": "Searches network architectures at fine granularity."
+  },
+  {
+    "name": "google-research/neural-structural-optimization",
+    "paper": "1909.04240",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Optimizes structural designs using neural representations."
+  },
+  {
+    "name": "google-research/rigl",
+    "paper": "1810.02340",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Model efficiency",
+    "summary": "Implements single-shot pruning with SNIP."
+  },
+  {
+    "name": "google-research/rigl",
+    "paper": "1907.04840",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Model efficiency",
+    "summary": "Uses momentum to grow sparse network connections."
+  },
+  {
+    "name": "google-research/rigl",
+    "paper": "1911.11134",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Model efficiency",
+    "summary": "Trains sparse networks with dynamic connectivity using RigL."
+  },
+  {
+    "name": "google-research/si-score",
+    "paper": "2007.08558",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Measures image classifier robustness to changes in object pose, size and position."
+  },
+  {
+    "name": "google-research/task_adaptation",
+    "paper": "1910.04867",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Implements the Visual Task Adaptation Benchmark."
+  },
+  {
+    "name": "google-research/text-to-text-transfer-transformer",
+    "paper": "1910.10683",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Trains and evaluates T5 on text-to-text tasks."
   },
   {
     "name": "microsoft/acon",
     "paper": "2510.00615",
-    "status": "pending",
-    "score": 75
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Compresses context for long-running language agents."
   },
   {
-    "name": "microsoft/VQ-Diffusion",
-    "paper": "2205.16007",
-    "status": "pending",
-    "score": 75
+    "name": "microsoft/Agensh",
+    "paper": "2609.26781",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Runs experiments on coordination in large groups of agents."
+  },
+  {
+    "name": "microsoft/agent-lightning",
+    "paper": "2508.03680",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Trains language agents with reinforcement learning."
+  },
+  {
+    "name": "microsoft/agent-lightning",
+    "paper": "2608.17528",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Provides reinforcement learning infrastructure for agent harnesses."
+  },
+  {
+    "name": "microsoft/ai-diffusion-report",
+    "paper": "2511.02781",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Bibliography, report or project pointer. No local implementation verified."
+  },
+  {
+    "name": "microsoft/AirSim",
+    "paper": "1705.05065",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Robotics",
+    "summary": "Simulates vehicles and sensors for autonomous systems."
+  },
+  {
+    "name": "microsoft/ArchScale",
+    "paper": "2402.01032",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Tests retrieval in long sequences with the Phonebook benchmark."
+  },
+  {
+    "name": "microsoft/ArchScale",
+    "paper": "2404.06654",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Runs RULER to measure effective context length."
+  },
+  {
+    "name": "microsoft/ArchScale",
+    "paper": "2405.05254",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Includes YOCO attention modules for long sequences."
+  },
+  {
+    "name": "microsoft/ArchScale",
+    "paper": "2410.05258",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Implements differential attention."
+  },
+  {
+    "name": "microsoft/ArchScale",
+    "paper": "2507.06607",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Implements a decoder-hybrid-decoder architecture for long reasoning sequences."
+  },
+  {
+    "name": "microsoft/ArchScale",
+    "paper": "2603.28743",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Implements hypersphere parameterization for mixture-of-experts training."
+  },
+  {
+    "name": "microsoft/AutoSaddler",
+    "paper": "2608.23041",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Optimizes agent harnesses from execution traces."
+  },
+  {
+    "name": "microsoft/BC-Bench",
+    "paper": "2608.20851",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Evaluates software agents on enterprise application development tasks."
+  },
+  {
+    "name": "microsoft/binder",
+    "paper": "2208.14565",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Uses contrastive learning to recognize named entities."
+  },
+  {
+    "name": "microsoft/Biodiversity",
+    "paper": "1907.06772",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Bibliography, report or project pointer. No local implementation verified."
+  },
+  {
+    "name": "microsoft/Biodiversity",
+    "paper": "2405.12930",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Bibliography, report or project pointer. No local implementation verified."
+  },
+  {
+    "name": "microsoft/causica",
+    "paper": "2110.08223",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "microsoft/causica",
+    "paper": "2202.02195",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Causal inference",
+    "summary": "Estimates causal effects with DECI."
+  },
+  {
+    "name": "microsoft/ChatGPT-Robot-Manipulation-Prompts",
+    "paper": "2311.12015",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Robotics",
+    "summary": "Turns human demonstrations into robot manipulation instructions."
+  },
+  {
+    "name": "microsoft/chunk-attention",
+    "paper": "2402.15220",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Model efficiency",
+    "summary": "Shares attention computation across common prompt prefixes."
+  },
+  {
+    "name": "microsoft/clinical-self-verification",
+    "paper": "2306.00024",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "readme.md",
+    "category": "Language models",
+    "summary": "Applies self-verification to clinical information extraction."
+  },
+  {
+    "name": "microsoft/CoML",
+    "paper": "2304.14979",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Uses MLCopilot to recommend machine learning configurations."
+  },
+  {
+    "name": "microsoft/CvT",
+    "paper": "2103.15808",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Introduces convolutions into vision transformer models."
+  },
+  {
+    "name": "microsoft/DAViD",
+    "paper": "2507.15365",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Trains vision models with synthetic data."
+  },
+  {
+    "name": "microsoft/DCVC",
+    "paper": "2109.15047",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Video compression",
+    "summary": "Implements deep contextual video compression."
+  },
+  {
+    "name": "microsoft/DCVC",
+    "paper": "2111.13850",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Video compression",
+    "summary": "Models temporal context for learned video coding."
+  },
+  {
+    "name": "microsoft/DCVC",
+    "paper": "2207.05894",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Video compression",
+    "summary": "Uses a hybrid entropy model for video coding."
+  },
+  {
+    "name": "microsoft/DCVC",
+    "paper": "2302.05071",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Image compression",
+    "summary": "Implements the EVC image codec."
+  },
+  {
+    "name": "microsoft/DCVC",
+    "paper": "2302.14402",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Video compression",
+    "summary": "Implements the DCVC family’s learned video coding experiments."
+  },
+  {
+    "name": "microsoft/DCVC",
+    "paper": "2402.17414",
+    "kind": "reproduction",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Video compression",
+    "summary": "Reproduces the 2024 DCVC video compression experiments."
+  },
+  {
+    "name": "microsoft/DCVC",
+    "paper": "2502.20762",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Video compression",
+    "summary": "Implements real-time neural video coding."
+  },
+  {
+    "name": "microsoft/DCVC",
+    "paper": "2606.04410",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Video compression",
+    "summary": "Implements the DCVC-UF neural video codec."
+  },
+  {
+    "name": "microsoft/DeepVideoDiscovery",
+    "paper": "2505.18079",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Searches long videos using an agent with external tools."
+  },
+  {
+    "name": "microsoft/delegate52",
+    "paper": "2604.15597",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Tests whether language models preserve documents during delegated edits."
+  },
+  {
+    "name": "microsoft/DPSDA",
+    "paper": "2305.15560",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Privacy",
+    "summary": "Generates differentially private synthetic images through model APIs."
+  },
+  {
+    "name": "microsoft/DPSDA",
+    "paper": "2403.01749",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Privacy",
+    "summary": "Generates differentially private synthetic text."
+  },
+  {
+    "name": "microsoft/DPSDA",
+    "paper": "2502.05505",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Privacy",
+    "summary": "Uses simulators for private synthetic data generation."
+  },
+  {
+    "name": "microsoft/DPSDA",
+    "paper": "2606.08259",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Privacy",
+    "summary": "Generates private synthetic tabular data."
+  },
+  {
+    "name": "microsoft/EnvOpt",
+    "paper": "2605.23899",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/EnvOpt",
+    "paper": "2605.23904",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/EnvOpt",
+    "paper": "2606.29538",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/EnvOpt",
+    "paper": "2611.41901",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Optimizes the environments available to agents."
+  },
+  {
+    "name": "microsoft/EnvOpt",
+    "paper": "2612.02431",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/EnvOpt",
+    "paper": "2612.02442",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/Everything-of-Thoughts-XoT",
+    "paper": "2311.04254",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Reasoning",
+    "summary": "Combines language model reasoning with search."
+  },
+  {
+    "name": "microsoft/fadtk",
+    "paper": "1612.01840",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "microsoft/fadtk",
+    "paper": "1812.08466",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Computes Fréchet Audio Distance for music evaluation."
+  },
+  {
+    "name": "microsoft/fadtk",
+    "paper": "2311.01616",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Evaluates generative music using Fréchet Audio Distance."
+  },
+  {
+    "name": "microsoft/fadtk",
+    "paper": "2409.15545",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "microsoft/fara",
+    "paper": "2511.19663",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Runs the Fara computer-use agent."
+  },
+  {
+    "name": "microsoft/fara",
+    "paper": "2606.20785",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Supports the Fara 1.5 computer-use model."
+  },
+  {
+    "name": "microsoft/fides",
+    "paper": "2505.23643",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Applies information flow control to agent operations."
+  },
+  {
+    "name": "microsoft/flint-chart",
+    "paper": "2607.20775",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Visualization",
+    "summary": "Generates charts through the Flint chart interface."
+  },
+  {
+    "name": "microsoft/folx",
+    "paper": "2307.08214",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Implements the forward Laplacian for automatic differentiation."
+  },
+  {
+    "name": "microsoft/FreeHand",
+    "paper": "2605.23899",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/FreeHand",
+    "paper": "2605.23904",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/FreeHand",
+    "paper": "2606.29538",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/FreeHand",
+    "paper": "2611.41901",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/FreeHand",
+    "paper": "2612.02431",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/FreeHand",
+    "paper": "2612.02442",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Provides the FreeHand agent harness."
+  },
+  {
+    "name": "microsoft/GenCodec",
+    "paper": "2511.18706",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Image compression",
+    "summary": "Reconstructs compressed images with generative models."
+  },
+  {
+    "name": "microsoft/GenCodec",
+    "paper": "2604.12525",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Image compression",
+    "summary": "Implements real-time diffusion-based image compression."
+  },
+  {
+    "name": "microsoft/GenCodec",
+    "paper": "2609.18602",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Image compression",
+    "summary": "Runs learned compression on a single CPU thread."
+  },
+  {
+    "name": "microsoft/global-renewables-watch",
+    "paper": "2503.14860",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Maps renewable energy installations from satellite imagery."
+  },
+  {
+    "name": "microsoft/Graphormer",
+    "paper": "2010.09891",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "docs/Parameters.rst",
+    "category": "Graph learning",
+    "summary": "Supports FLAG adversarial training for graph models."
+  },
+  {
+    "name": "microsoft/Graphormer",
+    "paper": "2106.08279",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Graph learning",
+    "summary": "Applies transformers to graph prediction with Graphormer."
+  },
+  {
+    "name": "microsoft/Graphormer",
+    "paper": "2203.04810",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Graph learning",
+    "summary": "Extends Graphormer to molecular prediction."
+  },
+  {
+    "name": "microsoft/graphrag",
+    "paper": "2404.16130",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Retrieval",
+    "summary": "Builds graph indexes for answering questions over document collections."
+  },
+  {
+    "name": "microsoft/GUI-Actor",
+    "paper": "2506.03143",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Grounds interface actions in screenshots."
+  },
+  {
+    "name": "microsoft/HoloLens2ForCV",
+    "paper": "2008.11239",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Provides access to HoloLens research sensors."
+  },
+  {
+    "name": "microsoft/Huabu",
+    "paper": "2610.30893",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Provides editable workspaces for collaborative knowledge work."
+  },
+  {
+    "name": "microsoft/Huabu",
+    "paper": "2610.39905",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Uses ink input to steer agent assistance."
+  },
+  {
+    "name": "microsoft/Hybrid-Computer-Use",
+    "paper": "2610.41432",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Combines interaction methods for computer use."
+  },
+  {
+    "name": "microsoft/Imitating-Human-Behaviour-w-Diffusion",
+    "paper": "2301.10677",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Robotics",
+    "summary": "Models human behavior using diffusion."
+  },
+  {
+    "name": "microsoft/InfoAgent",
+    "paper": "2509.25189",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Trains autonomous information-seeking agents."
+  },
+  {
+    "name": "microsoft/InfoAgent",
+    "paper": "2602.02486",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Compresses deep search trajectories with RE-TRAC."
+  },
+  {
+    "name": "microsoft/InvisMark",
+    "paper": "2411.07795",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Embeds imperceptible watermarks in images."
+  },
+  {
+    "name": "microsoft/JARVIS",
+    "paper": "2303.17580",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Coordinates specialist models with a language model."
+  },
+  {
+    "name": "microsoft/JARVIS",
+    "paper": "2311.18760",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Evaluates task planning and tool use with TaskBench."
+  },
+  {
+    "name": "microsoft/JARVIS",
+    "paper": "2401.06201",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Condenses tool instructions for language agents."
+  },
+  {
+    "name": "microsoft/jericho",
+    "paper": "1909.05398",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Reinforcement learning",
+    "summary": "Exposes interactive fiction games as agent environments."
+  },
+  {
+    "name": "microsoft/LatentSpatialMemory",
+    "paper": "2606.09828",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Video generation",
+    "summary": "Adds latent spatial memory to video world models."
+  },
+  {
+    "name": "microsoft/LLaVA-Med",
+    "paper": "2306.00890",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Multimodal models",
+    "summary": "Adapts vision-language models to biomedical images."
+  },
+  {
+    "name": "microsoft/llm-42",
+    "paper": "2405.04434",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "docs/advanced_features/attention_backend.md",
+    "category": "Model efficiency",
+    "summary": "Implements multi-head latent attention for DeepSeek inference."
+  },
+  {
+    "name": "microsoft/llm-42",
+    "paper": "2601.17768",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Model efficiency",
+    "summary": "Verifies deterministic language model inference."
+  },
+  {
+    "name": "microsoft/LongRoPE",
+    "paper": "2402.13753",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Scales context windows with LongRoPE."
+  },
+  {
+    "name": "microsoft/LongRoPE",
+    "paper": "2502.20082",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Extends context length using the LongRoPE2 branch."
+  },
+  {
+    "name": "microsoft/Mage",
+    "paper": "2607.19064",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Provides the Mage vision transformer."
+  },
+  {
+    "name": "microsoft/Mage",
+    "paper": "2607.24904",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Multimodal models",
+    "summary": "Combines vision and language with Mage-VL."
+  },
+  {
+    "name": "microsoft/Mage",
+    "paper": "2610.40747",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Trains multimodal computer-use agents with Mage-VL-Cowork."
+  },
+  {
+    "name": "microsoft/Magma",
+    "paper": "2502.13130",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Multimodal models",
+    "summary": "Connects multimodal perception to agent actions."
+  },
+  {
+    "name": "microsoft/mattersim",
+    "paper": "2405.04967",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Models material properties using a learned interatomic potential."
+  },
+  {
+    "name": "microsoft/mineworld",
+    "paper": "2503.14070",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "News or related work. Release mention alone does not establish a local implementation."
+  },
+  {
+    "name": "microsoft/mineworld",
+    "paper": "2504.08388",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Video generation",
+    "summary": "Simulates Minecraft environments with a world model."
+  },
+  {
+    "name": "microsoft/MoGe",
+    "paper": "2410.19115",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Estimates 3D geometry from a single image."
+  },
+  {
+    "name": "microsoft/MoGe",
+    "paper": "2507.02546",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Recovers metric 3D geometry with the MoGe model family."
+  },
+  {
+    "name": "microsoft/MoGe",
+    "paper": "2607.17967",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Refines monocular geometry with sparse volumetric representations."
+  },
+  {
+    "name": "microsoft/multi-agent-marketplace",
+    "paper": "2510.25779",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Simulates interactions between agents in a marketplace."
+  },
+  {
+    "name": "microsoft/nanovppo",
+    "paper": "2203.14465",
+    "kind": "reproduction",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Reinforcement learning",
+    "summary": "Reproduces reasoning-based fine-tuning with filtered responses."
+  },
+  {
+    "name": "microsoft/nanovppo",
+    "paper": "2410.01679",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Reinforcement learning",
+    "summary": "Demonstrates credit assignment with VinePPO."
+  },
+  {
+    "name": "microsoft/nanovppo",
+    "paper": "2501.12948",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Reinforcement learning",
+    "summary": "Demonstrates GRPO training for language models."
+  },
+  {
+    "name": "microsoft/NeuronBlocks",
+    "paper": "1904.09535",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Assembles neural language processing models from modular blocks."
+  },
+  {
+    "name": "microsoft/O-CNN",
+    "paper": "2006.03762",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Completes 3D shapes with octree convolutions."
+  },
+  {
+    "name": "microsoft/O-CNN",
+    "paper": "2008.01068",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Learns 3D representations with multiresolution instance discrimination."
+  },
+  {
+    "name": "microsoft/OmniParser",
+    "paper": "2408.00203",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Parses interface screenshots into actionable elements."
+  },
+  {
+    "name": "microsoft/OptiGuide",
+    "paper": "2307.03875",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Answers optimization questions using language models and solvers."
+  },
+  {
+    "name": "microsoft/Orchard-Agentic",
+    "paper": "2605.15040",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Provides the Orchard framework for modeling agents."
+  },
+  {
+    "name": "microsoft/Orchard-Agentic",
+    "paper": "2606.02031",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/Orchard-Agentic",
+    "paper": "2607.13988",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/Orchard-Agentic",
+    "paper": "2607.21557",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/Orchard-Agentic",
+    "paper": "2609.09133",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/Orchard-Agentic",
+    "paper": "2609.38606",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/Orchard-Agentic",
+    "paper": "2610.14163",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/Orchard-Agentic",
+    "paper": "2610.22791",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/Orchard-Agentic",
+    "paper": "2610.26828",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/PEACE",
+    "paper": "2501.06184",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Multimodal models",
+    "summary": "Evaluates understanding of geological maps."
+  },
+  {
+    "name": "microsoft/Peekaboo",
+    "paper": "2312.07509",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Video generation",
+    "summary": "Controls object placement in video diffusion."
+  },
+  {
+    "name": "microsoft/poml",
+    "paper": "2502.04295",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "microsoft/poml",
+    "paper": "2508.13948",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Describes prompts and their formatting with markup."
+  },
+  {
+    "name": "microsoft/promptbase",
+    "paper": "1909.09223",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "microsoft/promptbase",
+    "paper": "2311.16452",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Demonstrates the Medprompt prompting strategy."
+  },
+  {
+    "name": "microsoft/PromptWizard",
+    "paper": "2405.18369",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Optimizes prompts through iterative feedback."
+  },
+  {
+    "name": "microsoft/RD-Agent",
+    "paper": "2210.09789",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Sample paper supplied as input to the agent."
+  },
+  {
+    "name": "microsoft/RD-Agent",
+    "paper": "2404.11276",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific discovery",
+    "summary": "Automates data-centric research and development tasks."
+  },
+  {
+    "name": "microsoft/RD-Agent",
+    "paper": "2407.18690",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific discovery",
+    "summary": "Evolves data science strategies collaboratively."
+  },
+  {
+    "name": "microsoft/RD-Agent",
+    "paper": "2505.14738",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific discovery",
+    "summary": "Automates data science experiments with language agents."
+  },
+  {
+    "name": "microsoft/RD-Agent",
+    "paper": "2505.15155",
+    "kind": "reproduction",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific discovery",
+    "summary": "Reproduces factor and model research with RD-Agent."
+  },
+  {
+    "name": "microsoft/RD-Agent",
+    "paper": "2603.01692",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "News or related work. Release mention alone does not establish a local implementation."
+  },
+  {
+    "name": "microsoft/RD-Agent",
+    "paper": "2603.01712",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Coding",
+    "summary": "Provides an agent workflow for fine-tuning language models."
+  },
+  {
+    "name": "microsoft/RD-Agent",
+    "paper": "2604.10547",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Benchmarks agents on reinforcement learning post-training tasks."
+  },
+  {
+    "name": "microsoft/RecAI",
+    "paper": "2311.10779",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Recommendation",
+    "summary": "Adds domain knowledge to language models through knowledge plugins."
+  },
+  {
+    "name": "microsoft/RecAI",
+    "paper": "2505.03336",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Recommendation",
+    "summary": "Constrains recommendations to the target item domain."
+  },
+  {
+    "name": "microsoft/ReMe",
+    "paper": "2410.19733",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Studies personalized cognitive training with conversational agents."
+  },
+  {
+    "name": "microsoft/RepoLaunch",
+    "paper": "2602.15763",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "News or related work. Release mention alone does not establish a local implementation."
+  },
+  {
+    "name": "microsoft/RepoLaunch",
+    "paper": "2603.05026",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Coding",
+    "summary": "Builds executable environments for repository tasks."
+  },
+  {
+    "name": "microsoft/ResearchStudio",
+    "paper": "2607.04438",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific discovery",
+    "summary": "Turns research papers into posters, videos and blog posts."
+  },
+  {
+    "name": "microsoft/ResearchStudio",
+    "paper": "2607.04439",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific discovery",
+    "summary": "Supports research idea development."
+  },
+  {
+    "name": "microsoft/Resource2Skill",
+    "paper": "2605.23899",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/Resource2Skill",
+    "paper": "2605.23904",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/Resource2Skill",
+    "paper": "2606.29538",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Converts documentation into executable agent skills."
+  },
+  {
+    "name": "microsoft/Resource2Skill",
+    "paper": "2611.41901",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/Resource2Skill",
+    "paper": "2612.02431",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/Resource2Skill",
+    "paper": "2612.02442",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/retrochimera",
+    "paper": "2412.05269",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Combines models for retrosynthesis prediction."
+  },
+  {
+    "name": "microsoft/rho",
+    "paper": "2404.07965",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Bibliography, report or project pointer. No local implementation verified."
+  },
+  {
+    "name": "microsoft/robustlearn",
+    "paper": "2112.07225",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Calibrates margins for long-tailed recognition."
+  },
+  {
+    "name": "microsoft/robustlearn",
+    "paper": "2206.06629",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Machine learning",
+    "summary": "Applies semantic mixing to activity recognition."
+  },
+  {
+    "name": "microsoft/robustlearn",
+    "paper": "2208.08661",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Machine learning",
+    "summary": "Uses domain-specific risk minimization for generalization."
+  },
+  {
+    "name": "microsoft/robustlearn",
+    "paper": "2209.07027",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Machine learning",
+    "summary": "Learns time series representations across domains."
+  },
+  {
+    "name": "microsoft/robustlearn",
+    "paper": "2302.12095",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Tests language model robustness under distribution shifts."
+  },
+  {
+    "name": "microsoft/robustlearn",
+    "paper": "2302.13485",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Machine learning",
+    "summary": "Adapts CLIP to federated settings."
+  },
+  {
+    "name": "microsoft/robustlearn",
+    "paper": "2306.04641",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Machine learning",
+    "summary": "Learns discriminative representations with limited data."
+  },
+  {
+    "name": "microsoft/robustlearn",
+    "paper": "2308.02533",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Machine learning",
+    "summary": "Fine-tunes critical layers to improve robustness."
+  },
+  {
+    "name": "microsoft/robustlearn",
+    "paper": "2309.17002",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/robustlearn",
+    "paper": "2402.03317",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Regularizes singular values in vision transformers."
+  },
+  {
+    "name": "microsoft/RPG-ZeroRepo",
+    "paper": "2509.16198",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Coding",
+    "summary": "Generates repositories from structured software specifications."
+  },
+  {
+    "name": "microsoft/RPG-ZeroRepo",
+    "paper": "2602.02084",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Coding",
+    "summary": "Encodes repository structure into a planning graph."
+  },
+  {
+    "name": "microsoft/rStar",
+    "paper": "2505.21297",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "News or related work. Release mention alone does not establish a local implementation."
+  },
+  {
+    "name": "microsoft/rStar",
+    "paper": "2508.20722",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Reasoning",
+    "summary": "Trains agents to solve reasoning tasks."
+  },
+  {
+    "name": "microsoft/Samba",
+    "paper": "2406.07522",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Combines recurrent and attention layers for long sequences."
+  },
+  {
+    "name": "microsoft/scene-aware-robot-BT-planner",
+    "paper": "2501.03968",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Robotics",
+    "summary": "Plans robot tasks using scene-aware behavior trees."
+  },
+  {
+    "name": "microsoft/SecRL",
+    "paper": "2507.14201",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Evaluates defensive incident investigation by language agents."
+  },
+  {
+    "name": "microsoft/SeerAttention",
+    "paper": "2410.13276",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Model efficiency",
+    "summary": "Learns sparse attention patterns for inference."
+  },
+  {
+    "name": "microsoft/SeerAttention",
+    "paper": "2502.11089",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "microsoft/SeerAttention",
+    "paper": "2506.08889",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Model efficiency",
+    "summary": "Applies sparse attention during reasoning."
+  },
+  {
+    "name": "microsoft/SeqSNN",
+    "paper": "2402.01533",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Machine learning",
+    "summary": "Models temporal sequences with spiking networks."
+  },
+  {
+    "name": "microsoft/SeqSNN",
+    "paper": "2405.14362",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Machine learning",
+    "summary": "Uses central pattern generators for sequence modeling."
+  },
+  {
+    "name": "microsoft/SeqSNN",
+    "paper": "2501.16745",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Machine learning",
+    "summary": "Implements spiking transformers for temporal sequences."
+  },
+  {
+    "name": "microsoft/SheetBrain",
+    "paper": "2510.19247",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Reasons over spreadsheets using neural and symbolic methods."
+  },
+  {
+    "name": "microsoft/SkillLens",
+    "paper": "2605.23899",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Evaluates how agents acquire and use skills."
+  },
+  {
+    "name": "microsoft/SkillLens",
+    "paper": "2605.23904",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/SkillLens",
+    "paper": "2606.29538",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/SkillLens",
+    "paper": "2611.41901",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/SkillLens",
+    "paper": "2612.02431",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/SkillLens",
+    "paper": "2612.02442",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/SkillOpt",
+    "paper": "2605.23899",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/SkillOpt",
+    "paper": "2605.23904",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Optimizes reusable instructions for frozen agents."
+  },
+  {
+    "name": "microsoft/SkillOpt",
+    "paper": "2606.29538",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/SkillOpt",
+    "paper": "2611.41901",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/SkillOpt",
+    "paper": "2612.02431",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/SkillOpt",
+    "paper": "2612.02442",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/SoM",
+    "paper": "2310.11441",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Multimodal models",
+    "summary": "Marks image regions for visual prompting."
+  },
+  {
+    "name": "microsoft/SWE-bench-Live",
+    "paper": "2505.23419",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Evaluates coding agents on recent repository issues."
+  },
+  {
+    "name": "microsoft/SWE-bench-Live",
+    "paper": "2603.05026",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "News or related work. Release mention alone does not establish a local implementation."
+  },
+  {
+    "name": "microsoft/SWE-bench-Live",
+    "paper": "2607.28591",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "curation/change2task/README.md",
+    "category": "Evaluation",
+    "summary": "Creates executable coding tasks by reversing merged pull requests."
+  },
+  {
+    "name": "microsoft/Swin3D",
+    "paper": "2304.06906",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Applies windowed attention to 3D point clouds."
+  },
+  {
+    "name": "microsoft/syntheseus",
+    "paper": "2310.09270",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/syntheseus",
+    "paper": "2310.19796",
+    "kind": "framework",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Compares retrosynthesis algorithms using a common evaluation framework."
+  },
+  {
+    "name": "microsoft/syntheseus",
+    "paper": "2406.18739",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/syntheseus",
+    "paper": "2410.11527",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "microsoft/tale-suite",
+    "paper": "2010.03768",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Integrates ALFWorld tasks into a text adventure suite."
+  },
+  {
+    "name": "microsoft/tale-suite",
+    "paper": "2203.07540",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Runs ScienceWorld agent tasks."
+  },
+  {
+    "name": "microsoft/tale-suite",
+    "paper": "2208.01174",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Provides TextWorldExpress environments."
+  },
+  {
+    "name": "microsoft/tale-suite",
+    "paper": "2504.14128",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Standardizes text adventure environments for agent learning."
+  },
+  {
+    "name": "microsoft/ToolTalk",
+    "paper": "2311.10775",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Tests conversational tool use."
+  },
+  {
+    "name": "microsoft/Trace",
+    "paper": "2309.03409",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "microsoft/Trace",
+    "paper": "2405.16434",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "microsoft/Trace",
+    "paper": "2406.07496",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "microsoft/Trace",
+    "paper": "2406.16218",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Optimizes programs through execution traces and feedback."
+  },
+  {
+    "name": "microsoft/Trace",
+    "paper": "2410.15625",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "News or related work. Release mention alone does not establish a local implementation."
+  },
+  {
+    "name": "microsoft/TRELLIS",
+    "paper": "2412.01506",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Generates 3D assets with structured latent representations."
+  },
+  {
+    "name": "microsoft/TUTA_table_understanding",
+    "paper": "2010.12537",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Pretrains models for table understanding."
   },
   {
     "name": "microsoft/TUTA_table_understanding",
     "paper": "2109.07323",
-    "status": "pending",
-    "score": 75
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Uses spreadsheet formulas for numerical reasoning pretraining."
+  },
+  {
+    "name": "microsoft/TUTA_table_understanding",
+    "paper": "2201.09745",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "News or related work. Release mention alone does not establish a local implementation."
+  },
+  {
+    "name": "microsoft/TUTA_table_understanding",
+    "paper": "2407.09025",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "News or related work. Release mention alone does not establish a local implementation."
+  },
+  {
+    "name": "microsoft/UFO",
+    "paper": "2402.07939",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Automates Windows applications using visual and interface information."
+  },
+  {
+    "name": "microsoft/UFO",
+    "paper": "2504.14603",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Coordinates desktop applications with UFO agents."
+  },
+  {
+    "name": "microsoft/UFO",
+    "paper": "2511.11332",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Orchestrates tasks across devices."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2007.07834",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Trains multilingual representations with InfoXLM."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2012.14740",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Multimodal models",
+    "summary": "Models document layout and text with LayoutLMv2."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2101.07597",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Listed in the research portfolio. Could not confirm a matching implementation in this repository."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2106.16138",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Listed in the research portfolio. Could not confirm a matching implementation in this repository."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2109.10282",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Recognizes text from images with TrOCR."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2110.05752",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Listed in the research portfolio. Could not confirm a matching implementation in this repository."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2110.07205",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Listed in the research portfolio. Could not confirm a matching implementation in this repository."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2203.00555",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Scales transformer depth with DeepNet."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2203.02378",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Pretrains vision transformers for document images."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2204.08387",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Multimodal models",
+    "summary": "Uses LayoutLMv3 to model document images and text."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2204.09179",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Implements mixture-of-experts training with X-MoE."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2205.10350",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Model efficiency",
+    "summary": "Accelerates sequence generation with aggressive decoding."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2208.10442",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Multimodal models",
+    "summary": "Pretrains BEiT-3 across vision and language."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2209.15329",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Listed in the research portfolio. Could not confirm a matching implementation in this repository."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2210.06423",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Listed in the research portfolio. Could not confirm a matching implementation in this repository."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2212.10554",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Listed in the research portfolio. Could not confirm a matching implementation in this repository."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2301.02111",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Listed in the research portfolio. Could not confirm a matching implementation in this repository."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2302.14045",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Listed in the research portfolio. Could not confirm a matching implementation in this repository."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2306.08543",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Listed in the research portfolio. Could not confirm a matching implementation in this repository."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2307.02486",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Uses dilated attention in LongNet."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2307.08621",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Listed in the research portfolio. Could not confirm a matching implementation in this repository."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2309.11419",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Listed in the research portfolio. Could not confirm a matching implementation in this repository."
+  },
+  {
+    "name": "microsoft/unilm",
+    "paper": "2310.11453",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Listed in the research portfolio. Could not confirm a matching implementation in this repository."
+  },
+  {
+    "name": "microsoft/verus-proof-synthesis",
+    "paper": "2409.13082",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Coding",
+    "summary": "Generates Verus proofs for Rust programs."
+  },
+  {
+    "name": "microsoft/verus-proof-synthesis",
+    "paper": "2512.18436",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Evaluates agent-based verification of Rust systems."
+  },
+  {
+    "name": "microsoft/VibeASR.cpp",
+    "paper": "2607.21075",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Speech",
+    "summary": "Runs low-bit speech recognition in C++."
+  },
+  {
+    "name": "microsoft/villa-x",
+    "paper": "2507.23682",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Robotics",
+    "summary": "Connects vision and language to latent robot actions."
+  },
+  {
+    "name": "microsoft/VQ-Diffusion",
+    "paper": "2111.14822",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "readme.md",
+    "category": "Image generation",
+    "summary": "Generates images with discrete diffusion."
+  },
+  {
+    "name": "microsoft/VQ-Diffusion",
+    "paper": "2205.16007",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "readme.md",
+    "category": "Image generation",
+    "summary": "Implements improvements to vector-quantized diffusion."
+  },
+  {
+    "name": "microsoft/wina",
+    "paper": "2505.19427",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Model efficiency",
+    "summary": "Selects active neurons using model weights."
+  },
+  {
+    "name": "microsoft/X-Decoder",
+    "paper": "2212.11270",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Implements a decoder for vision and language tasks."
+  },
+  {
+    "name": "microsoft/X-Decoder",
+    "paper": "2303.08131",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Links to a separate project. The cited implementation belongs with its own repository."
+  },
+  {
+    "name": "NVIDIA/atom-game",
+    "paper": "2506.05536",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Reinforcement learning",
+    "summary": "Implements the circuit cost model in a reinforcement learning environment."
+  },
+  {
+    "name": "NVIDIA/audio-flamingo",
+    "paper": "2204.14198",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Multimodal models",
+    "summary": "Adapts Flamingo to audio inputs on the legacy Audio Flamingo branch."
+  },
+  {
+    "name": "NVIDIA/audio-flamingo",
+    "paper": "2212.04356",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Speech",
+    "summary": "Adapts Whisper for general audio understanding in Audio Flamingo 3."
+  },
+  {
+    "name": "NVIDIA/audio-flamingo",
+    "paper": "2304.08485",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Multimodal models",
+    "summary": "Uses the LLaVA architecture in Audio Flamingo 3."
+  },
+  {
+    "name": "NVIDIA/audio-flamingo",
+    "paper": "2402.01831",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Multimodal models",
+    "summary": "Provides the first Audio Flamingo model on its legacy branch."
+  },
+  {
+    "name": "NVIDIA/audio-flamingo",
+    "paper": "2404.07616",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Describes source data without a verified local implementation."
+  },
+  {
+    "name": "NVIDIA/audio-flamingo",
+    "paper": "2503.03983",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Multimodal models",
+    "summary": "Models long recordings with Audio Flamingo 2."
+  },
+  {
+    "name": "NVIDIA/audio-flamingo",
+    "paper": "2507.08128",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Multimodal models",
+    "summary": "Supports general audio understanding on the Audio Flamingo 3 branch."
+  },
+  {
+    "name": "NVIDIA/audio-flamingo",
+    "paper": "2508.11818",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Evaluates sound reasoning on the SoundCoT branch."
+  },
+  {
+    "name": "NVIDIA/audio-flamingo",
+    "paper": "2511.10289",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Multimodal models",
+    "summary": "Models music with a dedicated Music Flamingo branch."
+  },
+  {
+    "name": "NVIDIA/Audio2Face-3D-SDK",
+    "paper": "2508.16401",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Drives 3D facial animation from speech using Audio2Face."
+  },
+  {
+    "name": "NVIDIA/Audio2Face-3D-Training-Framework",
+    "paper": "2508.16401",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Trains speech-driven 3D facial animation models."
+  },
+  {
+    "name": "NVIDIA/barney",
+    "paper": "2407.00179",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Visualization",
+    "summary": "Implements data-parallel rendering through ANARI."
+  },
+  {
+    "name": "NVIDIA/cuml",
+    "paper": "2002.04803",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "NVIDIA/diffusion-audio-restoration",
+    "paper": "2501.11311",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Speech",
+    "summary": "Restores audio with audio-to-audio Schrödinger bridges."
+  },
+  {
+    "name": "NVIDIA/DreamDojo",
+    "paper": "2602.06949",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Video generation",
+    "summary": "Models robot environments with DreamDojo."
+  },
+  {
+    "name": "NVIDIA/earth2mip",
+    "paper": "2202.11214",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Runs FourCastNet for global weather prediction."
+  },
+  {
+    "name": "NVIDIA/earth2mip",
+    "paper": "2306.03838",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Runs spherical Fourier neural operators for weather prediction."
+  },
+  {
+    "name": "NVIDIA/FastPhotoStyle",
+    "paper": "1802.06474",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Transfers photographic style while preserving scene structure."
+  },
+  {
+    "name": "NVIDIA/flashdreams",
+    "paper": "2606.03159",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Video generation",
+    "summary": "Serves OmniDreams for closed-loop simulations."
+  },
+  {
+    "name": "NVIDIA/garak",
+    "paper": "2303.18190",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Organizes language model evaluations using risk cards."
+  },
+  {
+    "name": "NVIDIA/garak",
+    "paper": "2406.11036",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Evaluates language model behavior with garak."
+  },
+  {
+    "name": "NVIDIA/GR00T-Dreams",
+    "paper": "2505.12705",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Robotics",
+    "summary": "Generates training experiences using video world models."
+  },
+  {
+    "name": "NVIDIA/harmonizer",
+    "paper": "2503.01774",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Adapts single-step diffusion for image harmonization."
+  },
+  {
+    "name": "NVIDIA/harmonizer",
+    "paper": "2602.24096",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Harmonizes neural reconstructions with real imagery."
+  },
+  {
+    "name": "NVIDIA/instant-nurec",
+    "paper": "2607.14203",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Reconstructs 3D scenes with feed-forward Gaussian prediction."
+  },
+  {
+    "name": "NVIDIA/Isaac-GR00T",
+    "paper": "2503.14734",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Robotics",
+    "summary": "Provides vision-language-action models for humanoid robots."
+  },
+  {
+    "name": "NVIDIA/Ising-Decoding",
+    "paper": "2604.12841",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Implements learned pre-decoders for surface codes."
+  },
+  {
+    "name": "NVIDIA/Kumo-TS",
+    "paper": "2608.25080",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Machine learning",
+    "summary": "Explains time series forecasts with NVExplain."
+  },
+  {
+    "name": "NVIDIA/Kumo-TS",
+    "paper": "2610.12754",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Machine learning",
+    "summary": "Detects anomalies in multivariate time series with NV-Tesseract-AD."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2306.14048",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/observed_attention_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with ObservedAttentionPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2309.17453",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/streaming_llm_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with StreamingLLMPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2401.06104",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/tova_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with TOVAPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2404.14469",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/snapkv_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with SnapKVPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2406.02069",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/pyramidkv_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with PyramidKVPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2406.11430",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/knorm_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with KnormPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2407.11550",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/adakv_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with AdaKVPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2407.21018",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/think_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with ThinKPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2410.10819",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/duo_attention_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with DuoAttentionPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2410.13846",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/simlayerkv_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with SimLayerKVPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2502.00299",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/chunkkv_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with ChunkKVPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2502.03805",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/criticalkv_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with CriticalKVPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2503.02812",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/qfilter_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with QFilterPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2504.04704",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/lagkv_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with LagKVPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2504.15364",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/keydiff_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with KeyDiffPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2505.23416",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/kvzip_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with KVzipPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2506.05345",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/dms_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with DMSPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2507.08143",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/non_causal_attention_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with NonCausalAttnPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2509.05165",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/kvcompose_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with KVComposePress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2509.15038",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/cur_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with CURPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2510.00636",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Model efficiency",
+    "summary": "Estimates future attention to compress the key-value cache."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2601.07891",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/kvzap_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with KVzapPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2601.17668",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/fastkvzip_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with FastKVzipPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2602.08585",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/lukv_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with LUKVPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2604.25975",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/cap_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with CapPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2608.01247",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/restorekv_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with RestoreKVPress."
+  },
+  {
+    "name": "NVIDIA/kvpress",
+    "paper": "2610.00412",
+    "kind": "optimization",
+    "status": "approved",
+    "evidence": "kvpress/presses/echo_press.py",
+    "category": "Model efficiency",
+    "summary": "Compresses the key-value cache with EchoPress."
+  },
+  {
+    "name": "NVIDIA/makani",
+    "paper": "2202.11214",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Trains the original FourCastNet weather model."
+  },
+  {
+    "name": "NVIDIA/makani",
+    "paper": "2306.03838",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Models global weather with spherical Fourier neural operators."
+  },
+  {
+    "name": "NVIDIA/makani",
+    "paper": "2408.03100",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Runs large ensembles of spherical weather models."
+  },
+  {
+    "name": "NVIDIA/makani",
+    "paper": "2507.12144",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Trains FourCastNet 3 for probabilistic weather prediction."
+  },
+  {
+    "name": "NVIDIA/Megatron-LM",
+    "paper": "1909.08053",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Distributes transformer training with model parallelism."
+  },
+  {
+    "name": "NVIDIA/Megatron-LM",
+    "paper": "2611.32057",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "News or related work. Release mention alone does not establish a local implementation."
+  },
+  {
+    "name": "NVIDIA/ngpt",
+    "paper": "2410.01131",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Language models",
+    "summary": "Implements normalized transformer training."
+  },
+  {
+    "name": "NVIDIA/NOCA",
+    "paper": "2612.29645",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Agents",
+    "summary": "Runs computer-use agents in isolated desktop environments."
+  },
+  {
+    "name": "NVIDIA/OWL",
+    "paper": "2008.11235",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Downstream publication using the library."
+  },
+  {
+    "name": "NVIDIA/OWL",
+    "paper": "2105.13962",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Downstream publication using the library."
+  },
+  {
+    "name": "NVIDIA/OWL",
+    "paper": "2202.12020",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Downstream publication using the library."
+  },
+  {
+    "name": "NVIDIA/partialconv",
+    "paper": "1804.07723",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.MD",
+    "category": "Computer vision",
+    "summary": "Fills masked image regions with partial convolutions."
+  },
+  {
+    "name": "NVIDIA/partialconv",
+    "paper": "1811.11718",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.MD",
+    "category": "Computer vision",
+    "summary": "Applies partial convolutions at image boundaries."
+  },
+  {
+    "name": "NVIDIA/personaplex",
+    "paper": "2410.00037",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Speech",
+    "summary": "Builds conversational speech generation on the Moshi architecture."
+  },
+  {
+    "name": "NVIDIA/personaplex",
+    "paper": "2503.04721",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "NVIDIA/personaplex",
+    "paper": "2602.06053",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Speech",
+    "summary": "Controls voice and persona in full-duplex speech."
+  },
+  {
+    "name": "NVIDIA/RULER",
+    "paper": "2309.00071",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "NVIDIA/RULER",
+    "paper": "2404.06654",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Tests effective context length with the RULER benchmark."
+  },
+  {
+    "name": "NVIDIA/RULER",
+    "paper": "2404.16811",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "External benchmark result or model entry."
+  },
+  {
+    "name": "NVIDIA/RULER",
+    "paper": "2408.12570",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "External benchmark result or model entry."
+  },
+  {
+    "name": "NVIDIA/RULER",
+    "paper": "2501.15383",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "External benchmark result or model entry."
+  },
+  {
+    "name": "NVIDIA/RULER",
+    "paper": "2505.09388",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "External benchmark result or model entry."
+  },
+  {
+    "name": "NVIDIA/RULER",
+    "paper": "2507.11407",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "External benchmark result or model entry."
+  },
+  {
+    "name": "NVIDIA/SOL-ExecBench",
+    "paper": "2603.19173",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Measures GPU kernel performance against hardware limits."
+  },
+  {
+    "name": "NVIDIA/Spatial-IQ",
+    "paper": "2607.22864",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Tests spatial reasoning across a hierarchy of skills."
+  },
+  {
+    "name": "NVIDIA/swe-serve",
+    "paper": "2609.26777",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Evaluates coding agents on production inference tasks."
+  },
+  {
+    "name": "NVIDIA/SymNMF-factors",
+    "paper": "2607.24518",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Implements AdaptGrow for symmetric nonnegative matrix factorization."
+  },
+  {
+    "name": "NVIDIA/torch-harmonics",
+    "paper": "2209.13603",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Computes discrete-continuous convolutions on the sphere."
+  },
+  {
+    "name": "NVIDIA/torch-harmonics",
+    "paper": "2306.03838",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Implements spherical Fourier neural operators."
+  },
+  {
+    "name": "NVIDIA/torch-harmonics",
+    "paper": "2402.16845",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Implements localized integral and differential operators."
+  },
+  {
+    "name": "NVIDIA/torch-harmonics",
+    "paper": "2505.11157",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Computes attention on spherical grids."
+  },
+  {
+    "name": "NVIDIA/torch-harmonics",
+    "paper": "2609.39737",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Scientific computing",
+    "summary": "Provides differentiable signal processing on the sphere."
+  },
+  {
+    "name": "NVIDIA/UnsupervisedLandmarkLearning",
+    "paper": "1903.06946",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Adapts a training pipeline for unsupervised landmark discovery."
+  },
+  {
+    "name": "NVIDIA/UnsupervisedLandmarkLearning",
+    "paper": "2001.09518",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Computer vision",
+    "summary": "Learns landmarks from video without manual labels."
+  },
+  {
+    "name": "NVIDIA/vid2vid",
+    "paper": "1808.06601",
+    "kind": "official_implementation",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Video generation",
+    "summary": "Synthesizes videos from input sequences."
+  },
+  {
+    "name": "NVIDIA/whetstone",
+    "paper": "2307.15043",
+    "kind": "benchmark",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Evaluation",
+    "summary": "Includes a research-based optimizer for robustness evaluation."
+  },
+  {
+    "name": "NVIDIA/whetstone",
+    "paper": "2404.02151",
+    "kind": "unrelated",
+    "status": "rejected",
+    "evidence": "README.md",
+    "reason": "Background, comparison or influence only. No clear implementation of this particular paper."
+  },
+  {
+    "name": "y-y-sheng/Look-Ahead-Together-Act-Locally",
+    "paper": "2612.45387",
+    "kind": "integration",
+    "status": "approved",
+    "evidence": "README.md",
+    "category": "Robotics",
+    "summary": "Learns shared predictions for decentralized multi-robot control."
   }
 ]

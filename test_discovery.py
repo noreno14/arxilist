@@ -91,3 +91,21 @@ class Discovery(unittest.TestCase):
             row=dict(name="Org/Repo",software=software,tests=True,cache={"README.md":{"evidence":citations(body)}})
             value,_,rules=score(row,"2410.05779",{})
             self.assertFalse(eligible(value,rules))
+
+    def test_adjacent_evidence(self):
+        from publish import eligible
+        pid="2410.05779"
+        for body,expected in [
+            ("[source](models/example.py), [paper](https://arxiv.org/abs/"+pid+")",True),
+            ("Similar to the approach of https://arxiv.org/abs/"+pid+" Other implementation",False),
+            ("Paper examples: https://arxiv.org/abs/"+pid+" implementation",False)]:
+            row=dict(name="Org/Code",software=True,tests=True,cache={"README.md":{"evidence":citations(body)}})
+            v,_,r=score(row,pid,{})
+            self.assertEqual(eligible(v,r),expected)
+
+    def test_unrelated_is_rejection_only(self):
+        cfg=dict(approved={},rejected=[])
+        item=dict(name="Org/Code",paper="2410.05779",kind="unrelated",status="rejected")
+        self.assertEqual(len(decisions(cfg,[item])),1)
+        with self.assertRaises(ValueError):
+            decisions(cfg,[dict(item,status="approved")])

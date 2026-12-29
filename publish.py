@@ -31,7 +31,7 @@ def score(row, pid, meta):
     label = re.search(r"\[([^\[\]]{2,110})\]\(https?://(?:www\.)?arxiv\.org/(?:abs|pdf|html)/"+re.escape(pid)+r"\b",context,re.I)
     if row["software"]:
         if "implementation" in rules and "official" not in rules:
-            rules["implementation_with_code"] = 40
+            rules["implementation_with_code"] = 50
         if re.search(r"white paper|our (?:research )?paper|paper (?:for|describing) this",context,re.I):
             rules["project_paper"] = 65
         if "structured" in rules and ("title" in rules or re.search(r"please cite|cite (?:us|this)",context,re.I)):
@@ -43,6 +43,20 @@ def score(row, pid, meta):
                 rules["check_method_name"] = -65
         if "official" in rules:
             rules["official"] = max(35,75-sum(v for k,v in rules.items() if k!="official" and v>0))
+        # Bind evidence to this link, not a second paper elsewhere in the snippet.
+        before, _, after = context.partition(pid)
+        prefix = before[-140:]
+        if re.search(r"\]\((?!https?://)[\w./-]+\.(?:py|cpp|rs|cu)\),?\s*\[paper\]\(https?://arxiv\.org/abs/$",prefix,re.I):
+            rules["linked_source"] = 75
+        if re.search(r"\[code\]\(\./[^)]+\)\s*\|\s*\[[^]]+\]\(https?://arxiv.org/abs/$",prefix,re.I):
+            rules["linked_source"] = 75
+        if path.lower().startswith("readme") and "prominent" in rules:
+            if re.search(r"(?:img\.shields\.io/.*(?:paper|arxiv)|\[\[?paper\]?\]\(https?://arxiv\.org/\w+/$|\[!\[arxiv)",prefix,re.I):
+                rules["paper_badge"] = 65
+        if path.lower().startswith("readme") and "structured" in rules and len(row.get("papers",[]))==1:
+            rules["single_project_citation"] = 60
+        if re.search(r"## News|\|(?:arXiv|ICLR) \[paper\]|sample input|paper examples|similar to the approach of|thrilled to announce|reported by authors|congratulations!",prefix,re.I):
+            rules["indirect_reference"] = -60
     total = sum(rules.values())
     if not row["software"] or any(v<0 for v in rules.values()):
         total = min(total,49)
@@ -50,7 +64,7 @@ def score(row, pid, meta):
 
 
 def eligible(value,rules):
-    return value>=75 and bool(set(rules)&{"official","implementation","project_paper","project_citation","supported_method"})
+    return value>=75 and bool(set(rules)&{"official","implementation","project_paper","project_citation","supported_method","linked_source","paper_badge","single_project_citation"})
 
 
 def site(items):
