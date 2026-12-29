@@ -89,7 +89,7 @@ Software that implements or builds on research it explicitly cites on arXiv.
 
 [![Refresh](https://github.com/noreno14/arxilist/actions/workflows/refresh.yml/badge.svg)](https://github.com/noreno14/arxilist/actions/workflows/refresh.yml)
 
-Last scan 2026-12-29T21:05:45+00:00 · [run](https://github.com/noreno14/arxilist/actions/runs/52613676059)
+Last scan 2026-12-29T21:11:31+00:00 · [run](https://github.com/noreno14/arxilist/actions/runs/52614640778)
 
 ~~~text
 Reviewed matches    [################] 62/62
