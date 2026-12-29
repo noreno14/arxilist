@@ -26,8 +26,9 @@ function draw(){
  const row=document.createElement("article");
  function add(tag,text,url){const a=document.createElement(tag);a.textContent=text;if(url)a.href=url;row.append(a);return a}
  const a=add("a",r.name,"https://github.com/"+r.name);
- const sub=document.createElement("small");sub.textContent=r.category;a.append(sub);
- add("div",r.summary);add("a",r.paper,"https://arxiv.org/abs/"+r.paper);main.append(row)}
- el("count").textContent=main.children.length+" research links"}
+ const sub=document.createElement("small");sub.textContent=[r.category,r.maintenance].filter(Boolean).join(" · ");a.append(sub);
+ const desc=add("div",r.summary);
+ if(r.evidence){const link=document.createElement("a");link.href="https://github.com/"+r.name+"/blob/HEAD/"+r.evidence;link.textContent="Source";desc.append(" ",link)}add("a",r.paper,"https://arxiv.org/abs/"+r.paper);main.append(row)}
+ el("count").textContent=new Set([...main.querySelectorAll("article > a:first-child")].map(a=>a.href)).size+" projects · "+main.children.length+" research links"}
 document.addEventListener("input",draw);draw();
 </script></html>

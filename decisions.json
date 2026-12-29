@@ -1,1 +1,218 @@
-[]
+[
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "1811.00260",
+    "kind": "framework",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Trains and evaluates reinforcement learning policies using the Horizon platform.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/training/dqn_trainer_base.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "1509.06461",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Uses Double DQN to separate action selection from target evaluation.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/training/dqn_trainer_base.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "1511.06581",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Combines separate value and advantage estimates in a dueling Q-network.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/models/dueling_q_network.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "1710.02298",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "rejected",
+    "summary": "The README links Dueling Double DQN to Rainbow. The two components alone do not establish a Rainbow implementation.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/training/dqn_trainer_base.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "1707.06887",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Learns categorical return distributions with C51.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/training/c51_trainer.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "1710.10044",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Estimates return quantiles with QR-DQN.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/training/qrdqn_trainer.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "1802.09477",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Trains continuous-control policies with TD3.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/model_managers/actor_critic/td3.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "1801.01290",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Optimizes entropy-regularized policies with Soft Actor-Critic.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/training/sac_trainer.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "2006.15134",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Learns offline policies through discrete critic regularized regression.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/training/discrete_crr_trainer.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "1707.06347",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Updates policies with proximal policy optimization.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/training/ppo_trainer.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "1810.02019",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Reranks item lists with Seq2Slate.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/models/seq2slate_reward.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "1905.12767",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Uses SlateQ to estimate the value of recommended item lists.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/model_managers/ranking/slate_q.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "1612.01205",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Estimates contextual bandit policy values with a doubly robust estimator.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/evaluation/doubly_robust_estimator.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "1511.03722",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Evaluates sequential policies with doubly robust estimation.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/evaluation/sequential_doubly_robust_estimator.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "1604.00923",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Combines off-policy value estimates with MAGIC.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/evaluation/evaluator.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "0809.4882",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Implements MetricUCB for bandits with a distance function.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/mab/ucb.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "1003.0146",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Selects actions from contextual features using LinUCB.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/training/cb/linucb_trainer.py"
+  },
+  {
+    "name": "facebookresearch/ReAgent",
+    "paper": "2102.12425",
+    "kind": "integration",
+    "category": "Reinforcement learning",
+    "status": "approved",
+    "summary": "Uses synthetic rewards to assign credit across long time horizons.",
+    "maintenance": "Archived by maintainers",
+    "evidence": "reagent/model_managers/model_based/synthetic_reward.py"
+  },
+  {
+    "name": "facebookresearch/faiss",
+    "paper": "2611.09501",
+    "kind": "benchmark",
+    "category": "Clustering",
+    "status": "approved",
+    "summary": "Benchmarks e-means for faster centroid-based clustering.",
+    "evidence": "benchs/e_means/README.md"
+  },
+  {
+    "name": "facebookresearch/faiss",
+    "paper": "1702.08734",
+    "kind": "benchmark",
+    "category": "Retrieval",
+    "status": "approved",
+    "summary": "Reproduces billion-scale GPU similarity search experiments.",
+    "evidence": "benchs/bench_gpu_1bn.py"
+  },
+  {
+    "name": "facebookresearch/faiss",
+    "paper": "2401.08281",
+    "kind": "framework",
+    "category": "Retrieval",
+    "status": "approved",
+    "summary": "Indexes dense vectors for similarity search and clustering.",
+    "evidence": "README.md"
+  },
+  {
+    "name": "facebookresearch/kbc",
+    "paper": "1806.07297",
+    "kind": "reproduction",
+    "category": "Graph learning",
+    "status": "approved",
+    "summary": "Reproduces tensor decomposition experiments for knowledge base completion.",
+    "evidence": "README.md"
+  }
+]

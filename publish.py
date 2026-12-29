@@ -43,13 +43,15 @@ def publish(readme, review, config, baseline):
     for v in items:
         n,p = v["name"],v["paper"]
         if config["approved"].get(n,{}).get("paper") != p:
-            extra.append(f"| {v['category']} | [{n}](https://github.com/{n}) | {v['summary']} | [{p}](https://arxiv.org/abs/{p}) |")
+            status = " *(archived)*" if v.get("maintenance") else ""
+            proof = f" [Source](https://github.com/{n}/blob/HEAD/{quote(v['evidence'])})" if v.get("evidence") else ""
+            extra.append(f"| {v['category']} | [{n}](https://github.com/{n}){status} | {v['summary']}{proof} | [{p}](https://arxiv.org/abs/{p}) |")
             row = s.get("repos",{}).get(s.get("ids",{}).get(n.lower()),baseline["repos"].get(n,{}))
             if p not in row.get("papers",[]) or row.get("missing") or row.get("archived"):
                 review += f"\n- Recheck {n} ({p}) — missing, archived or citation changed.\n"
     if extra:
         readme = readme.replace("\n\n## Maintenance","\n"+"\n".join(extra)+"\n\n## Maintenance")
-    readme = readme.replace("# arxilist\n","# arxilist\n\n[Roadmap](ROADMAP.md) · [Analytics](ANALYTICS.md) · [Discovery](DISCOVERY.md) · [Offline viewer](index.html)\n")
+    readme = readme.replace("# arxilist\n","# arxilist\n\n[Browse catalogue](https://noreno14.github.io/arxilist/) · [Roadmap](ROADMAP.md) · [Analytics](ANALYTICS.md) · [Discovery](DISCOVERY.md) · [Offline viewer](index.html)\n")
     readme = readme.replace("## Maintenance ·","## HKUDS baseline ·")
     queue, alerts = [], []
     sources = {}

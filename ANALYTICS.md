@@ -1,27 +1,29 @@
 # Catalogue analytics
 
-57 projects · 57 approved pairs · 56 distinct papers
+60 projects · 78 approved pairs · 77 distinct papers
 
 ~~~text
-Recommendation      [######..........] 21/57
-Agents              [###.............] 9/57
-Graph learning      [##..............] 7/57
-Spatiotemporal models [##..............] 7/57
-Retrieval           [#...............] 4/57
-Scientific discovery [#...............] 3/57
-Language models     [#...............] 2/57
-Multimedia          [#...............] 2/57
-Coding              [................] 1/57
-Education           [................] 1/57
+Recommendation      [####............] 21/78
+Reinforcement learning [###.............] 17/78
+Agents              [##..............] 9/78
+Graph learning      [##..............] 8/78
+Spatiotemporal models [#...............] 7/78
+Retrieval           [#...............] 6/78
+Scientific discovery [#...............] 3/78
+Language models     [................] 2/78
+Multimedia          [................] 2/78
+Clustering          [................] 1/78
+Coding              [................] 1/78
+Education           [................] 1/78
 ~~~
 
 ## Discovery
 
-28 pending pairs · 294 repos awaiting inspection · 0 unresolved search windows
+6 pending pairs · 294 repos awaiting inspection · 0 unresolved search windows
 
 | Source | Inspected | Pairs | Approved | Rejected |
 |---|---:|---:|---:|---:|
-| facebookresearch | 29 | 28 | 0 | 0 |
+| facebookresearch | 29 | 28 | 21 | 1 |
 
 ## Recent runs
 
@@ -38,8 +40,8 @@ Education           [................] 1/57
 
 ## Cross-source quality
 
-- GitHub calls per approval pending the first reviewed discovery.
-- No discovery decisions yet.
+- GitHub calls per active approval: 10.0 (211/21)
+- Rejected among reviewed pairs: 1/22
 - Publication timing unavailable until matched metadata arrives.
 - Archived or unavailable repositories: 22
 - Duplicate discovery events: 12 since tracking began.
