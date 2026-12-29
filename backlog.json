@@ -1,0 +1,1178 @@
+{
+  "162531238": [
+    "facebookresearch/randsent",
+    "archived"
+  ],
+  "162831743": [
+    "facebookresearch/agem",
+    "archived"
+  ],
+  "163012921": [
+    "facebookresearch/instpred",
+    "archived"
+  ],
+  "163356462": [
+    "facebookresearch/qhoptim",
+    "archived"
+  ],
+  "1232669890": [
+    "microsoft/SkillOpt",
+    "inspected"
+  ],
+  "1004147641": [
+    "microsoft/agent-lightning",
+    "inspected"
+  ],
+  "1461163610": [
+    "microsoft/FreeHand",
+    "inspected"
+  ],
+  "860252770": [
+    "microsoft/OmniParser",
+    "inspected"
+  ],
+  "781261349": [
+    "microsoft/RD-Agent",
+    "inspected"
+  ],
+  "1222257602": [
+    "microsoft/ResearchStudio",
+    "inspected"
+  ],
+  "81887991": [
+    "microsoft/AirSim",
+    "inspected"
+  ],
+  "740316987": [
+    "microsoft/UFO",
+    "inspected"
+  ],
+  "1269879658": [
+    "microsoft/Mage",
+    "inspected"
+  ],
+  "621118467": [
+    "microsoft/JARVIS",
+    "inspected"
+  ],
+  "1348005664": [
+    "microsoft/Agensh",
+    "inspected"
+  ],
+  "778431525": [
+    "microsoft/graphrag",
+    "inspected"
+  ],
+  "371257414": [
+    "microsoft/Graphormer",
+    "inspected"
+  ],
+  "1236957585": [
+    "microsoft/Resource2Skill",
+    "inspected"
+  ],
+  "472572915": [
+    "microsoft/DCVC",
+    "inspected"
+  ],
+  "853204060": [
+    "microsoft/mattersim",
+    "inspected"
+  ],
+  "861761349": [
+    "microsoft/MoGe",
+    "inspected"
+  ],
+  "1206534761": [
+    "microsoft/Orchard-Agentic",
+    "inspected"
+  ],
+  "1104435539": [
+    "microsoft/RPG-ZeroRepo",
+    "inspected"
+  ],
+  "181388576": [
+    "microsoft/NeuronBlocks",
+    "inspected"
+  ],
+  "705459649": [
+    "microsoft/SoM",
+    "inspected"
+  ],
+  "1232714995": [
+    "microsoft/SkillLens",
+    "inspected"
+  ],
+  "1064221999": [
+    "microsoft/multi-agent-marketplace",
+    "inspected"
+  ],
+  "688379529": [
+    "microsoft/RecAI",
+    "inspected"
+  ],
+  "730569410": [
+    "microsoft/promptbase",
+    "inspected"
+  ],
+  "895926919": [
+    "microsoft/poml",
+    "inspected"
+  ],
+  "152634113": [
+    "microsoft/Biodiversity",
+    "inspected"
+  ],
+  "673095495": [
+    "microsoft/OptiGuide",
+    "inspected"
+  ],
+  "1225363703": [
+    "microsoft/Huabu",
+    "inspected"
+  ],
+  "370805731": [
+    "microsoft/CvT",
+    "inspected"
+  ],
+  "815271446": [
+    "microsoft/Trace",
+    "inspected"
+  ],
+  "811092760": [
+    "microsoft/Samba",
+    "inspected"
+  ],
+  "1066223558": [
+    "microsoft/BC-Bench",
+    "inspected"
+  ],
+  "680334504": [
+    "microsoft/fadtk",
+    "inspected"
+  ],
+  "956539861": [
+    "microsoft/SWE-bench-Live",
+    "inspected"
+  ],
+  "624214018": [
+    "microsoft/ChatGPT-Robot-Manipulation-Prompts",
+    "inspected"
+  ],
+  "860251486": [
+    "microsoft/verus-proof-synthesis",
+    "inspected"
+  ],
+  "94167466": [
+    "microsoft/O-CNN",
+    "inspected"
+  ],
+  "372664885": [
+    "microsoft/TUTA_table_understanding",
+    "inspected"
+  ],
+  "568939312": [
+    "microsoft/syntheseus",
+    "inspected"
+  ],
+  "986645923": [
+    "microsoft/GUI-Actor",
+    "inspected"
+  ],
+  "997254640": [
+    "microsoft/GenCodec",
+    "inspected"
+  ],
+  "642236923": [
+    "microsoft/DPSDA",
+    "inspected"
+  ],
+  "897148306": [
+    "microsoft/TRELLIS",
+    "inspected"
+  ],
+  "643298473": [
+    "microsoft/LLaVA-Med",
+    "inspected"
+  ],
+  "869385351": [
+    "microsoft/SeerAttention",
+    "inspected"
+  ],
+  "1008830587": [
+    "microsoft/DAViD",
+    "inspected"
+  ],
+  "1009405275": [
+    "microsoft/ArchScale",
+    "inspected"
+  ],
+  "995925757": [
+    "microsoft/DeepVideoDiscovery",
+    "inspected"
+  ],
+  "869996621": [
+    "microsoft/PEACE",
+    "inspected"
+  ],
+  "757877046": [
+    "microsoft/LongRoPE",
+    "inspected"
+  ],
+  "503315788": [
+    "microsoft/causica",
+    "inspected"
+  ],
+  "1309039999": [
+    "microsoft/EnvOpt",
+    "inspected"
+  ],
+  "804733113": [
+    "microsoft/SeqSNN",
+    "inspected"
+  ],
+  "198350484": [
+    "microsoft/unilm",
+    "inspected"
+  ],
+  "848189443": [
+    "microsoft/rStar",
+    "inspected"
+  ],
+  "892836375": [
+    "microsoft/Magma",
+    "inspected"
+  ],
+  "1052739483": [
+    "microsoft/RepoLaunch",
+    "inspected"
+  ],
+  "432129876": [
+    "microsoft/VQ-Diffusion",
+    "inspected"
+  ],
+  "1237164513": [
+    "microsoft/flint-chart",
+    "inspected"
+  ],
+  "989056491": [
+    "microsoft/fides",
+    "inspected"
+  ],
+  "564864688": [
+    "microsoft/binder",
+    "inspected"
+  ],
+  "1085876386": [
+    "microsoft/fara",
+    "inspected"
+  ],
+  "989867911": [
+    "microsoft/wina",
+    "inspected"
+  ],
+  "764420850": [
+    "microsoft/chunk-attention",
+    "inspected"
+  ],
+  "286576609": [
+    "microsoft/HoloLens2ForCV",
+    "inspected"
+  ],
+  "808015120": [
+    "microsoft/PromptWizard",
+    "inspected"
+  ],
+  "554730813": [
+    "microsoft/robustlearn",
+    "inspected"
+  ],
+  "1235183972": [
+    "microsoft/AutoSaddler",
+    "inspected"
+  ],
+  "927333828": [
+    "microsoft/retrochimera",
+    "inspected"
+  ],
+  "634734380": [
+    "microsoft/clinical-self-verification",
+    "inspected"
+  ],
+  "784017467": [
+    "microsoft/rho",
+    "inspected"
+  ],
+  "1226087495": [
+    "microsoft/LatentSpatialMemory",
+    "inspected"
+  ],
+  "1004098930": [
+    "microsoft/villa-x",
+    "inspected"
+  ],
+  "1309587458": [
+    "microsoft/VibeASR.cpp",
+    "inspected"
+  ],
+  "881200692": [
+    "microsoft/InvisMark",
+    "inspected"
+  ],
+  "829565581": [
+    "microsoft/tale-suite",
+    "inspected"
+  ],
+  "571382750": [
+    "microsoft/X-Decoder",
+    "inspected"
+  ],
+  "1203307976": [
+    "microsoft/delegate52",
+    "inspected"
+  ],
+  "1067453203": [
+    "microsoft/acon",
+    "inspected"
+  ],
+  "151300728": [
+    "microsoft/jericho",
+    "inspected"
+  ],
+  "1064257469": [
+    "microsoft/global-renewables-watch",
+    "inspected"
+  ],
+  "702765850": [
+    "microsoft/ToolTalk",
+    "inspected"
+  ],
+  "834265687": [
+    "microsoft/SecRL",
+    "inspected"
+  ],
+  "936035561": [
+    "microsoft/mineworld",
+    "inspected"
+  ],
+  "633298050": [
+    "microsoft/CoML",
+    "inspected"
+  ],
+  "731416069": [
+    "microsoft/Peekaboo",
+    "inspected"
+  ],
+  "1103711787": [
+    "microsoft/InfoAgent",
+    "inspected"
+  ],
+  "716013291": [
+    "microsoft/Everything-of-Thoughts-XoT",
+    "inspected"
+  ],
+  "1052616930": [
+    "microsoft/SheetBrain",
+    "inspected"
+  ],
+  "595569115": [
+    "microsoft/Imitating-Human-Behaviour-w-Diffusion",
+    "inspected"
+  ],
+  "1081950545": [
+    "microsoft/llm-42",
+    "inspected"
+  ],
+  "1410693378": [
+    "microsoft/Hybrid-Computer-Use",
+    "inspected"
+  ],
+  "914751062": [
+    "microsoft/scene-aware-robot-BT-planner",
+    "inspected"
+  ],
+  "1225799532": [
+    "microsoft/ai-diffusion-report",
+    "inspected"
+  ],
+  "942419576": [
+    "microsoft/ReMe",
+    "inspected"
+  ],
+  "614230777": [
+    "microsoft/MM-REACT",
+    "inspected"
+  ],
+  "627226354": [
+    "microsoft/Swin3D",
+    "inspected"
+  ],
+  "934550158": [
+    "microsoft/nanovppo",
+    "inspected"
+  ],
+  "715691302": [
+    "microsoft/folx",
+    "inspected"
+  ],
+  "121539858": [
+    "NVIDIA/FastPhotoStyle",
+    "inspected"
+  ],
+  "176982014": [
+    "NVIDIA/Megatron-LM",
+    "inspected"
+  ],
+  "152616802": [
+    "NVIDIA/cuml",
+    "inspected"
+  ],
+  "803302515": [
+    "NVIDIA/audio-flamingo",
+    "inspected"
+  ],
+  "1153657100": [
+    "NVIDIA/DreamDojo",
+    "inspected"
+  ],
+  "639097338": [
+    "NVIDIA/garak",
+    "inspected"
+  ],
+  "1308157901": [
+    "NVIDIA/NOCA",
+    "inspected"
+  ],
+  "1218835372": [
+    "NVIDIA/flashdreams",
+    "inspected"
+  ],
+  "1128525239": [
+    "NVIDIA/personaplex",
+    "inspected"
+  ],
+  "156152777": [
+    "NVIDIA/partialconv",
+    "inspected"
+  ],
+  "587447959": [
+    "NVIDIA/torch-harmonics",
+    "inspected"
+  ],
+  "696782184": [
+    "NVIDIA/makani",
+    "inspected"
+  ],
+  "884452470": [
+    "NVIDIA/kvpress",
+    "inspected"
+  ],
+  "683192493": [
+    "NVIDIA/earth2mip",
+    "inspected"
+  ],
+  "1189925573": [
+    "NVIDIA/Kumo-TS",
+    "inspected"
+  ],
+  "999149797": [
+    "NVIDIA/GR00T-Dreams",
+    "inspected"
+  ],
+  "1173029243": [
+    "NVIDIA/SOL-ExecBench",
+    "inspected"
+  ],
+  "1034347645": [
+    "NVIDIA/Audio2Face-3D-Training-Framework",
+    "inspected"
+  ],
+  "1020309620": [
+    "NVIDIA/diffusion-audio-restoration",
+    "inspected"
+  ],
+  "1034647520": [
+    "NVIDIA/Audio2Face-3D-SDK",
+    "inspected"
+  ],
+  "784470957": [
+    "NVIDIA/RULER",
+    "inspected"
+  ],
+  "884321161": [
+    "NVIDIA/ngpt",
+    "inspected"
+  ],
+  "946829547": [
+    "NVIDIA/Isaac-GR00T",
+    "inspected"
+  ],
+  "144782044": [
+    "NVIDIA/vid2vid",
+    "inspected"
+  ],
+  "1243714244": [
+    "NVIDIA/harmonizer",
+    "inspected"
+  ],
+  "1277059539": [
+    "NVIDIA/Spatial-IQ",
+    "inspected"
+  ],
+  "1076526906": [
+    "NVIDIA/OWL",
+    "inspected"
+  ],
+  "233710742": [
+    "NVIDIA/UnsupervisedLandmarkLearning",
+    "inspected"
+  ],
+  "979041818": [
+    "NVIDIA/whetstone",
+    "inspected"
+  ],
+  "1376432890": [
+    "NVIDIA/swe-serve",
+    "inspected"
+  ],
+  "1076528530": [
+    "NVIDIA/barney",
+    "inspected"
+  ],
+  "1246936444": [
+    "NVIDIA/instant-nurec",
+    "inspected"
+  ],
+  "1171196334": [
+    "NVIDIA/Ising-Decoding",
+    "inspected"
+  ],
+  "1311287704": [
+    "NVIDIA/SymNMF-factors",
+    "inspected"
+  ],
+  "1429957135": [
+    "NVIDIA/atom-game",
+    "inspected"
+  ],
+  "102891202": [
+    "google-research/batch-ppo",
+    "archived"
+  ],
+  "151619717": [
+    "google-research/google-research",
+    "inspected"
+  ],
+  "153201352": [
+    "google-research/language",
+    "inspected"
+  ],
+  "154404273": [
+    "google-research/data-driven-advection",
+    "archived"
+  ],
+  "154747577": [
+    "google-research/bert",
+    "archived"
+  ],
+  "155471249": [
+    "google-research/policy-learning-landscape",
+    "archived"
+  ],
+  "155907788": [
+    "google-research/lottery-ticket-hypothesis",
+    "archived"
+  ],
+  "159893103": [
+    "google-research/autoconj",
+    "archived"
+  ],
+  "160404738": [
+    "google-research/exoplanet-ml",
+    "archived"
+  ],
+  "162748370": [
+    "google-research/nasbench",
+    "archived"
+  ],
+  "164580722": [
+    "google-research/arxiv-latex-cleaner",
+    "inspected"
+  ],
+  "167427139": [
+    "google-research/tensorflow_constrained_optimization",
+    "archived"
+  ],
+  "169910003": [
+    "google-research/disentanglement_lib",
+    "archived"
+  ],
+  "170367659": [
+    "google-research/computation-thru-dynamics",
+    "archived"
+  ],
+  "170441842": [
+    "google-research/planet",
+    "archived"
+  ],
+  "171925742": [
+    "google-research/episodic-curiosity",
+    "archived"
+  ],
+  "174000899": [
+    "google-research/meta-dataset",
+    "archived"
+  ],
+  "175291625": [
+    "google-research/morph-net",
+    "inspected"
+  ],
+  "179392361": [
+    "google-research/lingvo-lab",
+    "inspected"
+  ],
+  "183466056": [
+    "google-research/proteinfer",
+    "inspected"
+  ],
+  "186457418": [
+    "google-research/tensor2robot",
+    "archived"
+  ],
+  "186900783": [
+    "google-research/mixmatch",
+    "archived"
+  ],
+  "187641602": [
+    "google-research/turkish-morphology",
+    "archived"
+  ],
+  "187853985": [
+    "google-research/adapter-bert",
+    "archived"
+  ],
+  "190005983": [
+    "google-research/football",
+    "archived"
+  ],
+  "190091116": [
+    "google-research/mnist-c",
+    "archived"
+  ],
+  "192429643": [
+    "google-research/clevr_robot_env",
+    "archived"
+  ],
+  "192635589": [
+    "google-research/uda",
+    "archived"
+  ],
+  "194179660": [
+    "google-research/tf-slim",
+    "inspected"
+  ],
+  "198726920": [
+    "google-research/batch_rl",
+    "archived"
+  ],
+  "202051185": [
+    "google-research/gestalt",
+    "archived"
+  ],
+  "205263437": [
+    "google-research/robel-scenes",
+    "archived"
+  ],
+  "205263667": [
+    "google-research/robel",
+    "archived"
+  ],
+  "208890430": [
+    "google-research/valan",
+    "archived"
+  ],
+  "209604654": [
+    "google-research/task_adaptation",
+    "inspected"
+  ],
+  "210723324": [
+    "google-research/recsim",
+    "archived"
+  ],
+  "213456189": [
+    "google-research/swift-tfp",
+    "archived"
+  ],
+  "215027338": [
+    "google-research/seed_rl",
+    "archived"
+  ],
+  "215152113": [
+    "google-research/receptive_field",
+    "archived"
+  ],
+  "215890886": [
+    "google-research/text-to-text-transfer-transformer",
+    "inspected"
+  ],
+  "216298671": [
+    "google-research/neural-structural-optimization",
+    "inspected"
+  ],
+  "217064787": [
+    "google-research/s4l",
+    "archived"
+  ],
+  "217529714": [
+    "google-research/dex-lang",
+    "inspected"
+  ],
+  "218764896": [
+    "google-research/lasertagger",
+    "inspected"
+  ],
+  "224050000": [
+    "google-research/rigl",
+    "inspected"
+  ],
+  "224296809": [
+    "google-research/albert",
+    "archived"
+  ],
+  "224920700": [
+    "google-research/dreamer",
+    "archived"
+  ],
+  "226020168": [
+    "google-research/augmix",
+    "inspected"
+  ],
+  "226411041": [
+    "google-research/rl-reliability-metrics",
+    "archived"
+  ],
+  "227694672": [
+    "google-research/libsoftwaresync",
+    "archived"
+  ],
+  "227727603": [
+    "google-research/pddm",
+    "archived"
+  ],
+  "233144972": [
+    "google-research/remixmatch",
+    "archived"
+  ],
+  "235461130": [
+    "google-research/fixmatch",
+    "archived"
+  ],
+  "238153894": [
+    "google-research/self-organising-systems",
+    "inspected"
+  ],
+  "240595880": [
+    "google-research/noisystudent",
+    "archived"
+  ],
+  "242226573": [
+    "google-research/mma",
+    "archived"
+  ],
+  "243863118": [
+    "google-research/dads",
+    "archived"
+  ],
+  "244553757": [
+    "google-research/sound-separation",
+    "archived"
+  ],
+  "246201728": [
+    "google-research/electra",
+    "archived"
+  ],
+  "246357476": [
+    "google-research/simclr",
+    "archived"
+  ],
+  "249493938": [
+    "google-research/realworldrl_suite",
+    "archived"
+  ],
+  "249885496": [
+    "google-research/pegasus",
+    "archived"
+  ],
+  "251642256": [
+    "google-research/tapas",
+    "archived"
+  ],
+  "253934093": [
+    "google-research/xtreme",
+    "archived"
+  ],
+  "256561102": [
+    "google-research/evoflow",
+    "archived"
+  ],
+  "258106503": [
+    "google-research/cryptanalytic-model-extraction",
+    "archived"
+  ],
+  "259940805": [
+    "google-research/bleurt",
+    "inspected"
+  ],
+  "261520350": [
+    "google-research/ssl_detection",
+    "archived"
+  ],
+  "262227450": [
+    "google-research/relay-policy-learning",
+    "archived"
+  ],
+  "263163293": [
+    "google-research/big_transfer",
+    "archived"
+  ],
+  "265746479": [
+    "google-research/open-covid-19-data",
+    "archived"
+  ],
+  "265927873": [
+    "google-research/lag",
+    "archived"
+  ],
+  "267927617": [
+    "google-research/usnea",
+    "inspected"
+  ],
+  "270845191": [
+    "google-research/fast-soft-sort",
+    "archived"
+  ],
+  "271519085": [
+    "google-research/reassessed-imagenet",
+    "archived"
+  ],
+  "274694071": [
+    "google-research/generic-adaptive-restarts",
+    "archived"
+  ],
+  "275279303": [
+    "google-research/agent-based-epidemic-sim",
+    "inspected"
+  ],
+  "277667727": [
+    "google-research/torchsde",
+    "archived"
+  ],
+  "281770989": [
+    "google-research/kubric",
+    "inspected"
+  ],
+  "281986097": [
+    "google-research/sputnik",
+    "archived"
+  ],
+  "282023880": [
+    "google-research/reverse-engineering-neural-networks",
+    "archived"
+  ],
+  "284700675": [
+    "google-research/keyboard_oracle",
+    "archived"
+  ],
+  "285369787": [
+    "google-research/dice_rl",
+    "inspected"
+  ],
+  "285788133": [
+    "google-research/korvapuusti",
+    "archived"
+  ],
+  "285964209": [
+    "google-research/unique-randomizer",
+    "archived"
+  ],
+  "286759651": [
+    "google-research/seanet",
+    "archived"
+  ],
+  "287389464": [
+    "google-research/ml-for-systems-taxonomy",
+    "inspected"
+  ],
+  "289127375": [
+    "google-research/privateFM",
+    "archived"
+  ],
+  "289581495": [
+    "google-research/tensorflow-coder",
+    "archived"
+  ],
+  "290602419": [
+    "google-research/accelerated_gbm",
+    "archived"
+  ],
+  "290962194": [
+    "google-research/structured-additive-IR",
+    "inspected"
+  ],
+  "292792659": [
+    "google-research/robustness_metrics",
+    "inspected"
+  ],
+  "294830933": [
+    "google-research/heldout-influence-estimation",
+    "archived"
+  ],
+  "295559343": [
+    "google-research/federated",
+    "inspected"
+  ],
+  "299657495": [
+    "google-research/si-score",
+    "inspected"
+  ],
+  "299753345": [
+    "google-research/deep_ope",
+    "archived"
+  ],
+  "300748294": [
+    "google-research/weakly_supervised_control",
+    "archived"
+  ],
+  "302175093": [
+    "google-research/social_cascades",
+    "inspected"
+  ],
+  "302431141": [
+    "google-research/math-opt-benchmark",
+    "inspected"
+  ],
+  "136460160": [
+    "vamshikrishna144/todoWithNode",
+    "inspected"
+  ],
+  "190036491": [
+    "shigurenimo/million",
+    "inspected"
+  ],
+  "714718279": [
+    "Carl251936/Finish-Story",
+    "inspected"
+  ],
+  "705773035": [
+    "mamta691/CREDIT-CARD-FAULT-DETECTION",
+    "inspected"
+  ],
+  "189299432": [
+    "ModelDBRepository/184298",
+    "inspected"
+  ],
+  "1016267825": [
+    "getquoteonline/Explore-Aviation-Procurement-Solutions-at-Optiaero.com",
+    "inspected"
+  ],
+  "1015546882": [
+    "getquoteonline/Valley-of-Parts-Electronic-NSN-Aviation-Parts-Supplier-USA",
+    "inspected"
+  ],
+  "1016970001": [
+    "getquoteonline/ValleyOfParts.com-Aircraft-Defense-Parts-Distributor-by-NSN",
+    "inspected"
+  ],
+  "1016974833": [
+    "getquoteonline/Optiaero.com-Defense-Logistics-NSN-Parts-Distribution",
+    "inspected"
+  ],
+  "1505961319": [
+    "y-y-sheng/Look-Ahead-Together-Act-Locally",
+    "inspected"
+  ],
+  "1214465760": [
+    "lolololololololololololollolollollolo/lolololololololololololollolollollolo.github.io",
+    "inspected"
+  ],
+  "714555551": [
+    "dapulmh/Tugas-Eksperimen-1-Daffa-MH",
+    "inspected"
+  ],
+  "189298179": [
+    "ModelDBRepository/184306",
+    "inspected"
+  ],
+  "1017537279": [
+    "getquoteonline/PartsQuoteHub.org-NSN-Aviation-Electronic-Parts-Supplier-Distributor-in-Denver-Colorado-USA",
+    "inspected"
+  ],
+  "1380208958": [
+    "AlokYaduvanshi14/DASHBOARD",
+    "inspected"
+  ],
+  "1511873378": [
+    "ely2ba/rl-can-be-unscrambled",
+    "inspected"
+  ],
+  "1482923069": [
+    "shaadam/p31DyslexiaData",
+    "inspected"
+  ],
+  "1513186633": [
+    "argosresearch/vtab1k-strong-baselines",
+    "inspected"
+  ],
+  "1514160996": [
+    "sorukumar/vow-parallel-collision-lean",
+    "inspected"
+  ],
+  "824097380": [
+    "wang748/test_dir",
+    "inspected"
+  ],
+  "1016275535": [
+    "getquoteonline/Electronic-Components-NSN-Distributors-Partsquotehub.org",
+    "inspected"
+  ],
+  "720553926": [
+    "Ganeshnaik-hub/Power-BI---Crypto_Currency_repport",
+    "inspected"
+  ],
+  "1134743839": [
+    "HaiseSasaki-MW/Barcode",
+    "inspected"
+  ],
+  "1134734167": [
+    "HaiseSasaki-MW/SongTest",
+    "inspected"
+  ],
+  "1016284599": [
+    "getquoteonline/Fast-Aerospace-Military-Parts-Fulfillment-Valleyofparts.com",
+    "inspected"
+  ],
+  "1017501982": [
+    "getquoteonline/Optiaero.com-NSN-Aviation-Electronic-Parts-Supplier-Distributor-in-Chicago-Illinois-USA",
+    "inspected"
+  ],
+  "189300323": [
+    "ModelDBRepository/184338",
+    "inspected"
+  ],
+  "189299943": [
+    "ModelDBRepository/184322",
+    "inspected"
+  ],
+  "816115701": [
+    "HKUDS/DiffMM",
+    "inspected"
+  ],
+  "725510888": [
+    "HKUDS/GraphPro",
+    "inspected"
+  ],
+  "35127847": [
+    "facebookresearch/CParser",
+    "archived"
+  ],
+  "54922422": [
+    "facebookresearch/pysparnn",
+    "archived"
+  ],
+  "58291809": [
+    "facebookresearch/darkforestGo",
+    "archived"
+  ],
+  "61702909": [
+    "facebookresearch/deepmask",
+    "archived"
+  ],
+  "63484632": [
+    "facebookresearch/fastText",
+    "archived"
+  ],
+  "66029808": [
+    "facebookresearch/multipathnet",
+    "archived"
+  ],
+  "69691737": [
+    "facebookresearch/adaptive-softmax",
+    "archived"
+  ],
+  "78594383": [
+    "facebookresearch/ResNeXt",
+    "archived"
+  ],
+  "80774092": [
+    "facebookresearch/TPRNN",
+    "archived"
+  ],
+  "81227005": [
+    "facebookresearch/faiss",
+    "inspected"
+  ],
+  "84739175": [
+    "facebookresearch/fairseq-lua",
+    "archived"
+  ],
+  "89266735": [
+    "facebookresearch/ParlAI",
+    "archived"
+  ],
+  "90197765": [
+    "facebookresearch/clevr-iep",
+    "archived"
+  ],
+  "91736144": [
+    "facebookresearch/SentEval",
+    "archived"
+  ],
+  "91736182": [
+    "facebookresearch/InferSent",
+    "archived"
+  ],
+  "92451791": [
+    "facebookresearch/low-shot-shrink-hallucinate",
+    "archived"
+  ],
+  "92874033": [
+    "facebookresearch/HVVR",
+    "archived"
+  ],
+  "93457875": [
+    "facebookresearch/ELF",
+    "archived"
+  ],
+  "94235039": [
+    "facebookresearch/end-to-end-negotiator",
+    "archived"
+  ],
+  "95696288": [
+    "facebookresearch/StarSpace",
+    "archived"
+  ],
+  "96341686": [
+    "facebookresearch/clevr-dataset-gen",
+    "archived"
+  ],
+  "96553587": [
+    "facebookresearch/SparseConvNet",
+    "archived"
+  ],
+  "96581737": [
+    "facebookresearch/DrQA",
+    "archived"
+  ],
+  "98565575": [
+    "facebookresearch/ReAgent",
+    "inspected"
+  ],
+  "110984017": [
+    "facebookresearch/kbc",
+    "inspected"
+  ],
+  "138831170": [
+    "facebookresearch/mmf",
+    "inspected"
+  ]
+}
