@@ -1,35 +1,1151 @@
 {
-  "history": [],
+  "history": [
+    {
+      "changed": 0,
+      "matches": 62,
+      "new": 57,
+      "run": "52609030751",
+      "scanned": 93,
+      "utc": "2026-12-29T20:39:26+00:00"
+    }
+  ],
   "repos": {
+    "HKUDS/.github": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-12-28T06:34:06Z",
+      "sha": null,
+      "stars": 12
+    },
     "HKUDS/AI-Researcher": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
       "papers": [
         "2505.18705"
       ],
-      "sha": "474aa1cc0faea6881adf1f46166a8e0ac39bf100"
+      "push": "2026-12-29T02:32:43Z",
+      "sha": "474aa1cc0faea6881adf1f46166a8e0ac39bf100",
+      "stars": 5982
+    },
+    "HKUDS/AI-Researcher-Gallery": {
+      "archived": false,
+      "branch": "master",
+      "early": false,
+      "papers": [],
+      "push": "2025-06-06T07:51:27Z",
+      "sha": "dfaab095fc63046bf79744c20a7f58ae611af6a6",
+      "stars": 5
+    },
+    "HKUDS/AI-Trader": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2512.10971"
+      ],
+      "push": "2026-12-26T09:35:29Z",
+      "sha": "46da7a17097f1dd8987cad468675a85edf23eb74",
+      "stars": 23858
+    },
+    "HKUDS/AdaGCL": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2024-03-17T10:14:23Z",
+      "sha": "2f42d9e59118b53f958bd9cb9ee8d64b1de76393",
+      "stars": 69
+    },
+    "HKUDS/AgentPilot": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-12-29T07:10:37Z",
+      "sha": "c995aec3b1457e06528f3d3af17c9b49eefbd154",
+      "stars": 8223
+    },
+    "HKUDS/AgentSpace": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-07-24T03:40:37Z",
+      "sha": "7792e7ea92a74530b7d6392990529a9b9de00e28",
+      "stars": 1044
+    },
+    "HKUDS/AnyGraph": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2408.10700"
+      ],
+      "push": "2024-09-19T06:58:25Z",
+      "sha": "d24bf2a233658808e7bb8fdd38e0ea960f3f9773",
+      "stars": 233
+    },
+    "HKUDS/AnyTool": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-12-23T13:18:03Z",
+      "sha": "c16e2481d025a993bef8025f509d8beacc59d3bf",
+      "stars": 706
+    },
+    "HKUDS/Auto-Deep-Research": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2502.05957"
+      ],
+      "push": "2025-10-16T06:38:48Z",
+      "sha": "606a6ae99ec5278665bbe359ee6a202ee824e33d",
+      "stars": 1761
+    },
+    "HKUDS/AutoAgent": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2502.05957"
+      ],
+      "push": "2025-10-16T06:35:28Z",
+      "sha": "735657a589ce837e7b32416d06dfcc40144b3ea2",
+      "stars": 9855
+    },
+    "HKUDS/AutoCF": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2303.07797"
+      ],
+      "push": "2024-02-28T12:49:37Z",
+      "sha": "262d83b70f995990e2c20a8228942988e9740a38",
+      "stars": 51
+    },
+    "HKUDS/AutoMemory": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-10-29T14:55:43Z",
+      "sha": "2b35a0c16e2ebedddf6fd587abd0b566b557fade",
+      "stars": 32
+    },
+    "HKUDS/AutoST": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2023-08-03T08:08:39Z",
+      "sha": "fcd4245a5b176864a680452dfe380da740df0f3c",
+      "stars": 68
+    },
+    "HKUDS/AutoSwarm": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2610.33048"
+      ],
+      "push": "2026-12-29T11:26:01Z",
+      "sha": "77e7136318b459af5fc880bd13e9bf02978906dc",
+      "stars": 2793
+    },
+    "HKUDS/Awesome-LLM4Graph-Papers": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2405.08011",
+        "2312.02783",
+        "2311.12399",
+        "2406.10310",
+        "2310.13023",
+        "2402.16024",
+        "2402.07197",
+        "2402.13630",
+        "2406.02377",
+        "2310.05845",
+        "2308.06911",
+        "2310.12798",
+        "2311.16208",
+        "2402.07630",
+        "2309.02848",
+        "2308.02565",
+        "2310.00149",
+        "2311.00423",
+        "2403.01121",
+        "2310.04668",
+        "2402.15183",
+        "2310.15950",
+        "2209.05481",
+        "2305.14321",
+        "2307.10230",
+        "2310.15109",
+        "2212.10789",
+        "2310.12580",
+        "2210.14709",
+        "2201.08860",
+        "2310.18152",
+        "2401.15569",
+        "2402.12984",
+        "2212.09736",
+        "2310.16421",
+        "2402.14672",
+        "2403.08593",
+        "2310.01061",
+        "2305.15066",
+        "2310.04944",
+        "2307.03393",
+        "2310.01089",
+        "2310.04560",
+        "2310.17110",
+        "2311.09862",
+        "2312.10372",
+        "2308.07134",
+        "2402.02130",
+        "2402.08170",
+        "2402.08785",
+        "2402.11235",
+        "2402.16029",
+        "2403.04483",
+        "2403.04780"
+      ],
+      "push": "2025-03-15T07:50:50Z",
+      "sha": "cc571a0e373e8b8fd293c4cbdb602eafa660725e",
+      "stars": 366
+    },
+    "HKUDS/Awesome-LLM4Urban-Papers": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2504.02009",
+        "2312.02783",
+        "2311.12399",
+        "2403.02221",
+        "2407.09096",
+        "2311.14332",
+        "2409.05921",
+        "2401.14192",
+        "2403.15733",
+        "2408.17258",
+        "2407.06025",
+        "2312.16044",
+        "2402.07233",
+        "2404.02937",
+        "2401.00211",
+        "2405.03076",
+        "2403.08337",
+        "2408.00948",
+        "2403.13547",
+        "2303.05382",
+        "2307.15311",
+        "2308.13563",
+        "2408.04652",
+        "2402.02205",
+        "2405.12459",
+        "2405.11715",
+        "2406.13948",
+        "2308.15197",
+        "2403.09059",
+        "2405.20962",
+        "2409.03937",
+        "2408.13986",
+        "2402.09836",
+        "2407.18932",
+        "2402.14744",
+        "2402.03264",
+        "2304.00116",
+        "2110.12010",
+        "2408.03562",
+        "2407.12791",
+        "2404.17975",
+        "2406.13558",
+        "2312.00819",
+        "2409.08069",
+        "2404.11891",
+        "2406.10196",
+        "2402.17161",
+        "2402.19273",
+        "2401.00504",
+        "2308.08469",
+        "2406.16964",
+        "2402.02370",
+        "2405.14252",
+        "2403.05798",
+        "2403.07300",
+        "2402.10835",
+        "2310.14478",
+        "2306.00020",
+        "2308.12345",
+        "2310.11029",
+        "2312.04567",
+        "2405.20363",
+        "2406.09799",
+        "2406.01917",
+        "2402.06861",
+        "2402.10828",
+        "2305.06018",
+        "2406.01309",
+        "2402.12289",
+        "2310.03026",
+        "2311.10813",
+        "2403.11368",
+        "2404.06345"
+      ],
+      "push": "2025-04-04T07:07:09Z",
+      "sha": "5ec9026897f15a840bf0c463e1b1a017e0e8b86b",
+      "stars": 65
+    },
+    "HKUDS/Awesome-SSLRec-Papers": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2404.03354",
+        "2308.05697",
+        "2101.01317",
+        "2302.08191",
+        "2401.15635",
+        "2312.16563",
+        "2405.00287",
+        "2108.06479",
+        "2106.14031",
+        "2205.14837",
+        "2310.13925",
+        "2010.01494",
+        "2112.06460",
+        "2106.00573",
+        "2102.10989",
+        "2305.12685",
+        "1905.13160",
+        "2402.02182"
+      ],
+      "push": "2024-08-25T20:07:46Z",
+      "sha": "2eed5fbc6072780a581fc741d8a93c91df576f41",
+      "stars": 124
+    },
+    "HKUDS/CL4ST": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2310.17678"
+      ],
+      "push": "2024-06-17T05:29:29Z",
+      "sha": "5e9634461835ed0b6409dab8e06477e357373489",
+      "stars": 23
+    },
+    "HKUDS/CLI-Anything": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [
+        "2606.03854"
+      ],
+      "push": "2026-11-20T10:05:15Z",
+      "sha": "8a78b5420911eff5e7cc219bf1ecb2a12b562874",
+      "stars": 76403
+    },
+    "HKUDS/CatchMe": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-09-26T18:15:43Z",
+      "sha": "7978444835fad5bfc2129a0951f2078ebff6d2ce",
+      "stars": 532
+    },
+    "HKUDS/ClawTeam": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-05-09T07:25:56Z",
+      "sha": "951af012a25828d3a3e5b29ac84713840a4c0708",
+      "stars": 5568
+    },
+    "HKUDS/ClawWork": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-03-03T15:32:37Z",
+      "sha": "b9742d265cefd1c014a623434b6dad555bbe37c0",
+      "stars": 8567
+    },
+    "HKUDS/DCCF": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2024-03-18T04:56:49Z",
+      "sha": "53949b2eefe19a737c111b9b19b047e111ca99eb",
+      "stars": 63
+    },
+    "HKUDS/DCRec": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2023-05-14T02:50:40Z",
+      "sha": "d14d4aaaec9bcd675e64e84b7a3851e7083acd0b",
+      "stars": 65
+    },
+    "HKUDS/DGNN": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2303.07810"
+      ],
+      "push": "2023-03-24T11:13:02Z",
+      "sha": "5afa431f249a3dfbcf8f07b956c108ededaa2355",
+      "stars": 24
+    },
+    "HKUDS/DSL": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [
+        "2305.12685"
+      ],
+      "push": "2024-08-01T03:13:32Z",
+      "sha": "822876dbe8eb5d019e12f6f89d7f5fc64ebf9c66",
+      "stars": 30
     },
     "HKUDS/DeepCode": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
       "papers": [
         "2512.07921"
       ],
-      "sha": "4f7030821f5bf118ee977e13b41482d0fe70b68a"
+      "push": "2026-12-29T03:14:50Z",
+      "sha": "4f7030821f5bf118ee977e13b41482d0fe70b68a",
+      "stars": 16959
     },
     "HKUDS/DeepInnovator": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
       "papers": [
         "2602.18920"
       ],
-      "sha": "dbc3095f9748113a0b29c1ccd561523a507c8aee"
+      "push": "2026-03-06T16:57:16Z",
+      "sha": "dbc3095f9748113a0b29c1ccd561523a507c8aee",
+      "stars": 294
+    },
+    "HKUDS/DeepResearch-Eval": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2510.07861"
+      ],
+      "push": "2025-10-16T06:46:14Z",
+      "sha": "660d376883ae9d709cc346f29e8ea60c22df06ce",
+      "stars": 56
+    },
+    "HKUDS/DeepTutor": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [
+        "2604.26962"
+      ],
+      "push": "2026-12-29T16:06:23Z",
+      "sha": "eb829c44207755b8408c22ae9d01835f2c564ebc",
+      "stars": 69866
+    },
+    "HKUDS/DiffGraph": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2501.02313"
+      ],
+      "push": "2025-06-12T10:33:25Z",
+      "sha": "b3fa2a54947702851c1aec03dd6583129b9804dc",
+      "stars": 79
+    },
+    "HKUDS/DiffKG": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2312.16890"
+      ],
+      "push": "2025-11-27T13:21:14Z",
+      "sha": "8e5e8e7d839921c776ec5cdef5ca7fdaa5507be4",
+      "stars": 141
+    },
+    "HKUDS/DiffMM": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2406.11781"
+      ],
+      "push": "2024-07-21T06:36:38Z",
+      "sha": "47117b13239b15ac40b24808d92f69586c417f1f",
+      "stars": 106
+    },
+    "HKUDS/EasyRec": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2408.08821",
+        "1907.11692"
+      ],
+      "push": "2025-11-03T14:58:10Z",
+      "sha": "1e95de29d8de48c1c3ddea80730354f3eefbebc7",
+      "stars": 151
+    },
+    "HKUDS/EasyST": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2409.06748"
+      ],
+      "push": "2024-09-17T08:10:55Z",
+      "sha": "876f9c3441d578dd11c19f43a6883b421b256b68",
+      "stars": 19
+    },
+    "HKUDS/FastAgent": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-02-10T03:30:00Z",
+      "sha": "f937e14dbddda02452c2b39bb8047e699cd78067",
+      "stars": 60
+    },
+    "HKUDS/FlashST": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2405.17898"
+      ],
+      "push": "2024-09-02T04:22:36Z",
+      "sha": "51155ba0cccf9cdc93655c556f8cdedc54e00df8",
+      "stars": 94
+    },
+    "HKUDS/FutureShow": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-01-26T13:07:06Z",
+      "sha": "358b2e5408b7d784d976e754f41496d3d7d04a8d",
+      "stars": 179
+    },
+    "HKUDS/GFormer": {
+      "archived": false,
+      "branch": "master",
+      "early": false,
+      "papers": [],
+      "push": "2024-06-10T06:41:40Z",
+      "sha": "9a150129f83b65af18865b900e85ca6f9ab8791c",
+      "stars": 72
+    },
+    "HKUDS/GPT-ST": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2311.04245"
+      ],
+      "push": "2024-06-10T06:40:34Z",
+      "sha": "85428f8b5f4f741cddd70e3c1589c58a21ce8cda",
+      "stars": 97
+    },
+    "HKUDS/GTE": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2308.11127"
+      ],
+      "push": "2023-08-23T12:45:58Z",
+      "sha": "0c4df44528026948958cbd93802823cdd0736ce3",
+      "stars": 18
+    },
+    "HKUDS/Game-Anything": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-12-29T02:51:49Z",
+      "sha": "88e61d4198556e3d06b98855720396b5deb46d4e",
+      "stars": 9994
+    },
+    "HKUDS/GraphAgent": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2412.17029"
+      ],
+      "push": "2025-02-08T08:58:54Z",
+      "sha": "32bc5a7c290598a45d09529a78e9dc9261150a74",
+      "stars": 373
+    },
+    "HKUDS/GraphAug": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2403.16656"
+      ],
+      "push": "2024-09-17T06:24:55Z",
+      "sha": "9e19563886b0b30887a4a4678ca2796e7e03960b",
+      "stars": 24
+    },
+    "HKUDS/GraphEdit": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2402.15183"
+      ],
+      "push": "2024-06-24T12:47:40Z",
+      "sha": "63c160cb715878ade515ef9037aefeee5f8947bf",
+      "stars": 144
+    },
+    "HKUDS/GraphGPT": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2310.13023"
+      ],
+      "push": "2024-06-25T13:27:00Z",
+      "sha": "0b32d590d1f7277ed21d6d6aa66d6d1a2d315a8b",
+      "stars": 836
+    },
+    "HKUDS/GraphPro": {
+      "archived": false,
+      "branch": "master",
+      "early": true,
+      "papers": [
+        "2311.16716"
+      ],
+      "push": "2024-06-10T06:38:12Z",
+      "sha": "48b0cef653142063be247303234fe4b6c011a10d",
+      "stars": 74
+    },
+    "HKUDS/GraphST": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2024-12-24T08:40:15Z",
+      "sha": "d2205b1508b18255388372d640f89ffd97fbf713",
+      "stars": 59
+    },
+    "HKUDS/HELIX": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2608.13951"
+      ],
+      "push": "2026-08-17T05:21:43Z",
+      "sha": "33e9faf72658a0e7aaf9d70c6a7da767444a4628",
+      "stars": 62
+    },
+    "HKUDS/HGCL": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2024-11-04T12:27:10Z",
+      "sha": "19263fded603be063991e78abc920a07460fb9c0",
+      "stars": 127
+    },
+    "HKUDS/HKUDS": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2024-03-16T15:42:23Z",
+      "sha": "bc07a2d056eab2293150982a1b1c4d8d29843b5b",
+      "stars": 55
+    },
+    "HKUDS/HiGPT": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2402.16024"
+      ],
+      "push": "2024-06-05T14:43:13Z",
+      "sha": "b640cd67958fff9c62b1b13efe33e0b558537cee",
+      "stars": 145
+    },
+    "HKUDS/KGRec": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2024-06-10T06:41:11Z",
+      "sha": "8879fb21755d9321dea2ca9c5ec52c256f3ad52a",
+      "stars": 82
+    },
+    "HKUDS/LLMRec": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2311.00423"
+      ],
+      "push": "2024-06-10T06:39:28Z",
+      "sha": "218a6573679c81faf763dbc2b0f9c50e87b089ce",
+      "stars": 538
+    },
+    "HKUDS/LightGCL": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2023-06-13T03:12:23Z",
+      "sha": "0095d6f1f6a62480d26d06520e4b3f0fdb269180",
+      "stars": 203
+    },
+    "HKUDS/LightGNN": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [
+        "2501.03228"
+      ],
+      "push": "2026-12-02T14:42:04Z",
+      "sha": "469c459a896576f9b5bd3610912517db7d522a3b",
+      "stars": 70
     },
     "HKUDS/LightRAG": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
       "papers": [
         "2410.05779"
       ],
-      "sha": "a8785f259d9d3bc44d8068a5d818fe74625f6719"
+      "push": "2026-12-29T18:10:22Z",
+      "sha": "a8785f259d9d3bc44d8068a5d818fe74625f6719",
+      "stars": 41366
+    },
+    "HKUDS/LightReasoner": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2510.07962"
+      ],
+      "push": "2026-05-22T04:07:50Z",
+      "sha": "d4fd8a5a96f021138b19d2c88365ed2b37c1ea15",
+      "stars": 618
+    },
+    "HKUDS/Litewrite": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-02-10T15:05:32Z",
+      "sha": "e5e6fa53d998460499a3b3bd1bdee0a8da235cb5",
+      "stars": 162
+    },
+    "HKUDS/MGP": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-07-20T20:24:53Z",
+      "sha": "5b59b7c582611bcb2fd9f4549e26ac9bed255bd2",
+      "stars": 67
+    },
+    "HKUDS/MMSSL": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2302.10632"
+      ],
+      "push": "2024-06-20T04:29:27Z",
+      "sha": "fe7b8fa0a53185b2007fa463b6b5db49ac46ee2a",
+      "stars": 228
     },
     "HKUDS/MiniRAG": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
       "papers": [
         "2501.06713"
       ],
-      "sha": "d2a28eb04359e75c690536a4cb81eff542108c8b"
+      "push": "2025-10-16T07:43:16Z",
+      "sha": "d2a28eb04359e75c690536a4cb81eff542108c8b",
+      "stars": 2051
+    },
+    "HKUDS/MixRec": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2024-12-19T02:11:32Z",
+      "sha": "109c3d9dad98b6e4444d49c9dfddf2fdb05ecec4",
+      "stars": 19
+    },
+    "HKUDS/MoChat": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-02-12T11:57:48Z",
+      "sha": "e1b75c29739e48b0f8dd25e9731894f6f4f9e1d5",
+      "stars": 231
+    },
+    "HKUDS/OpenCity": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2408.10269"
+      ],
+      "push": "2026-04-03T02:00:22Z",
+      "sha": "04803d11f75f6da967018e5bbc36297e90abc705",
+      "stars": 192
+    },
+    "HKUDS/OpenGraph": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2403.01121"
+      ],
+      "push": "2024-10-11T04:10:40Z",
+      "sha": "bdf4bdc3b2feae68bc82d16531a5e9d7502cc62f",
+      "stars": 341
+    },
+    "HKUDS/OpenHarness": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-11-23T04:28:10Z",
+      "sha": "62be8edd15a18decc30d380735337db80579f98e",
+      "stars": 16380
+    },
+    "HKUDS/Paper2Slides": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [
+        "2512.02556"
+      ],
+      "push": "2026-12-14T15:31:41Z",
+      "sha": "6df43268c8bb5b0bfe711364e9ebb5abe826a6f1",
+      "stars": 3890
+    },
+    "HKUDS/PhoneGo": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2609.35671",
+        "2510.22009"
+      ],
+      "push": "2026-12-25T08:40:46Z",
+      "sha": "6b5385f0187d1a492a6f373ee2ab9df4298dac10",
+      "stars": 1563
+    },
+    "HKUDS/PrivacyFlow": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-09-19T03:35:04Z",
+      "sha": "e98e2e90a6a36f0380650fe8a65f1731a6175471",
+      "stars": 9
+    },
+    "HKUDS/PromptMM": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2402.17188"
+      ],
+      "push": "2024-03-20T05:11:25Z",
+      "sha": "46fed19b6d46e25eb48837badb56d4a4bd213bbc",
+      "stars": 52
+    },
+    "HKUDS/RAG-Anything": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2510.12323"
+      ],
+      "push": "2026-12-29T09:11:14Z",
+      "sha": "7752c3a21527ed1e76e2ff103a029a5b6e1c8a9d",
+      "stars": 25891
+    },
+    "HKUDS/RCL": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2302.10632"
+      ],
+      "push": "2023-09-06T15:00:14Z",
+      "sha": "43c29ab975d9caa26390755efcd94c852feb4fa3",
+      "stars": 15
+    },
+    "HKUDS/RLMRec": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2310.15950"
+      ],
+      "push": "2024-06-26T19:57:38Z",
+      "sha": "d23cdc8871d9aa3a8bbd460ae3a188e4030e0eda",
+      "stars": 468
+    },
+    "HKUDS/RecDiff": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2406.01629",
+        "2011.02260",
+        "1906.01637"
+      ],
+      "push": "2025-06-16T08:42:51Z",
+      "sha": "59074f1ea15772277ddc7dd357a5d23765347639",
+      "stars": 92
+    },
+    "HKUDS/RecGPT": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2506.06270"
+      ],
+      "push": "2025-10-14T06:43:51Z",
+      "sha": "c9d0755b9ef2f841e105dc14131dafb1560435cd",
+      "stars": 65
+    },
+    "HKUDS/RecLM": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2412.19302"
+      ],
+      "push": "2025-06-02T09:45:53Z",
+      "sha": "ebc0e5ad0b3db89f800b9906d8f4a2185c3c9f59",
+      "stars": 113
+    },
+    "HKUDS/SSLRec": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2308.05697",
+        "2002.02126",
+        "2010.10783",
+        "2204.12200",
+        "2112.08679",
+        "2202.06200",
+        "2302.08191",
+        "2303.07797",
+        "2305.02759",
+        "2306.02330",
+        "2305.10837",
+        "1904.06690",
+        "2010.14395",
+        "2110.05730",
+        "2202.02519",
+        "2303.11780",
+        "2305.04619",
+        "2101.06448",
+        "2110.03958",
+        "2305.12685",
+        "2205.00976",
+        "2307.02759",
+        "2312.16890",
+        "2110.03969",
+        "2109.02859",
+        "2202.08523",
+        "2301.05403"
+      ],
+      "push": "2026-12-29T02:22:32Z",
+      "sha": "47e21ef3834a82dfd42429631a04c3a7dcd33838",
+      "stars": 572
+    },
+    "HKUDS/STExplainer": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2310.17149"
+      ],
+      "push": "2024-06-17T05:30:50Z",
+      "sha": "a4136c40d5eb18d5b3c01662e03bcac7c23db2d6",
+      "stars": 62
+    },
+    "HKUDS/SelfGNN": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [
+        "2405.20878"
+      ],
+      "push": "2024-06-10T16:14:34Z",
+      "sha": "e7d4401d4ef7cab9e660c4a1f0fd011165d2e7ee",
+      "stars": 73
+    },
+    "HKUDS/SepLLM": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [
+        "2401.16421",
+        "2502.18277",
+        "2104.09864",
+        "2412.12094",
+        "2309.17453"
+      ],
+      "push": "2026-11-09T16:12:13Z",
+      "sha": "5702e5438003065227fdff177a5176130bb0c383",
+      "stars": 577
+    },
+    "HKUDS/SimRec": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2303.08537"
+      ],
+      "push": "2023-05-06T19:56:24Z",
+      "sha": "7c42d1d8224d8bc19c61a8dc379672feb02efbf2",
+      "stars": 30
+    },
+    "HKUDS/TokenWise": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-12-28T14:33:07Z",
+      "sha": "71c8c20a3b1cfaaa612b85bc8db4e495a775bd13",
+      "stars": 2312
+    },
+    "HKUDS/UnlearnRec": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-01-20T12:31:10Z",
+      "sha": "03e19ad0a5fc5add2a1a229c5c167f549667032d",
+      "stars": 3
+    },
+    "HKUDS/UpSkill": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [
+        "2607.16851"
+      ],
+      "push": "2026-07-26T09:25:09Z",
+      "sha": "763883f03f2ad2a8d640b07ba133ca2b590e6d08",
+      "stars": 106
+    },
+    "HKUDS/UrbanGPT": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2403.00813"
+      ],
+      "push": "2025-04-18T16:48:30Z",
+      "sha": "5f12624e7bb7b4adc83ac9d574d7d8bbeabb5ce8",
+      "stars": 468
+    },
+    "HKUDS/ViMax": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2606.07649"
+      ],
+      "push": "2026-12-29T08:14:42Z",
+      "sha": "2a59f382e41f261e966903303e13e6465b04e521",
+      "stars": 13801
+    },
+    "HKUDS/Vibe-Trading": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2611.24845"
+      ],
+      "push": "2026-12-29T17:57:23Z",
+      "sha": "91e21ad19852dd4de2b30c13da12e9a3ceaaad32",
+      "stars": 44830
+    },
+    "HKUDS/VideoAgent": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2606.23327"
+      ],
+      "push": "2026-12-25T04:47:33Z",
+      "sha": "131532f3a332d008c622983383cc9657856d6228",
+      "stars": 2279
+    },
+    "HKUDS/VideoRAG": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2502.01549"
+      ],
+      "push": "2026-12-29T11:54:40Z",
+      "sha": "5fe5c4558aa66db1d5a34a3935ebf7728caf6819",
+      "stars": 3559
+    },
+    "HKUDS/XRec": {
+      "archived": false,
+      "branch": "main",
+      "early": true,
+      "papers": [
+        "2406.02377"
+      ],
+      "push": "2024-09-24T13:20:23Z",
+      "sha": "fbef1a553f9436b944398493ef90b7ff99b83922",
+      "stars": 174
+    },
+    "HKUDS/nanobot": {
+      "archived": false,
+      "branch": "main",
+      "early": false,
+      "papers": [],
+      "push": "2026-12-29T18:58:18Z",
+      "sha": "6bdfdc9967a9320985ab368a3ac42aa2797f7966",
+      "stars": 51078
     }
   }
 }

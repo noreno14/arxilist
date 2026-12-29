@@ -10,15 +10,18 @@ Software that implements or builds on research it explicitly cites on arXiv.
 | Scientific discovery | [HKUDS/AI-Researcher](https://github.com/HKUDS/AI-Researcher) | Automates research from idea generation through experiments and writing. | [2505.18705](https://arxiv.org/abs/2505.18705) |
 | Scientific discovery | [HKUDS/DeepInnovator](https://github.com/HKUDS/DeepInnovator) | Identifies research gaps and generates candidate research ideas. | [2602.18920](https://arxiv.org/abs/2602.18920) |
 
-## Maintenance · [Review queue (0)](REVIEW.md)
+## Maintenance · [Review queue (57)](REVIEW.md)
 
 [![Refresh](https://github.com/noreno14/arxilist/actions/workflows/refresh.yml/badge.svg)](https://github.com/noreno14/arxilist/actions/workflows/refresh.yml)
 
-Seed snapshot · first full scan pending
+Last scan 2026-12-29T20:39:26+00:00 · [run](https://github.com/noreno14/arxilist/actions/runs/52609030751)
 
 ~~~text
-Reviewed matches    [################] 5/5
+Reviewed matches    [#...............] 5/62
 Live citations*     [################] 5/5
+With arXiv IDs      [###########.....] 62/93
+Pushed in 30d       [####............] 15/62
+New matches +57   README changes 0
 ~~~
 
 *Live citations count unarchived projects whose README still contains the selected ID. Paper availability is unchecked.
