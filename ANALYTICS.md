@@ -17,15 +17,17 @@ Education           [................] 1/57
 
 ## Discovery
 
-0 pending pairs · 0 repos awaiting inspection · 0 unresolved search windows
+3 pending pairs · 211 repos awaiting inspection · 0 unresolved search windows
 
 | Source | Inspected | Pairs | Approved | Rejected |
 |---|---:|---:|---:|---:|
+| facebookresearch | 23 | 3 | 0 | 0 |
 
 ## Recent runs
 
 | UTC day | Job | GitHub calls | Inventory | Matches | Backlog |
 |---|---|---:|---:|---:|---:|
+| 2026-12-29 | discover | 87 | 23 | 19 | 211 |
 
 ## Papers with multiple projects
 

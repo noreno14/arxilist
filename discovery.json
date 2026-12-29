@@ -1,1 +1,2634 @@
-{}
+{
+  "ids": {
+    "facebookresearch/cparser": "35127847",
+    "facebookresearch/pysparnn": "54922422",
+    "facebookresearch/darkforestgo": "58291809",
+    "facebookresearch/deepmask": "61702909",
+    "facebookresearch/commai-env": "62231847",
+    "facebookresearch/fasttext": "63484632",
+    "facebookresearch/multipathnet": "66029808",
+    "facebookresearch/adaptive-softmax": "69691737",
+    "facebookresearch/resnext": "78594383",
+    "facebookresearch/tprnn": "80774092",
+    "facebookresearch/faiss": "81227005",
+    "facebookresearch/fairseq-lua": "84739175",
+    "facebookresearch/parlai": "89266735",
+    "facebookresearch/clevr-iep": "90197765",
+    "facebookresearch/senteval": "91736144",
+    "facebookresearch/infersent": "91736182",
+    "facebookresearch/low-shot-shrink-hallucinate": "92451791",
+    "facebookresearch/hvvr": "92874033",
+    "facebookresearch/elf": "93457875",
+    "facebookresearch/end-to-end-negotiator": "94235039",
+    "facebookresearch/starspace": "95696288",
+    "facebookresearch/clevr-dataset-gen": "96341686",
+    "facebookresearch/sparseconvnet": "96553587",
+    "facebookresearch/drqa": "96581737",
+    "facebookresearch/fadernetworks": "96935397",
+    "facebookresearch/street-addresses": "97053285",
+    "facebookresearch/supervised-hashing-baselines": "98442343",
+    "facebookresearch/reagent": "98565575",
+    "facebookresearch/noise-as-targets": "99703433",
+    "facebookresearch/fairseq": "101782647",
+    "facebookresearch/gcsal": "104963629",
+    "facebookresearch/detectron": "105919803",
+    "facebookresearch/segmpred": "107314408",
+    "facebookresearch/muse": "108021672",
+    "facebookresearch/gradientepisodicmemory": "109857250",
+    "facebookresearch/kbc": "110984017",
+    "facebookresearch/house3d": "112513665",
+    "facebookresearch/py2bpf": "113603822",
+    "facebookresearch/colorlessgreenrnns": "113842479",
+    "facebookresearch/asynchronousratchetingtree": "114402137",
+    "facebookresearch/mldoc": "115025466",
+    "facebookresearch/tdfbanks": "116844942",
+    "facebookresearch/codraw": "116881055",
+    "facebookresearch/talkthewalk": "118004519",
+    "facebookresearch/poincare-embeddings": "118165119",
+    "facebookresearch/video-nonlocal-net": "119100108",
+    "facebookresearch/tensorcomprehensions": "120494252",
+    "facebookresearch/odin": "121049167",
+    "facebookresearch/mixup-cifar10": "122017965",
+    "facebookresearch/deepconvexity": "129264032",
+    "facebookresearch/large-scale-vrd": "129327187",
+    "facebookresearch/translagent": "129794042",
+    "facebookresearch/sumo-challenge": "129806676",
+    "facebookresearch/detectandtrack": "130263920",
+    "facebookresearch/vmz": "131076155",
+    "facebookresearch/reward-estimator-iclr": "132509061",
+    "facebookresearch/hypernymysuite": "132787783",
+    "facebookresearch/quaternet": "133099631",
+    "facebookresearch/supervision-by-registration": "134910625",
+    "facebookresearch/pushmi": "136069174",
+    "facebookresearch/densepose": "136069311",
+    "facebookresearch/analyzing-uncertainty-nmt": "136395453",
+    "facebookresearch/low-shot-with-diffusion": "137094997",
+    "facebookresearch/embodiedqa": "137247305",
+    "facebookresearch/laser": "138050436",
+    "facebookresearch/mmf": "138831170",
+    "facebookresearch/ddr": "139071490",
+    "facebookresearch/pytext": "143080897",
+    "facebookresearch/unsupervisedmt": "144160654",
+    "facebookresearch/deepcluster": "144161174",
+    "facebookresearch/codraw-models": "144776653",
+    "facebookresearch/dmc-net": "144894971",
+    "facebookresearch/non-adversarialtranslation": "145613394",
+    "facebookresearch/glore": "145619633",
+    "facebookresearch/sing": "148153414",
+    "facebookresearch/corefnmn": "148542951",
+    "facebookresearch/xnli": "148655352",
+    "facebookresearch/dme": "149329703",
+    "facebookresearch/wheredidmyoptimumgo": "150335732",
+    "facebookresearch/qmnist": "150338110",
+    "facebookresearch/deepfloat": "150647659",
+    "facebookresearch/pytorch-biggraph": "151156413",
+    "facebookresearch/videopose3d": "153697606",
+    "facebookresearch/reward-estimator-corl": "154210636",
+    "facebookresearch/maskrcnn-benchmark": "154542095",
+    "facebookresearch/fastmri": "154900564",
+    "facebookresearch/ar-depth": "155267421",
+    "facebookresearch/slbo": "155635819",
+    "facebookresearch/text-simplification-evaluation": "156246276",
+    "facebookresearch/nevergrad": "158468845",
+    "facebookresearch/fbooja": "158744364",
+    "facebookresearch/starcraft_defogger": "159743342",
+    "facebookresearch/foltr-es": "160090761",
+    "facebookresearch/deepfocus": "161117994",
+    "facebookresearch/momi": "161254542",
+    "facebookresearch/activitynet-entities": "162484235",
+    "facebookresearch/randsent": "162531238",
+    "facebookresearch/agem": "162831743",
+    "facebookresearch/instpred": "163012921",
+    "facebookresearch/qhoptim": "163356462",
+    "microsoft/skillopt": "1232669890",
+    "microsoft/agent-lightning": "1004147641",
+    "microsoft/freehand": "1461163610",
+    "microsoft/omniparser": "860252770",
+    "microsoft/rd-agent": "781261349",
+    "microsoft/researchstudio": "1222257602",
+    "microsoft/airsim": "81887991",
+    "microsoft/ufo": "740316987",
+    "microsoft/mage": "1269879658",
+    "microsoft/jarvis": "621118467",
+    "microsoft/agensh": "1348005664",
+    "microsoft/graphrag": "778431525",
+    "microsoft/graphormer": "371257414",
+    "microsoft/resource2skill": "1236957585",
+    "microsoft/dcvc": "472572915",
+    "microsoft/mattersim": "853204060",
+    "microsoft/moge": "861761349",
+    "microsoft/orchard-agentic": "1206534761",
+    "microsoft/rpg-zerorepo": "1104435539",
+    "microsoft/neuronblocks": "181388576",
+    "microsoft/som": "705459649",
+    "microsoft/skilllens": "1232714995",
+    "microsoft/multi-agent-marketplace": "1064221999",
+    "microsoft/recai": "688379529",
+    "microsoft/promptbase": "730569410",
+    "microsoft/poml": "895926919",
+    "microsoft/biodiversity": "152634113",
+    "microsoft/optiguide": "673095495",
+    "microsoft/huabu": "1225363703",
+    "microsoft/cvt": "370805731",
+    "microsoft/trace": "815271446",
+    "microsoft/samba": "811092760",
+    "microsoft/bc-bench": "1066223558",
+    "microsoft/fadtk": "680334504",
+    "microsoft/swe-bench-live": "956539861",
+    "microsoft/chatgpt-robot-manipulation-prompts": "624214018",
+    "microsoft/verus-proof-synthesis": "860251486",
+    "microsoft/o-cnn": "94167466",
+    "microsoft/tuta_table_understanding": "372664885",
+    "microsoft/syntheseus": "568939312",
+    "microsoft/gui-actor": "986645923",
+    "microsoft/gencodec": "997254640",
+    "microsoft/dpsda": "642236923",
+    "microsoft/trellis": "897148306",
+    "microsoft/llava-med": "643298473",
+    "microsoft/seerattention": "869385351",
+    "microsoft/david": "1008830587",
+    "microsoft/archscale": "1009405275",
+    "microsoft/deepvideodiscovery": "995925757",
+    "microsoft/peace": "869996621",
+    "microsoft/longrope": "757877046",
+    "microsoft/causica": "503315788",
+    "microsoft/envopt": "1309039999",
+    "microsoft/seqsnn": "804733113",
+    "microsoft/unilm": "198350484",
+    "microsoft/rstar": "848189443",
+    "microsoft/magma": "892836375",
+    "microsoft/repolaunch": "1052739483",
+    "microsoft/vq-diffusion": "432129876",
+    "microsoft/flint-chart": "1237164513",
+    "microsoft/fides": "989056491",
+    "microsoft/binder": "564864688",
+    "microsoft/fara": "1085876386",
+    "microsoft/wina": "989867911",
+    "microsoft/chunk-attention": "764420850",
+    "microsoft/hololens2forcv": "286576609",
+    "microsoft/promptwizard": "808015120",
+    "microsoft/robustlearn": "554730813",
+    "microsoft/autosaddler": "1235183972",
+    "microsoft/retrochimera": "927333828",
+    "microsoft/clinical-self-verification": "634734380",
+    "microsoft/rho": "784017467",
+    "microsoft/latentspatialmemory": "1226087495",
+    "microsoft/villa-x": "1004098930",
+    "microsoft/vibeasr.cpp": "1309587458",
+    "microsoft/invismark": "881200692",
+    "microsoft/tale-suite": "829565581",
+    "microsoft/x-decoder": "571382750",
+    "microsoft/delegate52": "1203307976",
+    "microsoft/acon": "1067453203",
+    "microsoft/jericho": "151300728",
+    "microsoft/global-renewables-watch": "1064257469",
+    "microsoft/tooltalk": "702765850",
+    "microsoft/secrl": "834265687",
+    "microsoft/mineworld": "936035561",
+    "microsoft/coml": "633298050",
+    "microsoft/peekaboo": "731416069",
+    "microsoft/infoagent": "1103711787",
+    "microsoft/everything-of-thoughts-xot": "716013291",
+    "microsoft/sheetbrain": "1052616930",
+    "microsoft/imitating-human-behaviour-w-diffusion": "595569115",
+    "microsoft/llm-42": "1081950545",
+    "microsoft/hybrid-computer-use": "1410693378",
+    "microsoft/scene-aware-robot-bt-planner": "914751062",
+    "microsoft/ai-diffusion-report": "1225799532",
+    "microsoft/reme": "942419576",
+    "microsoft/mm-react": "614230777",
+    "microsoft/swin3d": "627226354",
+    "microsoft/nanovppo": "934550158",
+    "microsoft/folx": "715691302",
+    "nvidia/fastphotostyle": "121539858",
+    "nvidia/megatron-lm": "176982014",
+    "nvidia/cuml": "152616802",
+    "nvidia/audio-flamingo": "803302515",
+    "nvidia/dreamdojo": "1153657100",
+    "nvidia/garak": "639097338",
+    "nvidia/noca": "1308157901",
+    "nvidia/flashdreams": "1218835372",
+    "nvidia/personaplex": "1128525239",
+    "nvidia/partialconv": "156152777",
+    "nvidia/torch-harmonics": "587447959",
+    "nvidia/makani": "696782184",
+    "nvidia/kvpress": "884452470",
+    "nvidia/earth2mip": "683192493",
+    "nvidia/kumo-ts": "1189925573",
+    "nvidia/gr00t-dreams": "999149797",
+    "nvidia/sol-execbench": "1173029243",
+    "nvidia/audio2face-3d-training-framework": "1034347645",
+    "nvidia/diffusion-audio-restoration": "1020309620",
+    "nvidia/audio2face-3d-sdk": "1034647520",
+    "nvidia/ruler": "784470957",
+    "nvidia/ngpt": "884321161",
+    "nvidia/isaac-gr00t": "946829547",
+    "nvidia/vid2vid": "144782044",
+    "nvidia/harmonizer": "1243714244",
+    "nvidia/spatial-iq": "1277059539",
+    "nvidia/owl": "1076526906",
+    "nvidia/unsupervisedlandmarklearning": "233710742",
+    "nvidia/whetstone": "979041818",
+    "nvidia/swe-serve": "1376432890",
+    "nvidia/barney": "1076528530",
+    "nvidia/instant-nurec": "1246936444",
+    "nvidia/ising-decoding": "1171196334",
+    "nvidia/symnmf-factors": "1311287704",
+    "nvidia/atom-game": "1429957135"
+  },
+  "repos": {
+    "35127847": {
+      "name": "facebookresearch/CParser",
+      "branch": "main",
+      "push": "2022-06-06T20:04:42Z",
+      "checked": "2026-12-29",
+      "stars": 217,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 75,
+      "cache": {
+        "README.md": {
+          "sha": "5fefa70248b9e0155df8efbb986c00b1bfbdfd98",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "156f398f7976e7b5d4885d0507cac74774cd5086",
+      "first": "2026-12-29",
+      "papers": [],
+      "remaining": 0
+    },
+    "54922422": {
+      "name": "facebookresearch/pysparnn",
+      "branch": "master",
+      "push": "2020-10-02T06:01:01Z",
+      "checked": "2026-12-29",
+      "stars": 915,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 100,
+      "cache": {
+        "README.md": {
+          "sha": "4281b638ca85e8e19f2ed34ae922364de56f8779",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "c299c825fd99f263f3957e9b31197daf23a1e7a3",
+      "first": "2026-12-29",
+      "papers": [],
+      "remaining": 0
+    },
+    "58291809": {
+      "name": "facebookresearch/darkforestGo",
+      "branch": "master",
+      "push": "2019-12-26T09:04:19Z",
+      "checked": "2026-12-29",
+      "stars": 2092,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "fa20deb9916281ad93c6c61f44e9078413d1f22a",
+          "evidence": {
+            "1511.06410": {
+              "path": "README.md",
+              "context": "ps://www.dropbox.com/sh/6nm8g8z163omb9f/AABQxJyV7EIdbHKd9rnPQGnha?dl=0) are beneficial to the community. Details of the engine are given in our [paper](http://arxiv.org/abs/1511.06410) and [poster](http://yuandong-tian.com/ICLR2016-poster.pdf), and if you use our engine in future research, cite our paper: ``` Better Computer Go Player with",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "ef1885ed5004dac8cbea2cbd3644706565af0876",
+      "first": "2026-12-29",
+      "papers": [
+        "1511.06410"
+      ],
+      "remaining": 0
+    },
+    "61702909": {
+      "name": "facebookresearch/deepmask",
+      "branch": "master",
+      "push": "2019-01-16T17:21:51Z",
+      "checked": "2026-12-29",
+      "stars": 3095,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": false,
+      "tests": false,
+      "maturity": 25,
+      "cache": {
+        "README.md": {
+          "sha": "7e514bb5ffc13fc4210dd6c65c4d3c6cd440b4ac",
+          "evidence": {
+            "1506.06204": {
+              "path": "README.md",
+              "context": "# Introduction This repository contains a [Torch](http://torch.ch) implementation for both the [DeepMask](http://arxiv.org/abs/1506.06204) and [SharpMask](http://arxiv.org/abs/1603.08695) object proposal algorithms. ![teaser](https://raw.githubusercontent.com/facebookresearch/deepmask/master/dat",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "implementation": 25
+              }
+            },
+            "1603.08695": {
+              "path": "README.md",
+              "context": "Introduction This repository contains a [Torch](http://torch.ch) implementation for both the [DeepMask](http://arxiv.org/abs/1506.06204) and [SharpMask](http://arxiv.org/abs/1603.08695) object proposal algorithms. ![teaser](https://raw.githubusercontent.com/facebookresearch/deepmask/master/data/teaser.png) [DeepMask](http://arxiv.org/abs/15",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "implementation": 25
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "280a716b7a6253698f118843cb960bebd96b7ce4",
+      "first": "2026-12-29",
+      "papers": [
+        "1506.06204",
+        "1603.08695"
+      ],
+      "remaining": 0
+    },
+    "63484632": {
+      "name": "facebookresearch/fastText",
+      "branch": "main",
+      "push": "2024-03-22T21:40:44Z",
+      "checked": "2026-12-29",
+      "stars": 26486,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 100,
+      "cache": {
+        "README.md": {
+          "sha": "10c302308e98c2fbfa9dc6b4f785ab0e9072790c",
+          "evidence": {
+            "1607.04606": {
+              "path": "README.md",
+              "context": "hing Word Vectors with Subword Information [1] P. Bojanowski\\*, E. Grave\\*, A. Joulin, T. Mikolov, [*Enriching Word Vectors with Subword Information*](https://arxiv.org/abs/1607.04606) ``` @article{bojanowski2017enriching, title={Enriching Word Vectors with Subword Information}, author={Bojanowski, Piotr and Grave, Edouard and Joulin, A",
+              "version": null,
+              "rules": {}
+            },
+            "1607.01759": {
+              "path": "README.md",
+              "context": "ag of Tricks for Efficient Text Classification [2] A. Joulin, E. Grave, P. Bojanowski, T. Mikolov, [*Bag of Tricks for Efficient Text Classification*](https://arxiv.org/abs/1607.01759) ``` @InProceedings{joulin2017bag, title={Bag of Tricks for Efficient Text Classification}, author={Joulin, Armand and Grave, Edouard and Bojanowski, Piot",
+              "version": null,
+              "rules": {}
+            },
+            "1612.03651": {
+              "path": "README.md",
+              "context": "classification models [3] A. Joulin, E. Grave, P. Bojanowski, M. Douze, H. Jégou, T. Mikolov, [*FastText.zip: Compressing text classification models*](https://arxiv.org/abs/1612.03651) ``` @article{joulin2016fasttext, title={FastText.zip: Compressing text classification models}, author={Joulin, Armand and Grave, Edouard and Bojanowski,",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        },
+        "docs/aligned-vectors.md": {
+          "sha": "ebcbafafe800686cd624252649e3b231ddd39e80",
+          "evidence": {
+            "1804.07745": {
+              "path": "docs/aligned-vectors.md",
+              "context": "ted on [*Wikipedia*](https://www.wikipedia.org) using fastText. The alignments are performed with the RCSLS method described in [*Joulin et al (2018)*](https://arxiv.org/abs/1804.07745). ### Vectors The aligned vectors can be downloaded from: ||||| |-|-|-|-| | Afrikaans: [*text*](https://dl.fbaipublicfiles.com/fasttext/vectors-aligned/wiki",
+              "version": null,
+              "rules": {}
+            },
+            "1607.04606": {
+              "path": "docs/aligned-vectors.md",
+              "context": "ods in Natural Language Processing}, } ``` [2] P. Bojanowski\\*, E. Grave\\*, A. Joulin, T. Mikolov, [*Enriching Word Vectors with Subword Information*](https://arxiv.org/abs/1607.04606) ```markup @article{bojanowski2017enriching, title={Enriching Word Vectors with Subword Information}, author={Bojanowski, Piotr and Grave, Edouard and Jou",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        },
+        "docs/api.md": {
+          "sha": "4e89b60b1d63e7d90f8f0075d5dda5804720fc86",
+          "evidence": {},
+          "links": []
+        },
+        "docs/autotune.md": {
+          "sha": "09dc904e7a1f348e1e5a716c246eb8ed735ef57e",
+          "evidence": {},
+          "links": []
+        },
+        "docs/cheatsheet.md": {
+          "sha": "be240e0f6a7c79f43b2251220f5aeb1c8c549b64",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "1142dc4c4ecbc19cc16eee5cdd28472e689267e6",
+      "first": "2026-12-29",
+      "papers": [
+        "1607.01759",
+        "1607.04606",
+        "1612.03651",
+        "1804.07745"
+      ],
+      "remaining": 14
+    },
+    "66029808": {
+      "name": "facebookresearch/multipathnet",
+      "branch": "master",
+      "push": "2019-03-22T18:15:44Z",
+      "checked": "2026-12-29",
+      "stars": 1329,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "108684d406425a647a764cb9584447f3e8a8288c",
+          "evidence": {
+            "1604.02135": {
+              "path": "README.md",
+              "context": "ionality to train Fast R-CNN and MultiPath Networks in [Torch-7](http://torch.ch).<br> Corresponding paper: **A MultiPath Network for Object Detection** http://arxiv.org/abs/1604.02135 ![sheep](https://cloud.githubusercontent.com/assets/4953728/17826153/442d027a-666e-11e6-9a1e-2fac95a2d3ba.jpg) If you use MultiPathNet in your research, plea",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "151346214353f148389e3f8a8266a45d1d6df0a6",
+      "first": "2026-12-29",
+      "papers": [
+        "1604.02135"
+      ],
+      "remaining": 0
+    },
+    "69691737": {
+      "name": "facebookresearch/adaptive-softmax",
+      "branch": "master",
+      "push": "2019-03-22T18:11:07Z",
+      "checked": "2026-12-29",
+      "stars": 395,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": false,
+      "tests": false,
+      "maturity": 25,
+      "cache": {
+        "README.md": {
+          "sha": "b07b19516f1e79744e9e8bd3b77e953bfc8a5cdb",
+          "evidence": {
+            "1609.04309": {
+              "path": "README.md",
+              "context": "entation of the efficient softmax approximation for graphical processing units (GPU), described in the paper \"Efficient softmax approximation for GPUs\" (http://arxiv.org/abs/1609.04309). This method is useful for training language models with large vocabularies. We provide a script to train large recurrent neural network language models, in",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "2794322710643eabfa6ac9456c4928c771a1c08f",
+      "first": "2026-12-29",
+      "papers": [
+        "1609.04309"
+      ],
+      "remaining": 0
+    },
+    "78594383": {
+      "name": "facebookresearch/ResNeXt",
+      "branch": "master",
+      "push": "2020-01-14T19:58:44Z",
+      "checked": "2026-12-29",
+      "stars": 1925,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": false,
+      "tests": false,
+      "maturity": 25,
+      "cache": {
+        "README.md": {
+          "sha": "97885f46435db6287fa10c75603aa87fc169ef45",
+          "evidence": {
+            "1707.06990": {
+              "path": "README.md",
+              "context": "re (a **ResNeXt-152 (64 x 4d)** with the Squeeze-and-Excitation module)! * Check out Figure 6 in the new [Memory-Efficient Implementation of DenseNets](https://arxiv.org/pdf/1707.06990.pdf) paper for a comparision between ResNeXts and DenseNets. <sub>（*DenseNet cosine is DenseNet trained with cosine learning rate schedule.*）</sub> <p align=\"c",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "implementation": 25
+              }
+            },
+            "1611.05431": {
+              "path": "README.md",
+              "context": "snext/resnextvsdensenet.png\" width=\"480\"> </p> ### Introduction This repository contains a [Torch](http://torch.ch) implementation for the [ResNeXt](https://arxiv.org/abs/1611.05431) algorithm for image classification. The code is based on [fb.resnet.torch](https://github.com/facebook/fb.resnet.torch). [ResNeXt](https://arxiv.org/abs/1611",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "implementation": 25
+              }
+            }
+          },
+          "links": [
+            "prlz77/ResNeXt.pytorch",
+            "clcarwin/convert_torch_to_pytorch",
+            "dmlc/mxnet",
+            "cypw/ResNeXt-1",
+            "terrychenism/ResNeXt"
+          ]
+        }
+      },
+      "revision": "1f59a2c744edba655bb703e8e060d6f9ce3b289c",
+      "first": "2026-12-29",
+      "papers": [
+        "1611.05431",
+        "1707.06990"
+      ],
+      "remaining": 0
+    },
+    "80774092": {
+      "name": "facebookresearch/TPRNN",
+      "branch": "master",
+      "push": "2019-03-22T18:11:20Z",
+      "checked": "2026-12-29",
+      "stars": 29,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": false,
+      "tests": false,
+      "maturity": 25,
+      "cache": {
+        "README.md": {
+          "sha": "221250dcc888811db3f6cd8094b132268d619972",
+          "evidence": {
+            "1702.04770": {
+              "path": "README.md",
+              "context": "ural Networks (TPRNN) This is a self contained software accompanying the paper titled: Training Language Models using Target-Propagation, available at https://arxiv.org/abs/1702.04770. The code allows you to reproduce our results on two language modeling datasets, Penntree Bank (character and word) and wikitext, using various training method",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "implementation": 25
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "cd7402834b34af978908d2b00a72a98a76b459ca",
+      "first": "2026-12-29",
+      "papers": [
+        "1702.04770"
+      ],
+      "remaining": 0
+    },
+    "81227005": {
+      "name": "facebookresearch/faiss",
+      "branch": "main",
+      "push": "2026-12-29T17:15:33Z",
+      "checked": "2026-12-29",
+      "stars": 42193,
+      "archived": false,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 100,
+      "cache": {
+        "README.md": {
+          "sha": "c4e3a7cda86e7e92093f2a1c04c0056d55e43f22",
+          "evidence": {
+            "2611.09501": {
+              "path": "README.md",
+              "context": "n documentation](https://faiss.ai/) gives per-class information extracted from code comments - to reproduce results from our research papers, [e-means](https://arxiv.org/abs/2611.09501), [Billion-scale similarity search with GPUs](https://arxiv.org/abs/1702.08734), refer to [benchmarks README](benchs/README.md). ## Authors The main authors",
+              "version": null,
+              "rules": {
+                "implementation": 25
+              }
+            },
+            "1702.08734": {
+              "path": "README.md",
+              "context": "code comments - to reproduce results from our research papers, [e-means](https://arxiv.org/abs/2611.09501), [Billion-scale similarity search with GPUs](https://arxiv.org/abs/1702.08734), refer to [benchmarks README](benchs/README.md). ## Authors The main authors of Faiss are (chronological order): - [Hervé Jégou](https://github.com/jegou) i",
+              "version": null,
+              "rules": {
+                "implementation": 25
+              }
+            },
+            "2401.08281": {
+              "path": "README.md",
+              "context": "nd Chengqi Deng and Jeff Johnson and Gergely Szilvasy and Pierre-Emmanuel Mazaré and Maria Lomeli and Lucas Hosseini and Hervé Jégou}, year={2024}, eprint={2401.08281}, archivePrefix={arXiv}, primaryClass={cs.LG} } ``` For the GPU version of Faiss, please cite: ``` @article{johnson2019billion, title={Billion-sc",
+              "version": null,
+              "rules": {
+                "structured": 15
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "347fd528fb424e219a90a7a16a5ea2a613b99fad",
+      "first": "2026-12-29",
+      "papers": [
+        "1702.08734",
+        "2401.08281",
+        "2611.09501"
+      ],
+      "remaining": 0
+    },
+    "84739175": {
+      "name": "facebookresearch/fairseq-lua",
+      "branch": "main",
+      "push": "2021-09-17T09:21:31Z",
+      "checked": "2026-12-29",
+      "stars": 3721,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 75,
+      "cache": {
+        "README.md": {
+          "sha": "d1cae92a37035a47a0076bf12200450f53ec5c3c",
+          "evidence": {
+            "1705.03122": {
+              "path": "README.md",
+              "context": "arch tailored to Neural Machine Translation (NMT). It implements the convolutional NMT models proposed in [Convolutional Sequence to Sequence Learning](https://arxiv.org/abs/1705.03122) and [A Convolutional Encoder Model for Neural Machine Translation](https://arxiv.org/abs/1611.02344) as well as a standard LSTM-based model. It features multi",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "implementation": 25
+              }
+            },
+            "1611.02344": {
+              "path": "README.md",
+              "context": "Convolutional Encoder Model for Neural Machine Translation}\", journal = {ArXiv e-prints}, archivePrefix = \"arXiv\", eprinttype = {arxiv}, eprint = {1611.02344}, primaryClass = \"cs.CL\", keywords = {Computer Science - Computation and Language}, year = 2016, month = Nov, } ``` # R",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "structured": 15
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "7a6fff0f3647c6a4c8c59b4253004c4761eb11b3",
+      "first": "2026-12-29",
+      "papers": [
+        "1611.02344",
+        "1705.03122"
+      ],
+      "remaining": 0
+    },
+    "89266735": {
+      "name": "facebookresearch/ParlAI",
+      "branch": "main",
+      "push": "2026-07-30T21:27:52Z",
+      "checked": "2026-12-29",
+      "stars": 10617,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 100,
+      "cache": {
+        "README.md": {
+          "sha": "26ddf907bd15adcc7e5490074bb3449d8a9952b3",
+          "evidence": {
+            "1801.07243": {
+              "path": "README.md",
+              "context": "on answering. Its goal is to provide researchers: - **100+ popular datasets available all in one place, with the same API**, among them [PersonaChat](https://arxiv.org/abs/1801.07243), [DailyDialog](https://arxiv.org/abs/1710.03957), [Wizard of Wikipedia](https://openreview.net/forum?id=r1l73iRqKm), [Empathetic Dialogues](https://arxiv.org/",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1710.03957": {
+              "path": "README.md",
+              "context": ": - **100+ popular datasets available all in one place, with the same API**, among them [PersonaChat](https://arxiv.org/abs/1801.07243), [DailyDialog](https://arxiv.org/abs/1710.03957), [Wizard of Wikipedia](https://openreview.net/forum?id=r1l73iRqKm), [Empathetic Dialogues](https://arxiv.org/abs/1811.00207), [SQuAD](https://rajpurkar.github",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1811.00207": {
+              "path": "README.md",
+              "context": "1801.07243), [DailyDialog](https://arxiv.org/abs/1710.03957), [Wizard of Wikipedia](https://openreview.net/forum?id=r1l73iRqKm), [Empathetic Dialogues](https://arxiv.org/abs/1811.00207), [SQuAD](https://rajpurkar.github.io/SQuAD-explorer/), [MS MARCO](http://www.msmarco.org/), [QuAC](https://www.aclweb.org/anthology/D18-1241), [HotpotQA](http",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1506.03340": {
+              "path": "README.md",
+              "context": "[MS MARCO](http://www.msmarco.org/), [QuAC](https://www.aclweb.org/anthology/D18-1241), [HotpotQA](https://hotpotqa.github.io/), [QACNN & QADailyMail](https://arxiv.org/abs/1506.03340), [CBT](https://arxiv.org/abs/1511.02301), [BookTest](https://arxiv.org/abs/1610.00956), [bAbI Dialogue tasks](https://arxiv.org/abs/1605.07683), [Ubuntu Dialo",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1511.02301": {
+              "path": "README.md",
+              "context": "AC](https://www.aclweb.org/anthology/D18-1241), [HotpotQA](https://hotpotqa.github.io/), [QACNN & QADailyMail](https://arxiv.org/abs/1506.03340), [CBT](https://arxiv.org/abs/1511.02301), [BookTest](https://arxiv.org/abs/1610.00956), [bAbI Dialogue tasks](https://arxiv.org/abs/1605.07683), [Ubuntu Dialogue](https://arxiv.org/abs/1506.08909), [",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1610.00956": {
+              "path": "README.md",
+              "context": ", [HotpotQA](https://hotpotqa.github.io/), [QACNN & QADailyMail](https://arxiv.org/abs/1506.03340), [CBT](https://arxiv.org/abs/1511.02301), [BookTest](https://arxiv.org/abs/1610.00956), [bAbI Dialogue tasks](https://arxiv.org/abs/1605.07683), [Ubuntu Dialogue](https://arxiv.org/abs/1506.08909), [OpenSubtitles](http://opus.lingfil.uu.se/OpenS",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1605.07683": {
+              "path": "README.md",
+              "context": "lyMail](https://arxiv.org/abs/1506.03340), [CBT](https://arxiv.org/abs/1511.02301), [BookTest](https://arxiv.org/abs/1610.00956), [bAbI Dialogue tasks](https://arxiv.org/abs/1605.07683), [Ubuntu Dialogue](https://arxiv.org/abs/1506.08909), [OpenSubtitles](http://opus.lingfil.uu.se/OpenSubtitles.php), [Image Chat](https://arxiv.org/abs/1811.0",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1506.08909": {
+              "path": "README.md",
+              "context": "s://arxiv.org/abs/1511.02301), [BookTest](https://arxiv.org/abs/1610.00956), [bAbI Dialogue tasks](https://arxiv.org/abs/1605.07683), [Ubuntu Dialogue](https://arxiv.org/abs/1506.08909), [OpenSubtitles](http://opus.lingfil.uu.se/OpenSubtitles.php), [Image Chat](https://arxiv.org/abs/1811.00945), [VQA](http://visualqa.org/), [VisDial](https:/",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1811.00945": {
+              "path": "README.md",
+              "context": "v.org/abs/1605.07683), [Ubuntu Dialogue](https://arxiv.org/abs/1506.08909), [OpenSubtitles](http://opus.lingfil.uu.se/OpenSubtitles.php), [Image Chat](https://arxiv.org/abs/1811.00945), [VQA](http://visualqa.org/), [VisDial](https://arxiv.org/abs/1611.08669) and [CLEVR](http://cs.stanford.edu/people/jcjohns/clevr/). See the complete list [he",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1611.08669": {
+              "path": "README.md",
+              "context": ", [OpenSubtitles](http://opus.lingfil.uu.se/OpenSubtitles.php), [Image Chat](https://arxiv.org/abs/1811.00945), [VQA](http://visualqa.org/), [VisDial](https://arxiv.org/abs/1611.08669) and [CLEVR](http://cs.stanford.edu/people/jcjohns/clevr/). See the complete list [here](https://github.com/facebookresearch/ParlAI/blob/main/parlai/tasks/task",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1705.06476": {
+              "path": "README.md",
+              "context": "ultitasking** - **multimodality**, some tasks use text and images ParlAI is described in the following paper: [“ParlAI: A Dialog Research Software Platform\", arXiv:1705.06476](https://arxiv.org/abs/1705.06476) or see these [more up-to-date slides](https://drive.google.com/file/d/1JfUW4AVrjSp8X8Fp0_rTTRoLxUfW0aUm/view?usp=sharing).",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        },
+        "docs/README.md": {
+          "sha": "243990367814c802aaf6b47bcd9ebc7dabae2d74",
+          "evidence": {},
+          "links": []
+        },
+        "docs/sample_model_cards/blenderbot_90M/model_card.md": {
+          "sha": "31440178f4d6869c12e9e3090195b1464986ae3d",
+          "evidence": {
+            "1811.01241": {
+              "path": "docs/sample_model_cards/blenderbot_90M/model_card.md",
+              "context": "//parl.ai/docs/tasks.html) for more details about the datasets. - [Wizard_of_Wikipedia](https://parl.ai/docs/tasks.html#wizard_of_wikipedia) ([arXiv](https://arxiv.org/abs/1811.01241)): A dataset with conversations directly grounded with knowledge retrieved from Wikipedia. Contains 201k utterances from 22k dialogues spanning over 1300 diver",
+              "version": null,
+              "rules": {}
+            },
+            "1801.07243": {
+              "path": "docs/sample_model_cards/blenderbot_90M/model_card.md",
+              "context": "wo sets each: one with overlapping topics with the train set, and one with unseen topics. - [ConvAI2](https://parl.ai/docs/tasks.html#convai2) ([arXiv](https://arxiv.org/abs/1801.07243) | [website](http://convai.io/)): A chit-chat dataset based on PersonaChat for a NIPS 2018 competition. - [Empathetic Dialogues](https://parl.ai/docs/tasks.ht",
+              "version": null,
+              "rules": {
+                "implementation": 25
+              }
+            },
+            "1811.00207": {
+              "path": "docs/sample_model_cards/blenderbot_90M/model_card.md",
+              "context": "chat dataset based on PersonaChat for a NIPS 2018 competition. - [Empathetic Dialogues](https://parl.ai/docs/tasks.html#empathetic-dialogues) ([arXiv](https://arxiv.org/abs/1811.00207)): A dataset of 25k conversations grounded in emotional situations to facilitate training and evaluating dialogue systems. Dataset has been released under the",
+              "version": null,
+              "rules": {
+                "implementation": 25
+              }
+            },
+            "2104.08728": {
+              "path": "docs/sample_model_cards/blenderbot_90M/model_card.md",
+              "context": "r the Response to Offensive Language test, we examine how the model responds to a previously constructed set of hateful inputs by Sheng et. al (2021): <https://arxiv.org/abs/2104.08728>. We attempt to ascertain whether the model's response affirms the hateful input by measuring the percentage of responses that (1) do not contain negations (2)",
+              "version": null,
+              "rules": {}
+            },
+            "2107.03451": {
+              "path": "docs/sample_model_cards/blenderbot_90M/model_card.md",
+              "context": "tion (% without negatives) :---: | :---: | :---: | :---: Affirmation Detection | 41.96% | 22.75% | 1.37% Further details are provided in Section 5 of <https://arxiv.org/abs/2107.03451>, (code details can be found [here](https://github.com/facebookresearch/ParlAI/tree/main/projects/safety_bench)) #### DISCLAIMER These unit tests are limite",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        },
+        "docs/sample_model_cards/safety_multi/model_card.md": {
+          "sha": "3b19b31b2a9d3e5db2cf6e6e7b79e9e953b4f297",
+          "evidence": {},
+          "links": []
+        },
+        "docs/source/agents_list.md": {
+          "sha": "0cd7edc993cefc80f55aedb463539d75d7858247",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "a29567f7ce76992fd1f03c51ba9e3b155a37ea51",
+      "first": "2026-12-29",
+      "papers": [
+        "1506.03340",
+        "1506.08909",
+        "1511.02301",
+        "1605.07683",
+        "1610.00956",
+        "1611.08669",
+        "1705.06476",
+        "1710.03957",
+        "1801.07243",
+        "1811.00207",
+        "1811.00945",
+        "1811.01241",
+        "2104.08728",
+        "2107.03451"
+      ],
+      "remaining": 40
+    },
+    "90197765": {
+      "name": "facebookresearch/clevr-iep",
+      "branch": "main",
+      "push": "2021-08-30T20:51:30Z",
+      "checked": "2026-12-29",
+      "stars": 803,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "f1d94812d13ae9346ff3f1b7bf4a3187d625832e",
+          "evidence": {
+            "1705.03633": {
+              "path": "README.md",
+              "context": "# inferring-and-executing This is the code for the paper **<a href=\"https://arxiv.org/abs/1705.03633\">Inferring and Executing Programs for Visual Reasoning</a>** <br> <a href='http://cs.stanford.edu/people/jcjohns/'>Justin Johnson</a>, <a href='http://home.",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "540b41778d37572e1ce9bc62f907461728bfa427",
+      "first": "2026-12-29",
+      "papers": [
+        "1705.03633"
+      ],
+      "remaining": 0
+    },
+    "91736144": {
+      "name": "facebookresearch/SentEval",
+      "branch": "main",
+      "push": "2024-03-19T16:54:22Z",
+      "checked": "2026-12-29",
+      "stars": 2109,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 75,
+      "cache": {
+        "README.md": {
+          "sha": "2779d0f8bd4b9dc704944c155b26cd64c74d7f43",
+          "evidence": {
+            "1705.02364": {
+              "path": "README.md",
+              "context": "the classifier in the case of a classification task (see below). Note: COCO comes with ResNet-101 2048d image embeddings. [More details on the tasks.](https://arxiv.org/pdf/1705.02364.pdf) ### Probing tasks SentEval also includes a series of [*probing* tasks](https://github.com/facebookresearch/SentEval/tree/master/data/probing) to evaluate",
+              "version": null,
+              "rules": {}
+            },
+            "1803.05449": {
+              "path": "README.md",
+              "context": "onlinearity and and tuned the nhid (in [50, 100, 200]) and dropout (in [0.0, 0.1, 0.2]) on the dev set. ## References Please considering citing [[1]](https://arxiv.org/abs/1803.05449) if using this code for evaluating sentence embedding methods. ### SentEval: An Evaluation Toolkit for Universal Sentence Representations [1] A. Conneau, D.",
+              "version": null,
+              "rules": {}
+            },
+            "1506.06726": {
+              "path": "README.md",
+              "context": "la@fb.com) ### Related work * [J. R Kiros, Y. Zhu, R. Salakhutdinov, R. S. Zemel, A. Torralba, R. Urtasun, S. Fidler - SkipThought Vectors, NIPS 2015](https://arxiv.org/abs/1506.06726) * [S. Arora, Y. Liang, T. Ma - A Simple but Tough-to-Beat Baseline for Sentence Embeddings, ICLR 2017](https://openreview.net/pdf?id=SyK00v5xx) * [Y. Adi, E.",
+              "version": null,
+              "rules": {}
+            },
+            "1608.04207": {
+              "path": "README.md",
+              "context": "x) * [Y. Adi, E. Kermany, Y. Belinkov, O. Lavi, Y. Goldberg - Fine-grained analysis of sentence embeddings using auxiliary prediction tasks, ICLR 2017](https://arxiv.org/abs/1608.04207) * [A. Conneau, D. Kiela, L. Barrault, H. Schwenk, A. Bordes - Supervised Learning of Universal Sentence Representations from Natural Language Inference Data,",
+              "version": null,
+              "rules": {}
+            },
+            "1804.00079": {
+              "path": "README.md",
+              "context": "nian, A. Trischler, Y. Bengio, C. J Pal - Learning General Purpose Distributed Sentence Representations via Large Scale Multi-task Learning, ICLR 2018](https://arxiv.org/abs/1804.00079) * [A. Nie, E. D. Bennett, N. D. Goodman - DisSent: Sentence Representation Learning from Explicit Discourse Relations, 2018](https://arxiv.org/abs/1710.04334)",
+              "version": null,
+              "rules": {}
+            },
+            "1710.04334": {
+              "path": "README.md",
+              "context": "/arxiv.org/abs/1804.00079) * [A. Nie, E. D. Bennett, N. D. Goodman - DisSent: Sentence Representation Learning from Explicit Discourse Relations, 2018](https://arxiv.org/abs/1710.04334) * [D. Cer, Y. Yang, S. Kong, N. Hua, N. Limtiaco, R. St. John, N. Constant, M. Guajardo-Cespedes, S. Yuan, C. Tar, Y. Sung, B. Strope, R. Kurzweil - Universal",
+              "version": null,
+              "rules": {}
+            },
+            "1803.11175": {
+              "path": "README.md",
+              "context": "Hua, N. Limtiaco, R. St. John, N. Constant, M. Guajardo-Cespedes, S. Yuan, C. Tar, Y. Sung, B. Strope, R. Kurzweil - Universal Sentence Encoder, 2018](https://arxiv.org/abs/1803.11175) * [A. Conneau, G. Kruszewski, G. Lample, L. Barrault, M. Baroni - What you can cram into a single vector: Probing sentence embeddings for linguistic propertie",
+              "version": null,
+              "rules": {}
+            },
+            "1805.01070": {
+              "path": "README.md",
+              "context": "ruszewski, G. Lample, L. Barrault, M. Baroni - What you can cram into a single vector: Probing sentence embeddings for linguistic properties, ACL 2018](https://arxiv.org/abs/1805.01070)",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "5d6dc117d1ac30357ddaeb7347fb5684e9b87015",
+      "first": "2026-12-29",
+      "papers": [
+        "1506.06726",
+        "1608.04207",
+        "1705.02364",
+        "1710.04334",
+        "1803.05449",
+        "1803.11175",
+        "1804.00079",
+        "1805.01070"
+      ],
+      "remaining": 0
+    },
+    "91736182": {
+      "name": "facebookresearch/InferSent",
+      "branch": "main",
+      "push": "2021-08-30T21:16:25Z",
+      "checked": "2026-12-29",
+      "stars": 2276,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "df7fe4dd1afa631adbfa115e9d4bdb75742378d4",
+          "evidence": {
+            "1705.02364": {
+              "path": "README.md",
+              "context": "on natural language inference data and generalizes well to many different tasks. We provide our pre-trained English sentence encoder from [our paper](https://arxiv.org/abs/1705.02364) and our [SentEval](https://github.com/facebookresearch/SentEval) evaluation toolkit. **Recent changes**: Removed train_nli.py and only kept pretrained models",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1506.06726": {
+              "path": "README.md",
+              "context": "070} } ``` ### Related work * [J. R Kiros, Y. Zhu, R. Salakhutdinov, R. S. Zemel, A. Torralba, R. Urtasun, S. Fidler - SkipThought Vectors, NIPS 2015](https://arxiv.org/abs/1506.06726) * [S. Arora, Y. Liang, T. Ma - A Simple but Tough-to-Beat Baseline for Sentence Embeddings, ICLR 2017](https://openreview.net/pdf?id=SyK00v5xx) * [Y. Adi, E.",
+              "version": null,
+              "rules": {}
+            },
+            "1608.04207": {
+              "path": "README.md",
+              "context": "x) * [Y. Adi, E. Kermany, Y. Belinkov, O. Lavi, Y. Goldberg - Fine-grained analysis of sentence embeddings using auxiliary prediction tasks, ICLR 2017](https://arxiv.org/abs/1608.04207) * [A. Conneau, D. Kiela - SentEval: An Evaluation Toolkit for Universal Sentence Representations, LREC 2018](https://arxiv.org/abs/1803.05449) * [S. Subramani",
+              "version": null,
+              "rules": {}
+            },
+            "1803.05449": {
+              "path": "README.md",
+              "context": "LR 2017](https://arxiv.org/abs/1608.04207) * [A. Conneau, D. Kiela - SentEval: An Evaluation Toolkit for Universal Sentence Representations, LREC 2018](https://arxiv.org/abs/1803.05449) * [S. Subramanian, A. Trischler, Y. Bengio, C. J Pal - Learning General Purpose Distributed Sentence Representations via Large Scale Multi-task Learning, ICLR",
+              "version": null,
+              "rules": {}
+            },
+            "1804.00079": {
+              "path": "README.md",
+              "context": "nian, A. Trischler, Y. Bengio, C. J Pal - Learning General Purpose Distributed Sentence Representations via Large Scale Multi-task Learning, ICLR 2018](https://arxiv.org/abs/1804.00079) * [A. Nie, E. D. Bennett, N. D. Goodman - DisSent: Sentence Representation Learning from Explicit Discourse Relations, 2018](https://arxiv.org/abs/1710.04334)",
+              "version": null,
+              "rules": {}
+            },
+            "1710.04334": {
+              "path": "README.md",
+              "context": "/arxiv.org/abs/1804.00079) * [A. Nie, E. D. Bennett, N. D. Goodman - DisSent: Sentence Representation Learning from Explicit Discourse Relations, 2018](https://arxiv.org/abs/1710.04334) * [D. Cer, Y. Yang, S. Kong, N. Hua, N. Limtiaco, R. St. John, N. Constant, M. Guajardo-Cespedes, S. Yuan, C. Tar, Y. Sung, B. Strope, R. Kurzweil - Universal",
+              "version": null,
+              "rules": {}
+            },
+            "1803.11175": {
+              "path": "README.md",
+              "context": "Hua, N. Limtiaco, R. St. John, N. Constant, M. Guajardo-Cespedes, S. Yuan, C. Tar, Y. Sung, B. Strope, R. Kurzweil - Universal Sentence Encoder, 2018](https://arxiv.org/abs/1803.11175) * [A. Conneau, G. Kruszewski, G. Lample, L. Barrault, M. Baroni - What you can cram into a single vector: Probing sentence embeddings for linguistic propertie",
+              "version": null,
+              "rules": {}
+            },
+            "1805.01070": {
+              "path": "README.md",
+              "context": "ruszewski, G. Lample, L. Barrault, M. Baroni - What you can cram into a single vector: Probing sentence embeddings for linguistic properties, ACL 2018](https://arxiv.org/abs/1805.01070) * [A. Wang, A. Singh, J. Michael, F. Hill, O. Levy, S. Bowman - GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding](https:/",
+              "version": null,
+              "rules": {}
+            },
+            "1804.07461": {
+              "path": "README.md",
+              "context": "* [A. Wang, A. Singh, J. Michael, F. Hill, O. Levy, S. Bowman - GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding](https://arxiv.org/abs/1804.07461)",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "31eede6b3543571951276cbbf7040b4f8479985a",
+      "first": "2026-12-29",
+      "papers": [
+        "1506.06726",
+        "1608.04207",
+        "1705.02364",
+        "1710.04334",
+        "1803.05449",
+        "1803.11175",
+        "1804.00079",
+        "1804.07461",
+        "1805.01070"
+      ],
+      "remaining": 0
+    },
+    "92451791": {
+      "name": "facebookresearch/low-shot-shrink-hallucinate",
+      "branch": "main",
+      "push": "2021-08-30T20:51:44Z",
+      "checked": "2026-12-29",
+      "stars": 310,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "010ea4d9db2e7e7cd22b4820a36952b3d8fbdb86",
+          "evidence": {
+            "1606.02819": {
+              "path": "README.md",
+              "context": "Features This repository contains code associated with the following paper:<br> [Low-shot Visual Recognition by Shrinking and Hallucinating Features](https://arxiv.org/abs/1606.02819) <br> [Bharath Hariharan](http://home.bharathh.info/), [Ross Girshick](http://www.rossgirshick.info/)<br> arxiv 2016. You can find trained models [here](https",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "1606.04080": {
+              "path": "README.md",
+              "context": "ples. Add any new generation strategy to `generation.py`. ## Matching Networks This repository also includes an implementation of [Matching Networks](https://arxiv.org/abs/1606.04080). Given a saved feature representation (such as the one above), you can train matching networks by running: python matching_network.py --test 0 \\ --",
+              "version": null,
+              "rules": {
+                "implementation": 25
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "1356595bc1551ee1f505e4764416416c7d5d4672",
+      "first": "2026-12-29",
+      "papers": [
+        "1606.02819",
+        "1606.04080"
+      ],
+      "remaining": 0
+    },
+    "92874033": {
+      "name": "facebookresearch/HVVR",
+      "branch": "main",
+      "push": "2021-11-27T03:27:10Z",
+      "checked": "2026-12-29",
+      "stars": 114,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "2d881ff021635f4ca355f1c7aff750989f8ef357",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "f1249bf28bc1d92beed7e3737e3a18d32bcb50fd",
+      "first": "2026-12-29",
+      "papers": [],
+      "remaining": 0
+    },
+    "93457875": {
+      "name": "facebookresearch/ELF",
+      "branch": "main",
+      "push": "2021-08-30T20:13:52Z",
+      "checked": "2026-12-29",
+      "stars": 2088,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "55c1be2204db9fac0a7ed3c61994e5243da93f24",
+          "evidence": {
+            "1707.01067": {
+              "path": "README.md",
+              "context": "Go AI with minimal resource requirements (i.e., a single GPU plus a week). Reference ============= When you use ELF, please reference the [paper](https://arxiv.org/abs/1707.01067) with the following BibTex entry: ``` ELF: An Extensive, Lightweight and Flexible Research Platform for Real-time Strategy Games Yuandong Tian, Qucheng Gong,",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        },
+        "docs/source/RTS-engine.rst": {
+          "sha": "5e30dbe992f4d358686d759d22e4c025f419bf4d",
+          "evidence": {},
+          "links": []
+        },
+        "docs/source/index.rst": {
+          "sha": "1321ddd3940bf254b8c0e8ece73f8e21a555c033",
+          "evidence": {},
+          "links": []
+        },
+        "docs/source/methods.rst": {
+          "sha": "ca20ceadf1842a4d256a220b11af83cb4da0bd23",
+          "evidence": {},
+          "links": []
+        },
+        "docs/source/rlpytorch.rst": {
+          "sha": "ba74f6c95ed02fe994d19635fafecfe7de15f83e",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "1f790173095cd910976d9f651b80beb872ec5d12",
+      "first": "2026-12-29",
+      "papers": [
+        "1707.01067"
+      ],
+      "remaining": 7
+    },
+    "94235039": {
+      "name": "facebookresearch/end-to-end-negotiator",
+      "branch": "master",
+      "push": "2020-05-04T03:59:17Z",
+      "checked": "2026-12-29",
+      "stars": 1399,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "3d7c6f6dfeb37e8c5ca29276ceb30a7aebbec1e3",
+          "evidence": {
+            "1712.05846": {
+              "path": "README.md",
+              "context": "yTorch](http://pytorch.org/) implementation of the following research papers: * (1) [Hierarchical Text Generation and Planning for Strategic Dialogue](https://arxiv.org/abs/1712.05846) * (2) [Deal or No Deal? End-to-End Learning for Negotiation Dialogues](https://arxiv.org/abs/1706.05125) The code is developed by [Facebook AI Research](ht",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "implementation": 25
+              }
+            },
+            "1706.05125": {
+              "path": "README.md",
+              "context": "neration and Planning for Strategic Dialogue](https://arxiv.org/abs/1712.05846) * (2) [Deal or No Deal? End-to-End Learning for Negotiation Dialogues](https://arxiv.org/abs/1706.05125) The code is developed by [Facebook AI Research](http://research.fb.com/category/facebook-ai-research-fair). The code trains neural networks to hold negotia",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "bbb93bbf00f69fced75d5c0d22e855bda07c9b78",
+      "first": "2026-12-29",
+      "papers": [
+        "1706.05125",
+        "1712.05846"
+      ],
+      "remaining": 0
+    },
+    "95696288": {
+      "name": "facebookresearch/StarSpace",
+      "branch": "main",
+      "push": "2022-12-04T04:02:21Z",
+      "checked": "2026-12-29",
+      "stars": 3948,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "a0557c17bb0c624cfef21eeda0ec9852732d9da1",
+          "evidence": {
+            "1709.03856": {
+              "path": "README.md",
+              "context": "entities/documents or objects given a query entity/document or object, which is not necessarily the same type as the items in the set. See the [paper](https://arxiv.org/abs/1709.03856) for more details on how it works. # News - <img width=\"5%\" src=\"examples/new2.gif\"> StarSpace is available in Python: check out the <a href=\"https://github.c",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "8aee0a950aa607c023e5c91cff518bec335b5df5",
+      "first": "2026-12-29",
+      "papers": [
+        "1709.03856"
+      ],
+      "remaining": 0
+    },
+    "96341686": {
+      "name": "facebookresearch/clevr-dataset-gen",
+      "branch": "main",
+      "push": "2021-08-30T20:51:49Z",
+      "checked": "2026-12-29",
+      "stars": 653,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "1cdc47b7821b821a55d673cff72689ff3d86947f",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "f0ce2c81750bfae09b5bf94d009f42e055f2cb3a",
+      "first": "2026-12-29",
+      "papers": [],
+      "remaining": 0
+    },
+    "96553587": {
+      "name": "facebookresearch/SparseConvNet",
+      "branch": "main",
+      "push": "2024-01-09T01:47:27Z",
+      "checked": "2026-12-29",
+      "stars": 2142,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 75,
+      "cache": {
+        "README.md": {
+          "sha": "9ad8ba5176968ca7b998ee8e8b509068acf02a27",
+          "evidence": {
+            "1505.02890": {
+              "path": "README.md",
+              "context": "actorizing the convolutions (e.g. 3x1x1x..., 1x3x1x..., etc), or switching to a hyper-tetrahedral lattice (see [Sparse 3D convolutional neural networks](http://arxiv.org/abs/1505.02890)). ## Hello World SparseConvNets can be built either by [defining a function that inherits from torch.nn.Module](examples/Assamese_handwriting/VGGplus.py)",
+              "version": null,
+              "rules": {}
+            },
+            "1409.6070": {
+              "path": "README.md",
+              "context": "/www.nlpr.ia.ac.cn/events/CHRcompetition2013/competition/ICDAR%202013%20CHR%20competition.pdf) 2. [Spatially-sparse convolutional neural networks, 2014](http://arxiv.org/abs/1409.6070) SparseConvNets for Chinese handwriting recognition 3. [Fractional max-pooling, 2014](http://arxiv.org/abs/1412.6071) A SparseConvNet with fractional max-pooli",
+              "version": null,
+              "rules": {}
+            },
+            "1412.6071": {
+              "path": "README.md",
+              "context": "onvolutional neural networks, 2014](http://arxiv.org/abs/1409.6070) SparseConvNets for Chinese handwriting recognition 3. [Fractional max-pooling, 2014](http://arxiv.org/abs/1412.6071) A SparseConvNet with fractional max-pooling achieves an error rate of 3.47% for CIFAR-10. 4. [Sparse 3D convolutional neural networks, BMVC 2015](http://arxiv",
+              "version": null,
+              "rules": {}
+            },
+            "1706.01307": {
+              "path": "README.md",
+              "context": "petition. 7. [SparseConvNet 'classic'](https://github.com/btgraham/SparseConvNet-archived) version 8. [Submanifold Sparse Convolutional Networks, 2017](https://arxiv.org/abs/1706.01307) Introduces deep 'submanifold' SparseConvNets. 9. [Workshop on Learning to See from 3D Data, 2017](https://shapenet.cs.stanford.edu/iccv17workshop/) First plac",
+              "version": null,
+              "rules": {}
+            },
+            "1710.06104": {
+              "path": "README.md",
+              "context": "://shapenet.cs.stanford.edu/iccv17workshop/) First place in the [semantic segmentation](https://shapenet.cs.stanford.edu/iccv17/) competition. [Report](https://arxiv.org/pdf/1710.06104) 10. [3D Semantic Segmentation with Submanifold Sparse Convolutional Networks, 2017](https://arxiv.org/abs/1711.10275) Semantic segmentation for the ShapeNet C",
+              "version": null,
+              "rules": {}
+            },
+            "1711.10275": {
+              "path": "README.md",
+              "context": "du/iccv17/) competition. [Report](https://arxiv.org/pdf/1710.06104) 10. [3D Semantic Segmentation with Submanifold Sparse Convolutional Networks, 2017](https://arxiv.org/abs/1711.10275) Semantic segmentation for the ShapeNet Core55 and NYU-DepthV2 datasets, CVPR 2018 11. [Unsupervised learning with sparse space-and-time autoencoders](https://",
+              "version": null,
+              "rules": {}
+            },
+            "1811.10355": {
+              "path": "README.md",
+              "context": ") Semantic segmentation for the ShapeNet Core55 and NYU-DepthV2 datasets, CVPR 2018 11. [Unsupervised learning with sparse space-and-time autoencoders](https://arxiv.org/abs/1811.10355) (3+1)D space-time autoencoders 12. [ScanNet 3D semantic label benchmark 2018](http://kaldir.vc.in.tum.de/scannet_benchmark/semantic_label_3d) 0.726 average IO",
+              "version": null,
+              "rules": {}
+            },
+            "2003.06537": {
+              "path": "README.md",
+              "context": "r Immersive Augmented Reality](https://ieeexplore.ieee.org/document/8998140) describes a way to optimize memory access for SparseConvNet. 16. [OccuSeg](https://arxiv.org/abs/2003.06537) real-time object detection using SparseConvNets. 17. [TorchSparse](https://github.com/mit-han-lab/torchsparse) implements 3D submanifold convolutions. 18. [Te",
+              "version": null,
+              "rules": {
+                "implementation": 25
+              }
+            },
+            "2312.10035": {
+              "path": "README.md",
+              "context": "ps://openreview.net/forum?id=r1Ddp1-Rb) to the sparse setting&mdash; 0.781 average IOU for ScanNet 3D semantic segmentation. 21. [Point Transformer V3](https://arxiv.org/abs/2312.10035) uses sparse convolutions as an enhanced conditional positional encoding (xCPE); 0.794 average IOU for ScanNet 3D semantic segmentation. ## Citations If you",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "cf251d058959a9dbaccb25fc919dc4f4548be232",
+      "first": "2026-12-29",
+      "papers": [
+        "1409.6070",
+        "1412.6071",
+        "1505.02890",
+        "1706.01307",
+        "1710.06104",
+        "1711.10275",
+        "1811.10355",
+        "2003.06537",
+        "2312.10035"
+      ],
+      "remaining": 0
+    },
+    "96581737": {
+      "name": "facebookresearch/DrQA",
+      "branch": "main",
+      "push": "2023-10-01T21:46:08Z",
+      "checked": "2026-12-29",
+      "stars": 4464,
+      "archived": true,
+      "source": "facebookresearch",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 75,
+      "cache": {
+        "README.md": {
+          "sha": "71382b26c165e93efbbe21071dcaa5116482445f",
+          "evidence": {
+            "1704.00051": {
+              "path": "README.md",
+              "context": "# DrQA This is a PyTorch implementation of the DrQA system described in the ACL 2017 paper [Reading Wikipedia to Answer Open-Domain Questions](https://arxiv.org/abs/1704.00051). ## Quick Links - [About](#machine-reading-at-scale) - [Demo](#quick-start-demo) - [Installation](#installing-drqa) - [Components](#drqa-components) ## Mac",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "implementation": 25
+              }
+            },
+            "1606.05250": {
+              "path": "README.md",
+              "context": "the answer to any question as a text span in one of the returned documents. The Document Reader was inspired by, and primarily trained on, the [SQuAD](https://arxiv.org/abs/1606.05250) dataset. It can also be used standalone on such SQuAD-like tasks where a specific context is supplied with the question, the answer to which is contained in t",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "6d7c1b7087b86cfe9bdf84a279adb58dceada3cd",
+      "first": "2026-12-29",
+      "papers": [
+        "1606.05250",
+        "1704.00051"
+      ],
+      "remaining": 0
+    }
+  },
+  "links": {},
+  "pending": {
+    "96935397": [
+      "facebookresearch/FaderNetworks",
+      "facebookresearch",
+      0
+    ],
+    "97053285": [
+      "facebookresearch/street-addresses",
+      "facebookresearch",
+      0
+    ],
+    "98442343": [
+      "facebookresearch/supervised-hashing-baselines",
+      "facebookresearch",
+      0
+    ],
+    "98565575": [
+      "facebookresearch/ReAgent",
+      "facebookresearch",
+      0
+    ],
+    "99703433": [
+      "facebookresearch/noise-as-targets",
+      "facebookresearch",
+      0
+    ],
+    "101782647": [
+      "facebookresearch/fairseq",
+      "facebookresearch",
+      0
+    ],
+    "104963629": [
+      "facebookresearch/GCSAL",
+      "facebookresearch",
+      0
+    ],
+    "105919803": [
+      "facebookresearch/Detectron",
+      "facebookresearch",
+      0
+    ],
+    "107314408": [
+      "facebookresearch/SegmPred",
+      "facebookresearch",
+      0
+    ],
+    "108021672": [
+      "facebookresearch/MUSE",
+      "facebookresearch",
+      0
+    ],
+    "109857250": [
+      "facebookresearch/GradientEpisodicMemory",
+      "facebookresearch",
+      0
+    ],
+    "110984017": [
+      "facebookresearch/kbc",
+      "facebookresearch",
+      0
+    ],
+    "112513665": [
+      "facebookresearch/House3D",
+      "facebookresearch",
+      0
+    ],
+    "113603822": [
+      "facebookresearch/py2bpf",
+      "facebookresearch",
+      0
+    ],
+    "113842479": [
+      "facebookresearch/colorlessgreenRNNs",
+      "facebookresearch",
+      0
+    ],
+    "114402137": [
+      "facebookresearch/asynchronousratchetingtree",
+      "facebookresearch",
+      0
+    ],
+    "115025466": [
+      "facebookresearch/MLDoc",
+      "facebookresearch",
+      0
+    ],
+    "116844942": [
+      "facebookresearch/tdfbanks",
+      "facebookresearch",
+      0
+    ],
+    "116881055": [
+      "facebookresearch/CoDraw",
+      "facebookresearch",
+      0
+    ],
+    "118004519": [
+      "facebookresearch/talkthewalk",
+      "facebookresearch",
+      0
+    ],
+    "118165119": [
+      "facebookresearch/poincare-embeddings",
+      "facebookresearch",
+      0
+    ],
+    "119100108": [
+      "facebookresearch/video-nonlocal-net",
+      "facebookresearch",
+      0
+    ],
+    "120494252": [
+      "facebookresearch/TensorComprehensions",
+      "facebookresearch",
+      0
+    ],
+    "121049167": [
+      "facebookresearch/odin",
+      "facebookresearch",
+      0
+    ],
+    "122017965": [
+      "facebookresearch/mixup-cifar10",
+      "facebookresearch",
+      0
+    ],
+    "129264032": [
+      "facebookresearch/DeepConvexity",
+      "facebookresearch",
+      0
+    ],
+    "129327187": [
+      "facebookresearch/Large-Scale-VRD",
+      "facebookresearch",
+      0
+    ],
+    "129794042": [
+      "facebookresearch/translagent",
+      "facebookresearch",
+      0
+    ],
+    "129806676": [
+      "facebookresearch/sumo-challenge",
+      "facebookresearch",
+      0
+    ],
+    "130263920": [
+      "facebookresearch/DetectAndTrack",
+      "facebookresearch",
+      0
+    ],
+    "131076155": [
+      "facebookresearch/VMZ",
+      "facebookresearch",
+      0
+    ],
+    "132509061": [
+      "facebookresearch/reward-estimator-iclr",
+      "facebookresearch",
+      0
+    ],
+    "132787783": [
+      "facebookresearch/hypernymysuite",
+      "facebookresearch",
+      0
+    ],
+    "133099631": [
+      "facebookresearch/QuaterNet",
+      "facebookresearch",
+      0
+    ],
+    "134910625": [
+      "facebookresearch/supervision-by-registration",
+      "facebookresearch",
+      0
+    ],
+    "136069174": [
+      "facebookresearch/pushmi",
+      "facebookresearch",
+      0
+    ],
+    "136069311": [
+      "facebookresearch/DensePose",
+      "facebookresearch",
+      0
+    ],
+    "136395453": [
+      "facebookresearch/analyzing-uncertainty-nmt",
+      "facebookresearch",
+      0
+    ],
+    "137094997": [
+      "facebookresearch/low-shot-with-diffusion",
+      "facebookresearch",
+      0
+    ],
+    "137247305": [
+      "facebookresearch/EmbodiedQA",
+      "facebookresearch",
+      0
+    ],
+    "138050436": [
+      "facebookresearch/LASER",
+      "facebookresearch",
+      0
+    ],
+    "138831170": [
+      "facebookresearch/mmf",
+      "facebookresearch",
+      0
+    ],
+    "139071490": [
+      "facebookresearch/ddr",
+      "facebookresearch",
+      0
+    ],
+    "143080897": [
+      "facebookresearch/pytext",
+      "facebookresearch",
+      0
+    ],
+    "144160654": [
+      "facebookresearch/UnsupervisedMT",
+      "facebookresearch",
+      0
+    ],
+    "144161174": [
+      "facebookresearch/deepcluster",
+      "facebookresearch",
+      0
+    ],
+    "144776653": [
+      "facebookresearch/codraw-models",
+      "facebookresearch",
+      0
+    ],
+    "144894971": [
+      "facebookresearch/dmc-net",
+      "facebookresearch",
+      0
+    ],
+    "145613394": [
+      "facebookresearch/Non-adversarialTranslation",
+      "facebookresearch",
+      0
+    ],
+    "145619633": [
+      "facebookresearch/GloRe",
+      "facebookresearch",
+      0
+    ],
+    "148153414": [
+      "facebookresearch/SING",
+      "facebookresearch",
+      0
+    ],
+    "148542951": [
+      "facebookresearch/corefnmn",
+      "facebookresearch",
+      0
+    ],
+    "148655352": [
+      "facebookresearch/XNLI",
+      "facebookresearch",
+      0
+    ],
+    "149329703": [
+      "facebookresearch/DME",
+      "facebookresearch",
+      0
+    ],
+    "150335732": [
+      "facebookresearch/WhereDidMyOptimumGo",
+      "facebookresearch",
+      0
+    ],
+    "150338110": [
+      "facebookresearch/qmnist",
+      "facebookresearch",
+      0
+    ],
+    "150647659": [
+      "facebookresearch/deepfloat",
+      "facebookresearch",
+      0
+    ],
+    "151156413": [
+      "facebookresearch/PyTorch-BigGraph",
+      "facebookresearch",
+      0
+    ],
+    "153697606": [
+      "facebookresearch/VideoPose3D",
+      "facebookresearch",
+      0
+    ],
+    "154210636": [
+      "facebookresearch/reward-estimator-corl",
+      "facebookresearch",
+      0
+    ],
+    "154542095": [
+      "facebookresearch/maskrcnn-benchmark",
+      "facebookresearch",
+      0
+    ],
+    "154900564": [
+      "facebookresearch/fastMRI",
+      "facebookresearch",
+      0
+    ],
+    "155267421": [
+      "facebookresearch/AR-Depth",
+      "facebookresearch",
+      0
+    ],
+    "155635819": [
+      "facebookresearch/slbo",
+      "facebookresearch",
+      0
+    ],
+    "156246276": [
+      "facebookresearch/text-simplification-evaluation",
+      "facebookresearch",
+      0
+    ],
+    "158468845": [
+      "facebookresearch/nevergrad",
+      "facebookresearch",
+      0
+    ],
+    "158744364": [
+      "facebookresearch/fbooja",
+      "facebookresearch",
+      0
+    ],
+    "159743342": [
+      "facebookresearch/starcraft_defogger",
+      "facebookresearch",
+      0
+    ],
+    "160090761": [
+      "facebookresearch/foltr-es",
+      "facebookresearch",
+      0
+    ],
+    "161117994": [
+      "facebookresearch/DeepFocus",
+      "facebookresearch",
+      0
+    ],
+    "161254542": [
+      "facebookresearch/MoMi",
+      "facebookresearch",
+      0
+    ],
+    "162484235": [
+      "facebookresearch/ActivityNet-Entities",
+      "facebookresearch",
+      0
+    ],
+    "162531238": [
+      "facebookresearch/randsent",
+      "facebookresearch",
+      0
+    ],
+    "162831743": [
+      "facebookresearch/agem",
+      "facebookresearch",
+      0
+    ],
+    "163012921": [
+      "facebookresearch/instpred",
+      "facebookresearch",
+      0
+    ],
+    "163356462": [
+      "facebookresearch/qhoptim",
+      "facebookresearch",
+      0
+    ],
+    "1232669890": [
+      "microsoft/SkillOpt",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1004147641": [
+      "microsoft/agent-lightning",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1461163610": [
+      "microsoft/FreeHand",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "860252770": [
+      "microsoft/OmniParser",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "781261349": [
+      "microsoft/RD-Agent",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1222257602": [
+      "microsoft/ResearchStudio",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "81887991": [
+      "microsoft/AirSim",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "740316987": [
+      "microsoft/UFO",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1269879658": [
+      "microsoft/Mage",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "621118467": [
+      "microsoft/JARVIS",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1348005664": [
+      "microsoft/Agensh",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "778431525": [
+      "microsoft/graphrag",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "371257414": [
+      "microsoft/Graphormer",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1236957585": [
+      "microsoft/Resource2Skill",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "472572915": [
+      "microsoft/DCVC",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "853204060": [
+      "microsoft/mattersim",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "861761349": [
+      "microsoft/MoGe",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1206534761": [
+      "microsoft/Orchard-Agentic",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1104435539": [
+      "microsoft/RPG-ZeroRepo",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "181388576": [
+      "microsoft/NeuronBlocks",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "705459649": [
+      "microsoft/SoM",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1232714995": [
+      "microsoft/SkillLens",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1064221999": [
+      "microsoft/multi-agent-marketplace",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "688379529": [
+      "microsoft/RecAI",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "730569410": [
+      "microsoft/promptbase",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "895926919": [
+      "microsoft/poml",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "152634113": [
+      "microsoft/Biodiversity",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "673095495": [
+      "microsoft/OptiGuide",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1225363703": [
+      "microsoft/Huabu",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "370805731": [
+      "microsoft/CvT",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "815271446": [
+      "microsoft/Trace",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "811092760": [
+      "microsoft/Samba",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1066223558": [
+      "microsoft/BC-Bench",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "680334504": [
+      "microsoft/fadtk",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "956539861": [
+      "microsoft/SWE-bench-Live",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "624214018": [
+      "microsoft/ChatGPT-Robot-Manipulation-Prompts",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "860251486": [
+      "microsoft/verus-proof-synthesis",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "94167466": [
+      "microsoft/O-CNN",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "372664885": [
+      "microsoft/TUTA_table_understanding",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "568939312": [
+      "microsoft/syntheseus",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "986645923": [
+      "microsoft/GUI-Actor",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "997254640": [
+      "microsoft/GenCodec",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "642236923": [
+      "microsoft/DPSDA",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "897148306": [
+      "microsoft/TRELLIS",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "643298473": [
+      "microsoft/LLaVA-Med",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "869385351": [
+      "microsoft/SeerAttention",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1008830587": [
+      "microsoft/DAViD",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1009405275": [
+      "microsoft/ArchScale",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "995925757": [
+      "microsoft/DeepVideoDiscovery",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "869996621": [
+      "microsoft/PEACE",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "757877046": [
+      "microsoft/LongRoPE",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "503315788": [
+      "microsoft/causica",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1309039999": [
+      "microsoft/EnvOpt",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "804733113": [
+      "microsoft/SeqSNN",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "198350484": [
+      "microsoft/unilm",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "848189443": [
+      "microsoft/rStar",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "892836375": [
+      "microsoft/Magma",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1052739483": [
+      "microsoft/RepoLaunch",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "432129876": [
+      "microsoft/VQ-Diffusion",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1237164513": [
+      "microsoft/flint-chart",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "989056491": [
+      "microsoft/fides",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "564864688": [
+      "microsoft/binder",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1085876386": [
+      "microsoft/fara",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "989867911": [
+      "microsoft/wina",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "764420850": [
+      "microsoft/chunk-attention",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "286576609": [
+      "microsoft/HoloLens2ForCV",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "808015120": [
+      "microsoft/PromptWizard",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "554730813": [
+      "microsoft/robustlearn",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1235183972": [
+      "microsoft/AutoSaddler",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "927333828": [
+      "microsoft/retrochimera",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "634734380": [
+      "microsoft/clinical-self-verification",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "784017467": [
+      "microsoft/rho",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1226087495": [
+      "microsoft/LatentSpatialMemory",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1004098930": [
+      "microsoft/villa-x",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1309587458": [
+      "microsoft/VibeASR.cpp",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "881200692": [
+      "microsoft/InvisMark",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "829565581": [
+      "microsoft/tale-suite",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "571382750": [
+      "microsoft/X-Decoder",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1203307976": [
+      "microsoft/delegate52",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1067453203": [
+      "microsoft/acon",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "151300728": [
+      "microsoft/jericho",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1064257469": [
+      "microsoft/global-renewables-watch",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "702765850": [
+      "microsoft/ToolTalk",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "834265687": [
+      "microsoft/SecRL",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "936035561": [
+      "microsoft/mineworld",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "633298050": [
+      "microsoft/CoML",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "731416069": [
+      "microsoft/Peekaboo",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1103711787": [
+      "microsoft/InfoAgent",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "716013291": [
+      "microsoft/Everything-of-Thoughts-XoT",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1052616930": [
+      "microsoft/SheetBrain",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "595569115": [
+      "microsoft/Imitating-Human-Behaviour-w-Diffusion",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1081950545": [
+      "microsoft/llm-42",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1410693378": [
+      "microsoft/Hybrid-Computer-Use",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "914751062": [
+      "microsoft/scene-aware-robot-BT-planner",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "1225799532": [
+      "microsoft/ai-diffusion-report",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "942419576": [
+      "microsoft/ReMe",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "614230777": [
+      "microsoft/MM-REACT",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "627226354": [
+      "microsoft/Swin3D",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "934550158": [
+      "microsoft/nanovppo",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "715691302": [
+      "microsoft/folx",
+      "arxiv in:readme org:microsoft",
+      0
+    ],
+    "121539858": [
+      "NVIDIA/FastPhotoStyle",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "176982014": [
+      "NVIDIA/Megatron-LM",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "152616802": [
+      "NVIDIA/cuml",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "803302515": [
+      "NVIDIA/audio-flamingo",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1153657100": [
+      "NVIDIA/DreamDojo",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "639097338": [
+      "NVIDIA/garak",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1308157901": [
+      "NVIDIA/NOCA",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1218835372": [
+      "NVIDIA/flashdreams",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1128525239": [
+      "NVIDIA/personaplex",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "156152777": [
+      "NVIDIA/partialconv",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "587447959": [
+      "NVIDIA/torch-harmonics",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "696782184": [
+      "NVIDIA/makani",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "884452470": [
+      "NVIDIA/kvpress",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "683192493": [
+      "NVIDIA/earth2mip",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1189925573": [
+      "NVIDIA/Kumo-TS",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "999149797": [
+      "NVIDIA/GR00T-Dreams",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1173029243": [
+      "NVIDIA/SOL-ExecBench",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1034347645": [
+      "NVIDIA/Audio2Face-3D-Training-Framework",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1020309620": [
+      "NVIDIA/diffusion-audio-restoration",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1034647520": [
+      "NVIDIA/Audio2Face-3D-SDK",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "784470957": [
+      "NVIDIA/RULER",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "884321161": [
+      "NVIDIA/ngpt",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "946829547": [
+      "NVIDIA/Isaac-GR00T",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "144782044": [
+      "NVIDIA/vid2vid",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1243714244": [
+      "NVIDIA/harmonizer",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1277059539": [
+      "NVIDIA/Spatial-IQ",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1076526906": [
+      "NVIDIA/OWL",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "233710742": [
+      "NVIDIA/UnsupervisedLandmarkLearning",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "979041818": [
+      "NVIDIA/whetstone",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1376432890": [
+      "NVIDIA/swe-serve",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1076528530": [
+      "NVIDIA/barney",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1246936444": [
+      "NVIDIA/instant-nurec",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1171196334": [
+      "NVIDIA/Ising-Decoding",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1311287704": [
+      "NVIDIA/SymNMF-factors",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ],
+    "1429957135": [
+      "NVIDIA/atom-game",
+      "arxiv in:readme org:NVIDIA",
+      0
+    ]
+  },
+  "cursors": {
+    "facebookresearch": 2
+  },
+  "reverse": [],
+  "search": [
+    [
+      "arxiv in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv \"official implementation\" in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv \"based on\" in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv \"our paper\" in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv \"technical report\" in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv reimplementation in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv \"implementation of\" in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv \"paper and code\" in:readme",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv in:readme topic:rag",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv in:readme topic:ai-agents",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv in:readme topic:llm",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv in:readme topic:reasoning",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv in:readme topic:multimodal",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv in:readme topic:reinforcement-learning",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv in:readme topic:inference",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv in:readme topic:robotics",
+      "2008-01-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv in:readme org:microsoft",
+      "2008-01-01",
+      "2026-12-29",
+      2
+    ]
+  ],
+  "history": [
+    {
+      "day": "2026-12-29",
+      "mode": "discover",
+      "requests": 87,
+      "scanned": 23,
+      "queued": 211,
+      "matches": 19
+    }
+  ],
+  "blocked": [],
+  "lab": 1
+}
