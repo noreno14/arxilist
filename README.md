@@ -14,14 +14,14 @@ Software that implements or builds on research it explicitly cites on arXiv.
 
 [![Refresh](https://github.com/noreno14/arxilist/actions/workflows/refresh.yml/badge.svg)](https://github.com/noreno14/arxilist/actions/workflows/refresh.yml)
 
-Last scan 2026-12-29T20:39:26+00:00 · [run](https://github.com/noreno14/arxilist/actions/runs/52609030751)
+Last scan 2026-12-29T20:42:36+00:00 · [run](https://github.com/noreno14/arxilist/actions/runs/52609554459)
 
 ~~~text
 Reviewed matches    [#...............] 5/62
 Live citations*     [################] 5/5
 With arXiv IDs      [###########.....] 62/93
 Pushed in 30d       [####............] 15/62
-New matches +57   README changes 0
+New matches +0   README changes 0
 ~~~
 
 *Live citations count unarchived projects whose README still contains the selected ID. Paper availability is unchecked.
