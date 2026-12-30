@@ -558,7 +558,206 @@
     "anchen1011/fireact": "701868592",
     "zichengxu/decoding-tree-sketching": "1081581967",
     "fannie1208/w4s": "961204508",
-    "fscdc/dvoting": "1151101945"
+    "fscdc/dvoting": "1151101945",
+    "tayyabraiz123/pvphub": "1290597139",
+    "getquoteonline/find-aviation-parts-with-live-pricing-partsquotehub.org": "1016274800",
+    "juanjo2131/zl": "1289607244",
+    "doublepoints/cv-arxiv-daily": "639182096",
+    "zoeyyang17/data-6-website": "676229351",
+    "patrick-mendoza/data-6": "520221865",
+    "getquoteonline/your-one-stop-nsn-source-optiultra.com": "1016253135",
+    "modeldbrepository/184320": "189299075",
+    "getquoteonline/skyhighparts.com-your-aviation-parts-nsn-distributor-hub": "1016257378",
+    "neyudin/accelerated-gauss-newton-methods": "1515534724",
+    "getquoteonline/optiultra-nsn-aviation-parts-supplier-usa": "1015539989",
+    "getquoteonline/parts-pro-hub-best-trusted-nsn-aviation-electronic-parts-supplier-distributor-usa": "1015552965",
+    "getquoteonline/optiultra.com-military-nsn-aerospace-industrial-parts-supplier": "1016959280",
+    "x-plug/mobileagent": "748674684",
+    "open-mmlab/mmpretrain": "278415292",
+    "yutong-zhou-cv/awesome-text-to-image": "303611255",
+    "embeddings-benchmark/mteb": "478037973",
+    "vllm-project/vllm-omni": "1054512829",
+    "x-plug/mplug-owl": "632244130",
+    "ai-efficiency/awesome-model-quantization": "153568046",
+    "x-plug/mplug-docowl": "661919338",
+    "aiming-lab/simplemem": "1126449798",
+    "deepseek-ai/janus": "874559208",
+    "yzhao062/pyod": "105699750",
+    "enoche/mmrec": "530938584",
+    "openbmb/ultrarag": "917628875",
+    "chaofantao/autoregressive-models-in-vision-survey": "822491343",
+    "startrail-org/pixelrag": "1253138201",
+    "tencent-hunyuan/hunyuan3d-omni": "1064043780",
+    "swyxio/ai-notes": "532465933",
+    "tencent/wemm-embedding": "1345606017",
+    "evolvinglmms-lab/neo": "1077701245",
+    "hicai-zju/scientific-llm-survey": "703838113",
+    "openenvision/awesome-multimodal-modeling": "1193748483",
+    "modelscope/ms-swift": "673412924",
+    "internlm/huixiangdou": "736491949",
+    "friedrichor/awesome-multimodal-papers": "782384262",
+    "westlake-repl/recommendation-systems-without-explicit-id-features-a-literature-review": "658260234",
+    "showlab/show-o": "840162905",
+    "matrix-agent/awesome-agentic-world-modeling": "1220263034",
+    "invictus717/metatransformer": "663918038",
+    "om-ai-lab/omagent": "824259091",
+    "henryhzy/awesome-multimodal-llm": "646933742",
+    "nv-tlabs/llama-mesh": "888181746",
+    "qizhipei/awesome-biomolecule-language-cross-modeling": "749800576",
+    "sudhendra/pretrain-index": "1503702522",
+    "nomic-ai/contrastors": "750409062",
+    "alibabaresearch/sparkdiffusion": "1500166986",
+    "aleeehu/world-simulator": "733566298",
+    "robotecai/rai": "810385004",
+    "ailab-cvc/seed": "666655722",
+    "kyegomez/palm-e": "651295327",
+    "kyegomez/navit": "697943297",
+    "internlm/internlm-xcomposer": "696572451",
+    "valen-team/valen": "1382625851",
+    "openmoss/moss-tts": "1152193330",
+    "opengvlab/interngpt": "637875777",
+    "rowansu/multimodalaihot-hub": "1429773628",
+    "jia-lab-research/seg-zero": "944391983",
+    "willxxy/awesome-mmps": "683509709",
+    "jerryx1110/awesome-3d-anomaly-detection": "441043781",
+    "enoche/multimodalrecsys": "513730322",
+    "songqiang321/awesome-ai-papers": "721933792",
+    "lowentropyai/awesome-proactive-ai": "1179661261",
+    "nvidia-nemo/datadesigner": "1077662591",
+    "avisoori1x/seemore": "788145795",
+    "islinxu/paper-list": "765239545",
+    "fuxiaoliu/lrv-instruction": "653978519",
+    "openmoss/moss-vl": "1204804583",
+    "arrowluo/clip4clip": "357478494",
+    "alibaba-damo-academy/medevalkit": "999941701",
+    "yuanzhao-cvlab/unimmad": "1065665155",
+    "tiger-ai-lab/vlm2vec": "869014465",
+    "baaivision/tokenize-anything": "731657905",
+    "nanowell/ademamix-optimizer-pytorch": "853358308",
+    "autogluon/autogluon-assistant": "793416920",
+    "potamides/detikzify": "724066757",
+    "foundationvision/groma": "789669647",
+    "ritzz-ai/gui-r1": "968501809",
+    "alibabaresearch/advancedliteratemachinery": "542606488",
+    "duoan/mega-data-factory": "1136540501",
+    "ictnlp/llava-mini": "913468419",
+    "zjr2000/awesome-multimodal-chatbot": "639770088",
+    "rhymes-ai/aria": "864723945",
+    "xuguohai/x-clip": "538518826",
+    "ath-maas/ovis": "814502811",
+    "open-mmlab/multimodal-gpt": "632871496",
+    "rlhf-v/rlaif-v": "799843755",
+    "mmmu-benchmark/mmmu": "722649798",
+    "x-plug/mplug-2": "643934383",
+    "othersideai/self-operating-computer": "714143245",
+    "salt-nlp/llavar": "659454689",
+    "openmoss/mova": "1144211118",
+    "om-ai-lab/vlm-r1": "928427049",
+    "adityalab/mm4tsa": "950342690",
+    "xmed-lab/clip_surgery": "626501079",
+    "rlhf-v/rlhf-v": "724981770",
+    "thu-si/spatial-mllm": "992905954",
+    "web-arena-x/visualwebarena": "747496066",
+    "danilop/multimodal-chat": "848411580",
+    "jia-lab-research/mgm-omni": "1039567074",
+    "deepspeedai/deepspeed": "235860204",
+    "flashml-org/freetoken": "1307001698",
+    "google/xnnpack": "208364128",
+    "csarron/awesome-emdl": "93459704",
+    "hao-ai-lab/fastvideo": "877649153",
+    "xllm-ai/xllm": "1036704760",
+    "lmcache/lmcache": "807305060",
+    "fentechsolutions/causaldiscoverytoolbox": "92927706",
+    "sfumato-ai/tela": "1477035918",
+    "priesemann-group/covid19_inference": "255921093",
+    "minaskar/zeus": "217432409",
+    "kvcache-ai/mooncake": "819733173",
+    "tairov/llama2.mojo": "689782021",
+    "pytorch/ao": "714073518",
+    "jy-yuan/kivi": "751957145",
+    "piesauce/awesome-dllm-resources": "1075572415",
+    "netx-lab/frontier": "1245681818",
+    "cosmo-sims/disco-dj": "1062648594",
+    "infini-ai-lab/sequoia": "765005704",
+    "fudan-generative-vision/remory": "1408334244",
+    "bytedance/latentunfold": "948274885",
+    "abelriboulot/onnxt5": "284230650",
+    "answerdotai/cold-compress": "803449223",
+    "erwanlemerrer/awesome-audit-algorithms": "105161065",
+    "efeslab/nanoflow": "844386084",
+    "bytedance/bytetransformer": "602906012",
+    "haozheliu-st/t-gate": "778784236",
+    "segmind/distill-sd": "668990200",
+    "ki6an/fastt5": "346635473",
+    "acly/vision.cpp": "1017209471",
+    "minaskar/pocomc": "454769355",
+    "infini-ai-lab/triforce": "781762105",
+    "maxwshen/iap-cidl": "116324420",
+    "forestry-labs/causaltoolbox": "326802500",
+    "bigai-nlco/tokenswift": "928147986",
+    "glambard/molecules_dataset_collection": "137701812",
+    "tf2-engine/tf2": "204591668",
+    "johannesulf/nautilus": "399233877",
+    "aican-research/fast-pathology": "196004095",
+    "argonne-lcf/llm-inference-bench": "835302837",
+    "projectdmx/bigrabbit": "1504694445",
+    "joemwatson/input-inference-for-control": "213240875",
+    "mit-rlx/rlx": "1234526581",
+    "francois-rozet/sda": "593994636",
+    "openenvision/worldfoundry": "1295092827",
+    "ohahn/disco-eb": "645272595",
+    "hao-ai-lab/d3llm": "1113425833",
+    "peregrine-gw/peregrine": "676127798",
+    "derivkit/derivkit": "730955579",
+    "fastmachinelearning/qonnx": "383864114",
+    "amd-agi/pard": "928145150",
+    "godaai/llm-inference": "716844202",
+    "els-rd/transformer-deploy": "423126761",
+    "delmalih/mias-mammography-obj-detection": "206553660",
+    "parrotsky/autodice": "379379976",
+    "dywsjtu/apparate": "843494175",
+    "hpcaitech/swiftinfer": "740111119",
+    "modelcloud/tokenicer": "929208626",
+    "zejia-lin/bulletserve": "1043577189",
+    "mmprotest/latentport-paper": "1360938974",
+    "kdrkdrkdr/faster-enhancer.c": "1313805856",
+    "cbg-ethz/sgs": "438650155",
+    "ngorbach/variational_gradient_matching_for_dynamical_systems": "127819134",
+    "swagshaw/awesome-cloud-edge-ai": "436985955",
+    "dmmiller612/sparktorch": "224905708",
+    "scale-snu/layered-prefill": "1075260133",
+    "chenxuhao/caffe-escoin": "169315406",
+    "19pine-ai/programmable-kv": "1259497581",
+    "aeon-7/vllm-dflash": "1208944347",
+    "lornatang/yolov3-pytorch": "201718202",
+    "chuangtaochen-tum/kvpacket": "1212260662",
+    "darkmachines/pybambi": "157531981",
+    "fastmachinelearning/ml4fg": "717857774",
+    "tencent/ksanadit": "1151060455",
+    "wgurecky/bipymc": "151341923",
+    "vbdi/epdserve": "990842060",
+    "opendcai/rayorch": "1066271219",
+    "mstar-project/mstar": "1163738521",
+    "touchdown-labs/inferguard": "1208163408",
+    "usedotai/dot-loom": "1278320942",
+    "mpes-kit/fuller": "265510007",
+    "erdogant/hnet": "226647104",
+    "sodascience/workshop_llm_data_collection": "951217729",
+    "eeeslab/cmix-nn": "235592136",
+    "iaar-shanghai/datg": "763385688",
+    "eltrompetero/coniii": "154201417",
+    "harvardmadsys/chutes_workload": "1357629902",
+    "atomicmilkshake/llama-cpp-turboquant": "1205260304",
+    "divya0795/distributed-shared-kv-cache-for-llm-workflows-companion": "1273885030",
+    "0xmsu/awesome-inference-engineering": "1436007291",
+    "angrysky56/llada_gui_new": "944375258",
+    "hpdss-group/elasticmm": "918268518",
+    "sbryngelson/aneforge": "1267734215",
+    "alibaba-damo-academy/k-forcing": "1260233912",
+    "neurosim/dnn_neurosim_v1.2": "285893817",
+    "yilin-geng/llm-instruction-conflicts": "901147750",
+    "ims-kdks/tide": "1176977262",
+    "microsoft/taskweaver": "689849471"
   },
   "repos": {
     "35127847": {
@@ -11981,33 +12180,555 @@
         "1710.10723"
       ],
       "remaining": 0
+    },
+    "105298145": {
+      "name": "allenai/bilm-tf",
+      "created": "2017-09-29T17:12:43Z",
+      "branch": "master",
+      "push": "2023-03-04T16:01:44Z",
+      "checked": "2026-12-30",
+      "stars": 1609,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 100,
+      "cache": {
+        "README.md": {
+          "sha": "87ffefa11c30f4a7fb3071fc3545556999f645dd",
+          "evidence": {
+            "1802.05365": {
+              "section": "bilm-tf",
+              "path": "README.md",
+              "context": "# bilm-tf Tensorflow implementation of the pretrained biLM used to compute ELMo representations from [\"Deep contextualized word representations\"](http://arxiv.org/abs/1802.05365). This repository supports both training biLMs and using pre-trained models for prediction. We also have a pytorch implementation available in [AllenNLP](htt",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "implementation": 25
+              }
+            },
+            "1806.06259": {
+              "section": "How can I use ELMo to compute sentence representations?",
+              "path": "README.md",
+              "context": "ised methods on benchmark datasets. See \"Evaluation of sentence embeddings in downstream and linguistic probing tasks\", Perone et al, 2018 [arxiv link](https://arxiv.org/abs/1806.06259). #### I'm seeing a WARNING when serializing models, is it a problem? The below warning can be safely ignored: ``` 2018-08-24 13:04:08,779 : WARNING : Error",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "7cffee2b0986be51f5e2a747244836e1047657f4",
+      "first": "2026-12-30",
+      "papers": [
+        "1802.05365",
+        "1806.06259"
+      ],
+      "remaining": 0
+    },
+    "107305157": {
+      "name": "allenai/ai2thor",
+      "created": "2017-10-17T18:00:39Z",
+      "branch": "main",
+      "push": "2025-11-04T06:09:29Z",
+      "checked": "2026-12-30",
+      "stars": 1851,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 75,
+      "cache": {
+        "README.md": {
+          "sha": "6149309e437c29d8b5fe5465783fdee9f964e7a2",
+          "evidence": {
+            "1712.05474": {
+              "section": "",
+              "path": "README.md",
+              "context": "enai/ai2thor/blob/main/LICENSE\"> <img alt=\"License\" src=\"https://img.shields.io/github/license/allenai/ai2thor.svg?color=blue\"> </a> <a href=\"//arxiv.org/abs/1712.05474\" target=\"_blank\"> <img src=\"https://img.shields.io/badge/arXiv-1712.05474-<COLOR>\"> </a> <a href=\"//www.youtube.com/watch?v=KcELPpdN770\" target",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "24f79883b4889e3f0e6f4ae301808b9025872dfc",
+      "first": "2026-12-30",
+      "papers": [
+        "1712.05474"
+      ],
+      "remaining": 0
+    },
+    "108581328": {
+      "name": "allenai/ontoemma",
+      "created": "2017-10-27T18:33:22Z",
+      "branch": "master",
+      "push": "2022-11-28T18:22:07Z",
+      "checked": "2026-12-30",
+      "stars": 75,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 100,
+      "cache": {
+        "README.md": {
+          "sha": "6020d055f19d7a9f93dd9d5229ec1b5a10655638",
+          "evidence": {},
+          "links": []
+        },
+        "docs/ontoemma.md": {
+          "sha": "d8b7a7cb5db4742dc81702b1022d71fd48f6a24f",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "2070f20dea6726fdab8874a39f5b4add3a3ef440",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "111721099": {
+      "name": "allenai/scitail",
+      "created": "2017-11-22T18:51:14Z",
+      "branch": "main",
+      "push": "2021-03-12T22:00:28Z",
+      "checked": "2026-12-30",
+      "stars": 52,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 75,
+      "cache": {
+        "README.md": {
+          "sha": "75220a498334a7ed7fbc6b6d6c7d10f9be5cb899",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "2e57f46a4620d50e85323c4a642114426db67393",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "116291458": {
+      "name": "allenai/ARC-Solvers",
+      "created": "2018-01-04T18:04:24Z",
+      "branch": "main",
+      "push": "2021-03-12T22:04:13Z",
+      "checked": "2026-12-30",
+      "stars": 84,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "1917b4e756586834618ec03d28df85f6e11c89d9",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "8f21cb821b3a457f25535ccd1b5cddb01ed1bc4e",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "121447308": {
+      "name": "allenai/PeerRead",
+      "created": "2018-02-13T23:06:21Z",
+      "branch": "master",
+      "push": "2025-12-09T19:04:36Z",
+      "checked": "2026-12-30",
+      "stars": 434,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "e24ea56933bc95217445fbc16cb370eccc93c1b1",
+          "evidence": {
+            "1804.09635": {
+              "section": "PeerRead",
+              "path": "README.md",
+              "context": "# PeerRead Data and code for [\"A Dataset of Peer Reviews (PeerRead): Collection, Insights and NLP Applications\"](https://arxiv.org/abs/1804.09635) by Dongyeop Kang, Waleed Ammar, Bhavana Dalvi, Madeleine van Zuylen, Sebastian Kohlmeier, Eduard Hovy and Roy Schwartz, NAACL 2018 ## The PeerRead dataset Pe",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": [
+            "CanaanShen/DataProcessor",
+            "jiegzhan/multi-class-text-classification-cnn-rnn"
+          ]
+        }
+      },
+      "revision": "9bb37751781a900cee9e74ec3105997732c8e8e5",
+      "first": "2026-12-30",
+      "papers": [
+        "1804.09635"
+      ],
+      "remaining": 0
+    },
+    "123380305": {
+      "name": "allenai/amti",
+      "created": "2018-03-01T04:05:02Z",
+      "branch": "master",
+      "push": "2024-01-11T17:50:04Z",
+      "checked": "2026-12-30",
+      "stars": 56,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 75,
+      "cache": {
+        "readme.md": {
+          "sha": "169f151602c9a5882a5873c8d8652689d8451f0b",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "3015b10e107d88bc4f0f12ef96a075e4d4999b25",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "123499673": {
+      "name": "allenai/propara",
+      "created": "2018-03-01T22:28:31Z",
+      "branch": "master",
+      "push": "2019-08-30T02:01:15Z",
+      "checked": "2026-12-30",
+      "stars": 84,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 75,
+      "cache": {
+        "README.md": {
+          "sha": "77f135972a7db9d543d46d03e25b66264771d83b",
+          "evidence": {
+            "1808.10012": {
+              "section": "EMNLP 2018 Update",
+              "path": "README.md",
+              "context": "# EMNLP 2018 Update Data and code related to our recent [EMNLP'18 paper] (https://arxiv.org/abs/1808.10012) is released on 31st Oct 2018. **Code contributors: Bhavana Dalvi Mishra, Niket Tandon, Joel Grus Detailed instructions to train your own ProStruct model can",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "51a3cccbedcbe5f92276f9925e0ce1e6ec4247bb",
+      "first": "2026-12-30",
+      "papers": [
+        "1808.10012"
+      ],
+      "remaining": 0
+    },
+    "123642104": {
+      "name": "allenai/acl2018-semantic-parsing-tutorial",
+      "created": "2018-03-02T23:37:12Z",
+      "branch": "master",
+      "push": "2018-07-17T04:39:43Z",
+      "checked": "2026-12-30",
+      "stars": 405,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": false,
+      "tests": false,
+      "maturity": 25,
+      "cache": {
+        "README.md": {
+          "sha": "4ef4c432d9ef3a3c26c6189244997f0be20f5fd3",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "9d840cc0b3e6ee2467e05cb09eb34670d4fb8758",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "123744855": {
+      "name": "allenai/twentyquestions",
+      "created": "2018-03-04T00:59:38Z",
+      "branch": "master",
+      "push": "2022-09-29T03:54:29Z",
+      "checked": "2026-12-30",
+      "stars": 19,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "readme.md": {
+          "sha": "9f263b5bc85f359f40311217b967aa0b301a0230",
+          "evidence": {},
+          "links": []
+        },
+        "docs/development.md": {
+          "sha": "d7e717c9d9291055fbde282e07e097ba1336a52d",
+          "evidence": {},
+          "links": []
+        },
+        "docs/running-hits.md": {
+          "sha": "ca2f6e03559f23fb0c7235d449937d41851c420b",
+          "evidence": {},
+          "links": []
+        },
+        "docs/setup.md": {
+          "sha": "33187996d230d26da90ce0449bac3ba47079c8fa",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "7aee4ec00ba2dbd376bdb626c4d4edd3c7e246be",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "128428442": {
+      "name": "allenai/deepfigures-open",
+      "created": "2018-04-06T17:51:40Z",
+      "branch": "master",
+      "push": "2022-06-14T16:07:48Z",
+      "checked": "2026-12-30",
+      "stars": 150,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 100,
+      "cache": {
+        "readme.md": {
+          "sha": "f952bd7261528ba7d5a28739f5548893e0845749",
+          "evidence": {
+            "1804.02445": {
+              "section": "AWS Integration",
+              "path": "readme.md",
+              "context": "s, contact the authors of the paper [Extracting Scientific Figures with Distantly Supervised Neural Networks][deepfigures-paper]. [deepfigures-paper]: http://arxiv.org/abs/1804.02445 [deepfigures-distant-data]: https://s3-us-west-2.amazonaws.com/ai2-s2-research-public/deepfigures/jcdl-deepfigures-labels.tar.gz [deepfigures-demo]: http://lab",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "a22287846a919fb3e42ec4e6571021c7d4420208",
+      "first": "2026-12-30",
+      "papers": [
+        "1804.02445"
+      ],
+      "remaining": 0
+    },
+    "139078248": {
+      "name": "allenai/semeval-2019-task-10",
+      "created": "2018-06-28T23:32:22Z",
+      "branch": "master",
+      "push": "2018-10-01T01:00:39Z",
+      "checked": "2026-12-30",
+      "stars": 48,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "19e5a17b893f218af80ed32e435cbf5096296dca",
+          "evidence": {},
+          "links": []
+        },
+        "docs/dataFormat.md": {
+          "sha": "3d24fa79bace6d169bbdf3e4bf4946a35ec997c9",
+          "evidence": {},
+          "links": []
+        },
+        "docs/gettingStarted.md": {
+          "sha": "cdca278b6f6199e81fa0967c38f793c38f893aee",
+          "evidence": {},
+          "links": []
+        },
+        "docs/logicalFormLanguage.md": {
+          "sha": "882fd0840da52424dca2dd99ce5022292bf67fb6",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "703bc1b3ae0edc5acf5bd5e6502b662daeb8f2f1",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "1516782793": {
+      "name": "tuannx/paper-implementations",
+      "created": "2026-12-29T15:05:31Z",
+      "branch": "main",
+      "push": "2026-12-30T13:31:15Z",
+      "checked": "2026-12-30",
+      "stars": 0,
+      "archived": false,
+      "source": "2612.45380 in:readme",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "f1f795d1bdc0973dbf6275725f3964de163af0d1",
+          "evidence": {
+            "2612.45380": {
+              "section": "Papers implemented",
+              "path": "README.md",
+              "context": "m per folder.** `papers/<arxiv-id>-<slug>/` — code, README, data, results. ## Papers implemented | Paper | Open problem | Implementation | |---|---|---| | [arXiv:2612.45380](https://arxiv.org/abs/2612.45380) — *Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models* (Tshering",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "implementation": 25
+              }
+            },
+            "2612.45373": {
+              "section": "Papers implemented",
+              "path": "README.md",
+              "context": "-paca-audit/) — PACA audit harness in Alien; reproduces the paper's published deltas (+38.37 / +7.84 / +23.17 pp pooled; +9.11 / −10.89 pp on GSM8K/Gemma) | | [arXiv:2612.45373](https://arxiv.org/abs/2612.45373) — *Trading Off Autonomy and Learning with Adaptive LLM Cascades* (Hua & Artzi) | Cascade router's teacher-call rate collapse",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "implementation": 25
+              }
+            }
+          },
+          "links": [
+            "alienlang/alien"
+          ]
+        },
+        "papers/2612.45373-cascade-router-sim/OUTPUT.md": {
+          "sha": "68d7e2b5125d597e427af9b774e7e58ac5e4ae27",
+          "evidence": {},
+          "links": []
+        },
+        "papers/2612.45373-cascade-router-sim/README.md": {
+          "sha": "07c36ed91b33541eb53cb7b1c22126438d5d8ee0",
+          "evidence": {
+            "2612.45373": {
+              "section": "Adaptive LLM Cascades — minimum-exploration router simulation",
+              "path": "papers/2612.45373-cascade-router-sim/README.md",
+              "context": "lation **Unofficial implementation** — not affiliated with the paper's authors. Paper: [Trading Off Autonomy and Learning with Adaptive LLM Cascades](https://arxiv.org/abs/2612.45373) — Yilun Hua, Yoav Artzi (submitted 2026-12-28). ## Open problem addressed From the AI Paper Radar Sheet (tab *Open Problems*): **\"Online LLM cascade routing",
+              "version": null,
+              "rules": {
+                "official": 35,
+                "implementation": 25
+              }
+            }
+          },
+          "links": []
+        },
+        "papers/2612.45380-paca-audit/OUTPUT.md": {
+          "sha": "73fa04be355693c02547703507d2b654dac4ab87",
+          "evidence": {},
+          "links": []
+        },
+        "papers/2612.45380-paca-audit/README.md": {
+          "sha": "57953797b38352d0f143cece3bd6eded75ceb2fd",
+          "evidence": {
+            "2612.45380": {
+              "section": "PACA — Paired Acceptance-Correctness Audit",
+              "path": "papers/2612.45380-paca-audit/README.md",
+              "context": "ine-Tuning Small Language Models** > Kinga Tshering, Sumon Das, Shahriyar Zaman Ridoy, Md. Samiul Alim, Azmine Toushik Wasi, Dong-Kyu Chae, Mohammad Ali Moni > arXiv:2612.45380 — https://arxiv.org/abs/2612.45380 This code is not affiliated with or endorsed by the paper's authors. It implements the paper's own recommendation — *\"repor",
+              "version": null,
+              "rules": {
+                "implementation": 25
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "46fb747f5109d59b3f3f6ed34c11ebdc4d060a80",
+      "first": "2026-12-30",
+      "papers": [
+        "2612.45373",
+        "2612.45380"
+      ],
+      "remaining": 0
+    },
+    "380383919": {
+      "name": "edumorgado1/informe-3",
+      "created": "2021-06-26T00:49:07Z",
+      "branch": "main",
+      "push": "2021-06-26T01:02:49Z",
+      "checked": "2026-12-30",
+      "stars": 0,
+      "archived": false,
+      "source": "2612.45380 in:readme",
+      "depth": 0,
+      "software": false,
+      "tests": false,
+      "maturity": 25,
+      "cache": {
+        "README.Rmd": {
+          "sha": "0624fd95d34df55421ffe28bfe356fe3f88b548d",
+          "evidence": {},
+          "links": []
+        },
+        "README.md": {
+          "sha": "6135c7c1dcecaa8ea73d43e635df64af1cc0848e",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "048543ed0b0f607b4ad3deb3468eb8f50b3e9182",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "1016965571": {
+      "name": "getquoteonline/777Connect.com-Complete-NSN-IT-Hardware-Aircraft-Parts-Portal",
+      "created": "2025-07-09T20:07:10Z",
+      "branch": "main",
+      "push": "2025-07-09T20:07:30Z",
+      "checked": "2026-12-30",
+      "stars": 0,
+      "archived": false,
+      "source": "2612.45380 in:readme",
+      "depth": 0,
+      "software": false,
+      "tests": false,
+      "maturity": 25,
+      "cache": {},
+      "revision": "36738ae0202e98e744c9f76763328218a6d93705",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
     }
   },
   "links": {
-    "HKUDS/GraphEdit.": [
-      0,
-      "arxiv:2402.15183"
-    ],
-    "HKUDS/LLMRec.git": [
-      0,
-      "arxiv:2311.00423"
-    ],
-    "HKUDS/MMSSL.": [
-      0,
-      "arxiv:2302.10632"
-    ],
-    "HKUDS/EasyRec.": [
-      0,
-      "arxiv:2408.08821"
-    ],
-    "HKUDS/OpenCity.": [
-      0,
-      "arxiv:2408.10269"
-    ],
-    "microsoft/TaskWeaver": [
-      1,
-      "microsoft/UFO"
-    ],
     "vyokky/LLM-Brained-GUI-Agents-Survey": [
       1,
       "microsoft/UFO"
@@ -12299,129 +13020,137 @@
     "google-research/big_vision": [
       1,
       "y-y-sheng/Look-Ahead-Together-Act-Locally"
+    ],
+    "woominsong/LexA.": [
+      0,
+      "arxiv:2612.45385"
+    ],
+    "HKUDS/GTE.": [
+      0,
+      "arxiv:2308.11127"
+    ],
+    "HKUDS/SSLRec.": [
+      0,
+      "arxiv:2308.05697"
+    ],
+    "HKUDS/XRec.": [
+      0,
+      "arxiv:2406.02377"
+    ],
+    "HKUDS/RLMRec.": [
+      0,
+      "arxiv:2310.15950"
+    ],
+    "HKUDS/DiffKG.": [
+      0,
+      "arxiv:2312.16890"
+    ],
+    "HKUDS/DGNN.": [
+      0,
+      "arxiv:2303.07810"
+    ],
+    "HKUDS/RecDiff.": [
+      0,
+      "arxiv:2406.01629"
+    ],
+    "HKUDS/OpenGraph.": [
+      0,
+      "arxiv:2403.01121"
+    ],
+    "HKUDS/DSL.": [
+      0,
+      "arxiv:2305.12685"
+    ],
+    "HKUDS/STExplainer.": [
+      0,
+      "arxiv:2310.17149"
+    ],
+    "HKUDS/GraphAug.": [
+      0,
+      "arxiv:2403.16656"
+    ],
+    "HKUDS/GraphGPT.": [
+      0,
+      "arxiv:2310.13023"
+    ],
+    "HKUDS/SelfGNN.": [
+      0,
+      "arxiv:2405.20878"
+    ],
+    "HKUDS/EasyST.": [
+      0,
+      "arxiv:2409.06748"
+    ],
+    "HKUDS/GPT-ST.": [
+      0,
+      "arxiv:2311.04245"
+    ],
+    "HKUDS/SimRec.": [
+      0,
+      "arxiv:2303.08537"
+    ],
+    "HKUDS/AutoCF.": [
+      0,
+      "arxiv:2303.07797"
+    ],
+    "HKUDS/FlashST.": [
+      0,
+      "arxiv:2405.17898"
+    ],
+    "TencentARC/WorldBind": [
+      0,
+      "arxiv:2612.47186"
+    ],
+    "mohamad-amin/Toner": [
+      0,
+      "arxiv:2612.47176"
+    ],
+    "KhoiTrant68/cfm-collapse": [
+      0,
+      "arxiv:2612.47173"
+    ],
+    "dongdongbh/selection-regret.": [
+      0,
+      "arxiv:2612.47170"
+    ],
+    "dongdongbh/selection-regret": [
+      0,
+      "arxiv:2612.47170"
+    ],
+    "Sphere-AI-Lab/PixelWorld": [
+      0,
+      "arxiv:2612.47147"
+    ],
+    "RS9977/Clew.": [
+      0,
+      "arxiv:2612.47047"
+    ],
+    "RS9977/Clew": [
+      0,
+      "arxiv:2612.47047"
+    ],
+    "haarnoja/sac": [
+      0,
+      "arxiv:1801.01290"
+    ],
+    "NVIDIA/partialconv.": [
+      0,
+      "arxiv:1804.07723"
+    ],
+    "CanaanShen/DataProcessor": [
+      1,
+      "allenai/PeerRead"
+    ],
+    "jiegzhan/multi-class-text-classification-cnn-rnn": [
+      1,
+      "allenai/PeerRead"
+    ],
+    "alienlang/alien": [
+      1,
+      "tuannx/paper-implementations"
     ]
   },
   "pending": {
-    "105298145": [
-      "allenai/bilm-tf",
-      "allenai",
-      0
-    ],
-    "107305157": [
-      "allenai/ai2thor",
-      "allenai",
-      0
-    ],
-    "107590297": [
-      "allenai/hierplane",
-      "allenai",
-      0
-    ],
-    "108581328": [
-      "allenai/ontoemma",
-      "allenai",
-      0
-    ],
-    "110269537": [
-      "allenai/semanticilp",
-      "allenai",
-      0
-    ],
-    "110754703": [
-      "allenai/allennlp-as-a-library-example",
-      "allenai",
-      0
-    ],
-    "111721099": [
-      "allenai/scitail",
-      "allenai",
-      0
-    ],
-    "116291458": [
-      "allenai/ARC-Solvers",
-      "allenai",
-      0
-    ],
-    "116855127": [
-      "allenai/arxiv-vanity-magic-mirror",
-      "allenai",
-      0
-    ],
-    "120368899": [
-      "allenai/wikitables-executor",
-      "allenai",
-      0
-    ],
-    "120958381": [
-      "allenai/allennlp-simple-server-visualization",
-      "allenai",
-      0
-    ],
-    "121447308": [
-      "allenai/PeerRead",
-      "allenai",
-      0
-    ],
-    "123380305": [
-      "allenai/amti",
-      "allenai",
-      0
-    ],
-    "123499673": [
-      "allenai/propara",
-      "allenai",
-      0
-    ],
-    "123642104": [
-      "allenai/acl2018-semantic-parsing-tutorial",
-      "allenai",
-      0
-    ],
-    "123744855": [
-      "allenai/twentyquestions",
-      "allenai",
-      0
-    ],
-    "128428442": [
-      "allenai/deepfigures-open",
-      "allenai",
-      0
-    ],
-    "134892388": [
-      "allenai/allennlp-conda-linux-anvil",
-      "allenai",
-      0
-    ],
-    "136056285": [
-      "allenai/allennlp-demo",
-      "allenai",
-      0
-    ],
-    "139078248": [
-      "allenai/semeval-2019-task-10",
-      "allenai",
-      0
-    ],
-    "140628570": [
-      "allenai/homebrew-beaker",
-      "allenai",
-      0
-    ],
-    "1516782793": [
-      "tuannx/paper-implementations",
-      "2612.45380 in:readme",
-      0
-    ],
-    "380383919": [
-      "edumorgado1/informe-3",
-      "2612.45380 in:readme",
-      0
-    ],
-    "1016965571": [
-      "getquoteonline/777Connect.com-Complete-NSN-IT-Hardware-Aircraft-Parts-Portal",
-      "2612.45380 in:readme",
-      0
-    ],
     "1016967024": [
       "getquoteonline/SkyhighParts.com-Authorized-NSN-Avionics-Product-Distributors",
       "2612.45380 in:readme",
@@ -14362,6 +15091,1001 @@
       "arxiv:2311.16716",
       0,
       false
+    ],
+    "1290597139": [
+      "tayyabraiz123/pvphub",
+      "2612.45373 in:readme",
+      0
+    ],
+    "1016274800": [
+      "getquoteonline/Find-Aviation-Parts-with-Live-Pricing-Partsquotehub.org",
+      "2612.45373 in:readme",
+      0
+    ],
+    "1289607244": [
+      "juanjo2131/zl",
+      "2612.45373 in:readme",
+      0
+    ],
+    "639182096": [
+      "doublepoints/cv-arxiv-daily",
+      "2612.45369 in:readme",
+      0
+    ],
+    "676229351": [
+      "ZoeyYang17/data-6-website",
+      "2612.45369 in:readme",
+      0
+    ],
+    "520221865": [
+      "Patrick-Mendoza/Data-6",
+      "2612.45369 in:readme",
+      0
+    ],
+    "1016253135": [
+      "getquoteonline/Your-One-Stop-NSN-Source-Optiultra.com",
+      "2612.45369 in:readme",
+      0
+    ],
+    "189299075": [
+      "ModelDBRepository/184320",
+      "2612.45369 in:readme",
+      0
+    ],
+    "1016257378": [
+      "getquoteonline/Skyhighparts.com-Your-Aviation-Parts-NSN-Distributor-Hub",
+      "2612.45369 in:readme",
+      0
+    ],
+    "1515534724": [
+      "neyudin/Accelerated-Gauss-Newton-Methods",
+      "2612.45365 in:readme",
+      0
+    ],
+    "1015539989": [
+      "getquoteonline/Optiultra-NSN-Aviation-Parts-Supplier-USA",
+      "2612.45365 in:readme",
+      0
+    ],
+    "1015552965": [
+      "getquoteonline/Parts-Pro-Hub-Best-Trusted-NSN-Aviation-Electronic-Parts-Supplier-Distributor-USA",
+      "2612.45365 in:readme",
+      0
+    ],
+    "1016959280": [
+      "getquoteonline/Optiultra.com-Military-NSN-Aerospace-Industrial-Parts-Supplier",
+      "2612.45365 in:readme",
+      0
+    ],
+    "748674684": [
+      "X-PLUG/MobileAgent",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "278415292": [
+      "open-mmlab/mmpretrain",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "303611255": [
+      "Yutong-Zhou-cv/Awesome-Text-to-Image",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "478037973": [
+      "embeddings-benchmark/mteb",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1054512829": [
+      "vllm-project/vllm-omni",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "632244130": [
+      "X-PLUG/mPLUG-Owl",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "153568046": [
+      "AI-Efficiency/Awesome-Model-Quantization",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "661919338": [
+      "X-PLUG/mPLUG-DocOwl",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1126449798": [
+      "aiming-lab/SimpleMem",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "874559208": [
+      "deepseek-ai/Janus",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "105699750": [
+      "yzhao062/pyod",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "530938584": [
+      "enoche/MMRec",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "917628875": [
+      "OpenBMB/UltraRAG",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "822491343": [
+      "ChaofanTao/Autoregressive-Models-in-Vision-Survey",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1253138201": [
+      "StarTrail-org/PixelRAG",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1064043780": [
+      "Tencent-Hunyuan/Hunyuan3D-Omni",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "532465933": [
+      "swyxio/ai-notes",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1345606017": [
+      "Tencent/WeMM-Embedding",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1077701245": [
+      "EvolvingLMMs-Lab/NEO",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "703838113": [
+      "HICAI-ZJU/Scientific-LLM-Survey",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1193748483": [
+      "OpenEnvision/Awesome-Multimodal-Modeling",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "673412924": [
+      "modelscope/ms-swift",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "736491949": [
+      "InternLM/HuixiangDou",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "782384262": [
+      "friedrichor/Awesome-Multimodal-Papers",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "658260234": [
+      "westlake-repl/Recommendation-Systems-without-Explicit-ID-Features-A-Literature-Review",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "840162905": [
+      "showlab/Show-o",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1220263034": [
+      "matrix-agent/awesome-agentic-world-modeling",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "663918038": [
+      "invictus717/MetaTransformer",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "824259091": [
+      "om-ai-lab/OmAgent",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "646933742": [
+      "HenryHZY/Awesome-Multimodal-LLM",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "888181746": [
+      "nv-tlabs/LLaMA-Mesh",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "749800576": [
+      "QizhiPei/Awesome-Biomolecule-Language-Cross-Modeling",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1503702522": [
+      "Sudhendra/pretrain-index",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "750409062": [
+      "nomic-ai/contrastors",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1500166986": [
+      "AlibabaResearch/SparkDiffusion",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "733566298": [
+      "ALEEEHU/World-Simulator",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "810385004": [
+      "RobotecAI/rai",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "666655722": [
+      "AILab-CVC/SEED",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "651295327": [
+      "kyegomez/PALM-E",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "697943297": [
+      "kyegomez/NaViT",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "696572451": [
+      "InternLM/InternLM-XComposer",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1382625851": [
+      "Valen-Team/Valen",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1152193330": [
+      "OpenMOSS/MOSS-TTS",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "637875777": [
+      "OpenGVLab/InternGPT",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1429773628": [
+      "RowanSu/MultimodalAIHot-Hub",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "944391983": [
+      "JIA-Lab-research/Seg-Zero",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "683509709": [
+      "willxxy/awesome-mmps",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "441043781": [
+      "JerryX1110/Awesome-3D-Anomaly-Detection",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "513730322": [
+      "enoche/MultimodalRecSys",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "721933792": [
+      "songqiang321/Awesome-AI-Papers",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1179661261": [
+      "LowEntropyAI/awesome-proactive-ai",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1077662591": [
+      "NVIDIA-NeMo/DataDesigner",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "788145795": [
+      "AviSoori1x/seemore",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "765239545": [
+      "isLinXu/paper-list",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "653978519": [
+      "FuxiaoLiu/LRV-Instruction",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1204804583": [
+      "OpenMOSS/MOSS-VL",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "357478494": [
+      "ArrowLuo/CLIP4Clip",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "999941701": [
+      "alibaba-damo-academy/MedEvalKit",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1065665155": [
+      "yuanzhao-CVLAB/UniMMAD",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "869014465": [
+      "TIGER-AI-Lab/VLM2Vec",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "731657905": [
+      "baaivision/tokenize-anything",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "853358308": [
+      "nanowell/AdEMAMix-Optimizer-Pytorch",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "793416920": [
+      "autogluon/autogluon-assistant",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "724066757": [
+      "potamides/DeTikZify",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "789669647": [
+      "FoundationVision/Groma",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "968501809": [
+      "ritzz-ai/GUI-R1",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "542606488": [
+      "AlibabaResearch/AdvancedLiterateMachinery",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1136540501": [
+      "duoan/mega-data-factory",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "913468419": [
+      "ictnlp/LLaVA-Mini",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "639770088": [
+      "zjr2000/Awesome-Multimodal-Chatbot",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "864723945": [
+      "rhymes-ai/Aria",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "538518826": [
+      "xuguohai/X-CLIP",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "814502811": [
+      "ATH-MaaS/Ovis",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "632871496": [
+      "open-mmlab/Multimodal-GPT",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "799843755": [
+      "RLHF-V/RLAIF-V",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "722649798": [
+      "MMMU-Benchmark/MMMU",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "643934383": [
+      "X-PLUG/mPLUG-2",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "714143245": [
+      "OthersideAI/self-operating-computer",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "659454689": [
+      "SALT-NLP/LLaVAR",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1144211118": [
+      "OpenMOSS/MOVA",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "928427049": [
+      "om-ai-lab/VLM-R1",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "950342690": [
+      "AdityaLab/MM4TSA",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "626501079": [
+      "xmed-lab/CLIP_Surgery",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "724981770": [
+      "RLHF-V/RLHF-V",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "992905954": [
+      "THU-SI/Spatial-MLLM",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "747496066": [
+      "web-arena-x/visualwebarena",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "848411580": [
+      "danilop/multimodal-chat",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "1039567074": [
+      "JIA-Lab-research/MGM-Omni",
+      "arxiv in:readme topic:multimodal",
+      0
+    ],
+    "235860204": [
+      "deepspeedai/DeepSpeed",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1307001698": [
+      "FlashML-org/FreeToken",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "208364128": [
+      "google/XNNPACK",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "93459704": [
+      "csarron/awesome-emdl",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "877649153": [
+      "hao-ai-lab/FastVideo",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1036704760": [
+      "xLLM-AI/xllm",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "807305060": [
+      "LMCache/LMCache",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "92927706": [
+      "FenTechSolutions/CausalDiscoveryToolbox",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1477035918": [
+      "sfumato-ai/tela",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "255921093": [
+      "Priesemann-Group/covid19_inference",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "217432409": [
+      "minaskar/zeus",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "819733173": [
+      "kvcache-ai/Mooncake",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "689782021": [
+      "tairov/llama2.mojo",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "714073518": [
+      "pytorch/ao",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "751957145": [
+      "jy-yuan/KIVI",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1075572415": [
+      "piesauce/awesome-dLLM-resources",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1245681818": [
+      "NetX-lab/Frontier",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1062648594": [
+      "cosmo-sims/DISCO-DJ",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "765005704": [
+      "Infini-AI-Lab/Sequoia",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1408334244": [
+      "fudan-generative-vision/Remory",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "948274885": [
+      "bytedance/LatentUnfold",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "284230650": [
+      "abelriboulot/onnxt5",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "803449223": [
+      "AnswerDotAI/cold-compress",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "105161065": [
+      "erwanlemerrer/awesome-audit-algorithms",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "844386084": [
+      "efeslab/Nanoflow",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "602906012": [
+      "bytedance/ByteTransformer",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "778784236": [
+      "HaozheLiu-ST/T-GATE",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "668990200": [
+      "segmind/distill-sd",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "346635473": [
+      "Ki6an/fastT5",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1017209471": [
+      "Acly/vision.cpp",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "454769355": [
+      "minaskar/pocomc",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "781762105": [
+      "Infini-AI-Lab/TriForce",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "116324420": [
+      "maxwshen/iap-cidl",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "326802500": [
+      "forestry-labs/causalToolbox",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "928147986": [
+      "bigai-nlco/TokenSwift",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "137701812": [
+      "GLambard/Molecules_Dataset_Collection",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "204591668": [
+      "TF2-Engine/TF2",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "399233877": [
+      "johannesulf/nautilus",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "196004095": [
+      "AICAN-Research/FAST-Pathology",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "835302837": [
+      "argonne-lcf/LLM-Inference-Bench",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1504694445": [
+      "ProjectDMX/BigRabbit",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "213240875": [
+      "JoeMWatson/input-inference-for-control",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1234526581": [
+      "MIT-RLX/rlx",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "593994636": [
+      "francois-rozet/sda",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1295092827": [
+      "OpenEnvision/WorldFoundry",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "645272595": [
+      "ohahn/DISCO-EB",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1113425833": [
+      "hao-ai-lab/d3LLM",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "676127798": [
+      "PEREGRINE-GW/peregrine",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "730955579": [
+      "derivkit/derivkit",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "383864114": [
+      "fastmachinelearning/qonnx",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "928145150": [
+      "AMD-AGI/PARD",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "716844202": [
+      "godaai/llm-inference",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "423126761": [
+      "ELS-RD/transformer-deploy",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "206553660": [
+      "delmalih/MIAS-mammography-obj-detection",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "379379976": [
+      "parrotsky/AutoDiCE",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "843494175": [
+      "dywsjtu/apparate",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "740111119": [
+      "hpcaitech/SwiftInfer",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "929208626": [
+      "ModelCloud/Tokenicer",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1043577189": [
+      "zejia-lin/BulletServe",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1360938974": [
+      "mmprotest/latentport-paper",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1313805856": [
+      "kdrkdrkdr/faster-enhancer.c",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "438650155": [
+      "cbg-ethz/SGS",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "127819134": [
+      "ngorbach/Variational_Gradient_Matching_for_Dynamical_Systems",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "436985955": [
+      "swagshaw/Awesome-Cloud-Edge-AI",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "224905708": [
+      "dmmiller612/sparktorch",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1075260133": [
+      "scale-snu/layered-prefill",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "169315406": [
+      "chenxuhao/caffe-escoin",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1259497581": [
+      "19PINE-AI/programmable-kv",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1208944347": [
+      "AEON-7/vllm-dflash",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "201718202": [
+      "Lornatang/YOLOv3-PyTorch",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1212260662": [
+      "ChuangtaoChen-TUM/KVPacket",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "157531981": [
+      "DarkMachines/pyBAMBI",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "717857774": [
+      "fastmachinelearning/ml4fg",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1151060455": [
+      "Tencent/KsanaDiT",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "151341923": [
+      "wgurecky/bipymc",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "990842060": [
+      "vbdi/epdserve",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1066271219": [
+      "OpenDCAI/RayOrch",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1163738521": [
+      "mstar-project/mstar",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1208163408": [
+      "Touchdown-Labs/inferguard",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1278320942": [
+      "usedotai/dot-loom",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "265510007": [
+      "mpes-kit/fuller",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "226647104": [
+      "erdogant/hnet",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "951217729": [
+      "sodascience/workshop_llm_data_collection",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "235592136": [
+      "EEESlab/CMix-NN",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "763385688": [
+      "IAAR-Shanghai/DATG",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "154201417": [
+      "eltrompetero/coniii",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1357629902": [
+      "HarvardMadSys/chutes_workload",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1205260304": [
+      "atomicmilkshake/llama-cpp-turboquant",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1273885030": [
+      "divya0795/Distributed-Shared-KV-Cache-for-LLM-Workflows-Companion",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1436007291": [
+      "0xmsu/awesome-inference-engineering",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "944375258": [
+      "angrysky56/llada_gui_new",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "918268518": [
+      "hpdss-group/ElasticMM",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1267734215": [
+      "sbryngelson/ANEForge",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1260233912": [
+      "alibaba-damo-academy/K-Forcing",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "285893817": [
+      "neurosim/DNN_NeuroSim_V1.2",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "901147750": [
+      "yilin-geng/llm-instruction-conflicts",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "1176977262": [
+      "ims-kdks/TIDE",
+      "arxiv in:readme topic:inference",
+      0
+    ],
+    "689849471": [
+      "microsoft/TaskWeaver",
+      "microsoft/UFO",
+      1
     ]
   },
   "cursors": {
@@ -14370,24 +16094,6 @@
     "allenai": 2
   },
   "reverse": [
-    [
-      "2612.45373 in:readme",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
-    [
-      "2612.45369 in:readme",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
-    [
-      "2612.45365 in:readme",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
     [
       "2612.45361 in:readme",
       "2008-01-01",
@@ -14891,27 +16597,429 @@
       "2008-01-01",
       "2026-12-29",
       1
+    ],
+    [
+      "2612.47191 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47188 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47187 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47186 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47176 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47174 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47173 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47170 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47169 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47167 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47164 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47157 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47153 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47148 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47147 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47137 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47136 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47123 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47121 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47119 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47118 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47115 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47113 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47111 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47109 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47105 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47103 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47095 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47094 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47093 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47086 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47085 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47083 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47078 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47064 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47059 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47051 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47049 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47047 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "2612.47046 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1810.02019 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1812.08466 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1811.00260 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1903.06946 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1904.09535 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1703.03334 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1711.06798 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1612.01205 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1511.03722 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1901.10746 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1810.02340 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1810.04805 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "0809.4882 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1801.01290 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1702.08734 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1604.00923 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1707.06887 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1804.07723 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1806.07297 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1808.06601 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1511.06581 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1707.06347 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1509.06461 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1003.0146 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1811.11718 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1606.05551 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1710.10044 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1802.06474 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1705.05065 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
+    ],
+    [
+      "1802.09477 in:readme",
+      "2008-01-01",
+      "2026-12-30",
+      1
     ]
   ],
   "search": [
-    [
-      "arxiv in:readme topic:multimodal",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
-    [
-      "arxiv in:readme topic:reinforcement-learning",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
-    [
-      "arxiv in:readme topic:inference",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
     [
       "arxiv in:readme topic:robotics",
       "2008-01-01",
@@ -15058,6 +17166,30 @@
     ],
     [
       "arxiv in:readme topic:reasoning",
+      "2008-01-01",
+      "2026-12-29",
+      2
+    ],
+    [
+      "arxiv in:readme topic:multimodal",
+      "2008-01-01",
+      "2026-12-29",
+      2
+    ],
+    [
+      "arxiv in:readme topic:reinforcement-learning",
+      "2008-01-01",
+      "2017-06-30",
+      1
+    ],
+    [
+      "arxiv in:readme topic:reinforcement-learning",
+      "2017-07-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv in:readme topic:inference",
       "2008-01-01",
       "2026-12-29",
       2
@@ -15219,6 +17351,46 @@
       },
       "queued": 368,
       "matches": 178
+    },
+    {
+      "day": "2026-12-30",
+      "mode": "papers",
+      "requests": 77,
+      "scanned": 254,
+      "areas": {
+        "Retrieval": 7,
+        "Coding": 6,
+        "Scientific discovery": 9,
+        "Agents": 43,
+        "Education": 1,
+        "Graph learning": 11,
+        "Language models": 24,
+        "Multimedia": 2,
+        "Spatiotemporal models": 7,
+        "Recommendation": 23,
+        "Reinforcement learning": 25,
+        "Clustering": 1,
+        "Optimization": 2,
+        "Image generation": 3,
+        "Evaluation": 36,
+        "Computer vision": 29,
+        "Programming languages": 1,
+        "Model efficiency": 39,
+        "Scientific computing": 18,
+        "Robotics": 8,
+        "Causal inference": 1,
+        "Video compression": 7,
+        "Image compression": 4,
+        "Privacy": 4,
+        "Reasoning": 2,
+        "Visualization": 2,
+        "Video generation": 6,
+        "Multimodal models": 14,
+        "Machine learning": 11,
+        "Speech": 5
+      },
+      "queued": 543,
+      "matches": 184
     }
   ],
   "blocked": [],
@@ -15631,6 +17803,382 @@
       "links": [
         "HKUDS/OpenCity."
       ]
+    },
+    "2612.47191": {
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47188": {
+      "title": "Imagine a World with an Evolving Panoramic Memory",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47187": {
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47186": {
+      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+      "published": "2026-12-29",
+      "links": [
+        "TencentARC/WorldBind"
+      ]
+    },
+    "2612.47176": {
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "published": "2026-12-29",
+      "links": [
+        "mohamad-amin/Toner"
+      ]
+    },
+    "2612.47174": {
+      "title": "Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47173": {
+      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "published": "2026-12-29",
+      "links": [
+        "KhoiTrant68/cfm-collapse"
+      ]
+    },
+    "2612.47170": {
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "published": "2026-12-29",
+      "links": [
+        "dongdongbh/selection-regret.",
+        "dongdongbh/selection-regret"
+      ]
+    },
+    "2612.47169": {
+      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47167": {
+      "title": "Poisson Limits of Bernoulli Bandits",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47164": {
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47157": {
+      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47153": {
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47148": {
+      "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47147": {
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "published": "2026-12-29",
+      "links": [
+        "Sphere-AI-Lab/PixelWorld"
+      ]
+    },
+    "2612.47137": {
+      "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47136": {
+      "title": "Grounding Video Understanding in 4D Motion Evidence",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47123": {
+      "title": "Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47121": {
+      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47119": {
+      "title": "Neural networks in contact geometry",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47118": {
+      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47115": {
+      "title": "Local Conflict-Based Trajectory Repair for Coordinating Fleets of Car-Like Unmanned Ground Vehicles",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47113": {
+      "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47111": {
+      "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47109": {
+      "title": "Subsidized Fair Division with Market Values",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47105": {
+      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47103": {
+      "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47095": {
+      "title": "Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47094": {
+      "title": "4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47093": {
+      "title": "MixWorld: Sim-and-Real Co-Training for Robotic World Models",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47086": {
+      "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47085": {
+      "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47083": {
+      "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47078": {
+      "title": "Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47064": {
+      "title": "Discovering Efficient Formulas from Code World Models",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47059": {
+      "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47051": {
+      "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47049": {
+      "title": "Unlocking Precomputation for Temporal Link Prediction",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "2612.47047": {
+      "title": "Clew: Using Predicted Flag Effects to Reduce Code Size",
+      "published": "2026-12-29",
+      "links": [
+        "RS9977/Clew.",
+        "RS9977/Clew"
+      ]
+    },
+    "2612.47046": {
+      "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
+      "published": "2026-12-29",
+      "links": []
+    },
+    "1810.02019": {
+      "title": "Seq2Slate: Re-ranking and Slate Optimization with RNNs",
+      "published": "2018-10-04",
+      "links": []
+    },
+    "1812.08466": {
+      "title": "Fréchet Audio Distance: A Metric for Evaluating Music Enhancement Algorithms",
+      "published": "2018-12-20",
+      "links": []
+    },
+    "1811.00260": {
+      "title": "Horizon: Facebook's Open Source Applied Reinforcement Learning Platform",
+      "published": "2018-11-01",
+      "links": []
+    },
+    "1903.06946": {
+      "title": "Unsupervised Part-Based Disentangling of Object Shape and Appearance",
+      "published": "2019-03-16",
+      "links": []
+    },
+    "1904.09535": {
+      "title": "NeuronBlocks: Building Your NLP DNN Models Like Playing Lego",
+      "published": "2019-04-21",
+      "links": [
+        "Microsoft/NeuronBlocks"
+      ]
+    },
+    "1703.03334": {
+      "title": "Fast Genetic Algorithms",
+      "published": "2017-03-09",
+      "links": []
+    },
+    "1711.06798": {
+      "title": "MorphNet: Fast & Simple Resource-Constrained Structure Learning of Deep Networks",
+      "published": "2017-11-18",
+      "links": []
+    },
+    "1612.01205": {
+      "title": "Optimal and Adaptive Off-policy Evaluation in Contextual Bandits",
+      "published": "2016-12-04",
+      "links": []
+    },
+    "1511.03722": {
+      "title": "Doubly Robust Off-policy Value Evaluation for Reinforcement Learning",
+      "published": "2015-11-11",
+      "links": []
+    },
+    "1901.10746": {
+      "title": "Reference-less Quality Estimation of Text Simplification Systems",
+      "published": "2019-01-30",
+      "links": []
+    },
+    "1810.02340": {
+      "title": "SNIP: Single-shot Network Pruning based on Connection Sensitivity",
+      "published": "2018-10-04",
+      "links": []
+    },
+    "1810.04805": {
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "published": "2018-10-11",
+      "links": []
+    },
+    "0809.4882": {
+      "title": "Multi-Armed Bandits in Metric Spaces",
+      "published": "2008-09-29",
+      "links": []
+    },
+    "1801.01290": {
+      "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+      "published": "2018-01-04",
+      "links": [
+        "haarnoja/sac"
+      ]
+    },
+    "1702.08734": {
+      "title": "Billion-scale similarity search with GPUs",
+      "published": "2017-02-28",
+      "links": []
+    },
+    "1604.00923": {
+      "title": "Data-Efficient Off-Policy Policy Evaluation for Reinforcement Learning",
+      "published": "2016-04-04",
+      "links": []
+    },
+    "1707.06887": {
+      "title": "A Distributional Perspective on Reinforcement Learning",
+      "published": "2017-07-21",
+      "links": []
+    },
+    "1804.07723": {
+      "title": "Image Inpainting for Irregular Holes Using Partial Convolutions",
+      "published": "2018-04-20",
+      "links": [
+        "NVIDIA/partialconv."
+      ]
+    },
+    "1806.07297": {
+      "title": "Canonical Tensor Decomposition for Knowledge Base Completion",
+      "published": "2018-06-19",
+      "links": []
+    },
+    "1808.06601": {
+      "title": "Video-to-Video Synthesis",
+      "published": "2018-08-20",
+      "links": [
+        "NVIDIA/vid2vid"
+      ]
+    },
+    "1511.06581": {
+      "title": "Dueling Network Architectures for Deep Reinforcement Learning",
+      "published": "2015-11-20",
+      "links": []
+    },
+    "1707.06347": {
+      "title": "Proximal Policy Optimization Algorithms",
+      "published": "2017-07-20",
+      "links": []
+    },
+    "1509.06461": {
+      "title": "Deep Reinforcement Learning with Double Q-learning",
+      "published": "2015-09-22",
+      "links": []
+    },
+    "1003.0146": {
+      "title": "A Contextual-Bandit Approach to Personalized News Article Recommendation",
+      "published": "2010-02-28",
+      "links": []
+    },
+    "1811.11718": {
+      "title": "Partial Convolution based Padding",
+      "published": "2018-11-28",
+      "links": [
+        "NVIDIA/partialconv"
+      ]
+    },
+    "1606.05551": {
+      "title": "Self-adaptation of Mutation Rates in Non-elitist Populations",
+      "published": "2016-06-17",
+      "links": []
+    },
+    "1710.10044": {
+      "title": "Distributional Reinforcement Learning with Quantile Regression",
+      "published": "2017-10-27",
+      "links": []
+    },
+    "1802.06474": {
+      "title": "A Closed-form Solution to Photorealistic Image Stylization",
+      "published": "2018-02-19",
+      "links": [
+        "NVIDIA/FastPhotoStyle"
+      ]
+    },
+    "1705.05065": {
+      "title": "AirSim: High-Fidelity Visual and Physical Simulation for Autonomous Vehicles",
+      "published": "2017-05-15",
+      "links": []
+    },
+    "1802.09477": {
+      "title": "Addressing Function Approximation Error in Actor-Critic Methods",
+      "published": "2018-02-26",
+      "links": []
     }
   },
   "visits": {
@@ -15703,9 +18251,79 @@
     "2311.00423": 90,
     "2302.10632": 90,
     "2408.08821": 90,
-    "2408.10269": 90
+    "2408.10269": 90,
+    "2612.47191": 0,
+    "2612.47188": 0,
+    "2612.47187": 0,
+    "2612.47186": 0,
+    "2612.47176": 0,
+    "2612.47174": 0,
+    "2612.47173": 0,
+    "2612.47170": 0,
+    "2612.47169": 0,
+    "2612.47167": 0,
+    "2612.47164": 0,
+    "2612.47157": 0,
+    "2612.47153": 0,
+    "2612.47148": 0,
+    "2612.47147": 0,
+    "2612.47137": 0,
+    "2612.47136": 0,
+    "2612.47123": 0,
+    "2612.47121": 0,
+    "2612.47119": 0,
+    "2612.47118": 0,
+    "2612.47115": 0,
+    "2612.47113": 0,
+    "2612.47111": 0,
+    "2612.47109": 0,
+    "2612.47105": 0,
+    "2612.47103": 0,
+    "2612.47095": 0,
+    "2612.47094": 0,
+    "2612.47093": 0,
+    "2612.47086": 0,
+    "2612.47085": 0,
+    "2612.47083": 0,
+    "2612.47078": 0,
+    "2612.47064": 0,
+    "2612.47059": 0,
+    "2612.47051": 0,
+    "2612.47049": 0,
+    "2612.47047": 0,
+    "2612.47046": 0,
+    "1810.02019": 90,
+    "1812.08466": 90,
+    "1811.00260": 90,
+    "1903.06946": 90,
+    "1904.09535": 90,
+    "1703.03334": 90,
+    "1711.06798": 90,
+    "1612.01205": 90,
+    "1511.03722": 90,
+    "1901.10746": 90,
+    "1810.02340": 90,
+    "1810.04805": 90,
+    "0809.4882": 90,
+    "1801.01290": 90,
+    "1702.08734": 90,
+    "1604.00923": 90,
+    "1707.06887": 90,
+    "1804.07723": 90,
+    "1806.07297": 90,
+    "1808.06601": 90,
+    "1511.06581": 90,
+    "1707.06347": 90,
+    "1509.06461": 90,
+    "1003.0146": 90,
+    "1811.11718": 90,
+    "1606.05551": 90,
+    "1710.10044": 90,
+    "1802.06474": 90,
+    "1705.05065": 90,
+    "1802.09477": 90
   },
-  "duplicates": 25,
+  "duplicates": 58,
   "drain": {
     "162531238": [
       "facebookresearch/randsent",
