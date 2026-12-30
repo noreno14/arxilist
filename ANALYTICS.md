@@ -37,7 +37,7 @@ Programming languages [................] 1/351
 
 ## Discovery
 
-1 pending pairs · 171 repos awaiting inspection · 0 unresolved search windows
+4 pending pairs · 368 repos awaiting inspection · 0 unresolved search windows
 
 | Source | Inspected | Pairs | Approved | Rejected |
 |---|---:|---:|---:|---:|
@@ -47,7 +47,7 @@ Programming languages [................] 1/351
 | 2612.45388 in:readme | 4 | 0 | 0 | 0 |
 | 2612.45391 in:readme | 7 | 0 | 0 | 0 |
 | 2612.45392 in:readme | 2 | 0 | 0 | 0 |
-| allenai | 4 | 1 | 0 | 0 |
+| allenai | 18 | 4 | 0 | 0 |
 | arxiv in:readme org:NVIDIA | 35 | 94 | 80 | 14 |
 | arxiv in:readme org:microsoft | 100 | 241 | 168 | 73 |
 | arxiv:2311.16716 | 1 | 1 | 1 | 0 |
@@ -68,6 +68,7 @@ Programming languages [................] 1/351
 | 2026-12-29 | weekly | 46 | 29 | 23 | 294 |
 | 2026-12-29 | drain | 492 | 221 | 174 | 0 |
 | 2026-12-30 | discover | 45 | 225 | 175 | 171 |
+| 2026-12-30 | daily | 58 | 239 | 178 | 368 |
 
 ## Papers with multiple projects
 
@@ -79,7 +80,7 @@ Programming languages [................] 1/351
 
 ## Cross-source quality
 
-- GitHub calls per active approval: 2.5 (748/296)
+- GitHub calls per active approval: 2.7 (806/296)
 - Rejected among reviewed pairs: 97/393
 - Median repository creation relative to publication: 0 days (3 pairs)
 - Archived or unavailable repositories: 22

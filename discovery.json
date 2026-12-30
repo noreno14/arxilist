@@ -11597,33 +11597,393 @@
         "1603.07396"
       ],
       "remaining": 0
+    },
+    "58412647": {
+      "name": "allenai/pdffigures2",
+      "created": "2016-05-09T22:39:41Z",
+      "branch": "master",
+      "push": "2024-03-10T09:43:06Z",
+      "checked": "2026-12-30",
+      "stars": 766,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "3c9a7557ebd8cd5ce5ac9a27189c8228d8f0484a",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "3d7ad46753d4a315cccd1c2bcab398380e88c534",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "59848411": {
+      "name": "allenai/openie-standalone",
+      "created": "2016-05-27T16:27:59Z",
+      "branch": "master",
+      "push": "2017-04-20T21:31:21Z",
+      "checked": "2026-12-30",
+      "stars": 332,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "8ec61cf833eb83a92f2f256da29383b915ad2709",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "05ec5296c8460e394bd9abe2122bbc2fe2e6ed19",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "61758076": {
+      "name": "allenai/bi-att-flow",
+      "created": "2016-06-22T23:21:38Z",
+      "branch": "master",
+      "push": "2023-05-31T01:34:05Z",
+      "checked": "2026-12-30",
+      "stars": 1543,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "6b9317b61dcde04bea508b2aeb95f3f940daffce",
+          "evidence": {
+            "1611.01603": {
+              "section": "Demo",
+              "path": "README.md",
+              "context": "ps://www.tensorflow.org/versions/r0.11/tutorials/deep_cnn/index.html#training-a-model-using-multiple-gpu-cards [squad]: http://stanford-qa.com [paper]: https://arxiv.org/abs/1611.01603 [worksheet]: https://worksheets.codalab.org/worksheets/0x37a9b8c44f6845c28866267ef941c89d/ [minjoon]: https://seominjoon.github.io [minjoon-github]: https://gi",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "49004549e9a88b78c359b31481afa7792dbb3f4a",
+      "first": "2026-12-30",
+      "papers": [
+        "1611.01603"
+      ],
+      "remaining": 0
+    },
+    "64435927": {
+      "name": "allenai/XNOR-Net",
+      "created": "2016-07-28T23:57:31Z",
+      "branch": "master",
+      "push": "2017-12-05T01:39:30Z",
+      "checked": "2026-12-30",
+      "stars": 872,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": false,
+      "tests": false,
+      "maturity": 25,
+      "cache": {
+        "README.md": {
+          "sha": "b9787069953cdf0edea0dec48089fa1c27851906",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "4006d594fe0349a5ed4a5ba6795641d9eecb3aac",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "67056968": {
+      "name": "allenai/newtonian",
+      "created": "2016-08-31T17:00:00Z",
+      "branch": "master",
+      "push": "2016-08-31T17:01:23Z",
+      "checked": "2026-12-30",
+      "stars": 11,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": false,
+      "tests": false,
+      "maturity": 25,
+      "cache": {
+        "README.md": {
+          "sha": "33f9cb6ae40d61bdf645eb70b160b88df40a6084",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "f9596a3726ed93b15da85a73c80f431807db5ea8",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "67057134": {
+      "name": "allenai/forces",
+      "created": "2016-08-31T17:02:36Z",
+      "branch": "master",
+      "push": "2017-02-01T19:28:16Z",
+      "checked": "2026-12-30",
+      "stars": 14,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": false,
+      "tests": false,
+      "maturity": 25,
+      "cache": {
+        "README.md": {
+          "sha": "cc34734a4ec1c73747e42f7593c25af3b0328d0c",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "27173506e95ec41df9902b807ebd74f4e3fa202a",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "70000240": {
+      "name": "allenai/figureseer",
+      "created": "2016-10-04T19:47:37Z",
+      "branch": "master",
+      "push": "2020-05-15T15:01:58Z",
+      "checked": "2026-12-30",
+      "stars": 41,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": false,
+      "tests": false,
+      "maturity": 25,
+      "cache": {
+        "Readme.md": {
+          "sha": "3ec30d524b1028d2dd04ec93b792d20acb8f4d22",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "2ee37a89fce69a37f57b75b366d96df1c9aad956",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "71180510": {
+      "name": "allenai/aristo-mini",
+      "created": "2016-10-17T20:56:44Z",
+      "branch": "master",
+      "push": "2018-10-31T21:24:30Z",
+      "checked": "2026-12-30",
+      "stars": 96,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "8ec20c30234407925ac32d7ef821dd2f67a469f7",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "4d99fa4cb9eb1e64d0d21adfea15450d626cfcba",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "72033164": {
+      "name": "allenai/pnp",
+      "created": "2016-10-26T18:36:41Z",
+      "branch": "master",
+      "push": "2019-01-04T18:52:53Z",
+      "checked": "2026-12-30",
+      "stars": 74,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "c1ff9f2ac021a20bb9d8e255e344967e30b7727c",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "d67bce256309855bdb5547d779c995e93bf70db5",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "83077200": {
+      "name": "allenai/alexafsm",
+      "created": "2017-02-24T19:49:32Z",
+      "branch": "master",
+      "push": "2023-05-01T20:15:37Z",
+      "checked": "2026-12-30",
+      "stars": 112,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 100,
+      "cache": {
+        "README.md": {
+          "sha": "a6880f13d62837ea2b8dc5357f3dc2f0f6bfe23a",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "0c2e8842ddbb4a34ac64a5139e7febee3b28889a",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "90894494": {
+      "name": "allenai/citeomatic",
+      "created": "2017-05-10T18:10:23Z",
+      "branch": "master",
+      "push": "2020-01-22T22:20:16Z",
+      "checked": "2026-12-30",
+      "stars": 198,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 100,
+      "cache": {
+        "README.md": {
+          "sha": "cc2675e6071c2d14197bdbb82a038f7e5c457f88",
+          "evidence": {
+            "1802.08301": {
+              "section": "Paper",
+              "path": "README.md",
+              "context": "so include our trained models and steps to replicate our results in the NAACL paper. ## Paper [**Content-based Citation Recommendation (NAACL 2018)**](https://arxiv.org/abs/1802.08301) * Main Results ![alt text](citeomatic_results.png \"Citeomatic Comparison\") ## Data You can download the associated OpenCorpus dataset [here](http://labs",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "e1a0f88371f6aa69ba997f331c34e1428987dc4f",
+      "first": "2026-12-30",
+      "papers": [
+        "1802.08301"
+      ],
+      "remaining": 0
+    },
+    "93787869": {
+      "name": "allenai/essential-terms",
+      "created": "2017-06-08T20:11:08Z",
+      "branch": "stand-alone",
+      "push": "2018-08-03T23:13:21Z",
+      "checked": "2026-12-30",
+      "stars": 26,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "ea94270726006842987434c2565d6be95873b892",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "c591a62e66152ee1755d237056fd4cb1d61b9cd8",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "94383073": {
+      "name": "allenai/spv2",
+      "created": "2017-06-15T00:17:06Z",
+      "branch": "master",
+      "push": "2019-11-20T22:02:58Z",
+      "checked": "2026-12-30",
+      "stars": 259,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "ae3ced955fdee6fda0605dd4f90fba3f11afa3c2",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "4090e99611f429774188f4be9bcb29008e0aef67",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "99970076": {
+      "name": "allenai/document-qa",
+      "created": "2017-08-10T22:36:36Z",
+      "branch": "master",
+      "push": "2024-02-04T03:28:02Z",
+      "checked": "2026-12-30",
+      "stars": 434,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "c8238f40ffc65712f6474bc03e603c62cf64c892",
+          "evidence": {
+            "1710.10723": {
+              "section": "Document QA",
+              "path": "README.md",
+              "context": "## Document QA This repo contains code for our paper [Simple and Effective Multi-Paragraph Reading Comprehension](https://arxiv.org/abs/1710.10723). It can be used to train neural question answering models in tensorflow, and in particular for the case when we want to run the model over multiple paragrap",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "2f9fa6878b60ed8a8a31bcf03f802cde292fe48b",
+      "first": "2026-12-30",
+      "papers": [
+        "1710.10723"
+      ],
+      "remaining": 0
     }
   },
   "links": {
-    "HKUDS/SelfGNN.": [
-      0,
-      "arxiv:2405.20878"
-    ],
-    "HKUDS/EasyST.": [
-      0,
-      "arxiv:2409.06748"
-    ],
-    "HKUDS/GPT-ST.": [
-      0,
-      "arxiv:2311.04245"
-    ],
-    "HKUDS/SimRec.": [
-      0,
-      "arxiv:2303.08537"
-    ],
-    "HKUDS/AutoCF.": [
-      0,
-      "arxiv:2303.07797"
-    ],
-    "HKUDS/FlashST.": [
-      0,
-      "arxiv:2405.17898"
-    ],
     "HKUDS/GraphEdit.": [
       0,
       "arxiv:2402.15183"
@@ -11942,126 +12302,6 @@
     ]
   },
   "pending": {
-    "56835594": [
-      "allenai/tableilp",
-      "allenai",
-      0
-    ],
-    "58412647": [
-      "allenai/pdffigures2",
-      "allenai",
-      0
-    ],
-    "59781489": [
-      "allenai/ike",
-      "allenai",
-      0
-    ],
-    "59848411": [
-      "allenai/openie-standalone",
-      "allenai",
-      0
-    ],
-    "61758076": [
-      "allenai/bi-att-flow",
-      "allenai",
-      0
-    ],
-    "64435927": [
-      "allenai/XNOR-Net",
-      "allenai",
-      0
-    ],
-    "65414561": [
-      "allenai/open_vocab_semparse",
-      "allenai",
-      0
-    ],
-    "67056968": [
-      "allenai/newtonian",
-      "allenai",
-      0
-    ],
-    "67057134": [
-      "allenai/forces",
-      "allenai",
-      0
-    ],
-    "70000240": [
-      "allenai/figureseer",
-      "allenai",
-      0
-    ],
-    "71180510": [
-      "allenai/aristo-mini",
-      "allenai",
-      0
-    ],
-    "72033164": [
-      "allenai/pnp",
-      "allenai",
-      0
-    ],
-    "82223579": [
-      "allenai/deep_qa_experiments",
-      "allenai",
-      0
-    ],
-    "83077200": [
-      "allenai/alexafsm",
-      "allenai",
-      0
-    ],
-    "90894494": [
-      "allenai/citeomatic",
-      "allenai",
-      0
-    ],
-    "91356408": [
-      "allenai/allennlp",
-      "allenai",
-      0
-    ],
-    "92105863": [
-      "allenai/oasp-website",
-      "allenai",
-      0
-    ],
-    "93787869": [
-      "allenai/essential-terms",
-      "allenai",
-      0
-    ],
-    "94383073": [
-      "allenai/spv2",
-      "allenai",
-      0
-    ],
-    "98580005": [
-      "allenai/kubernetes-initializer-python",
-      "allenai",
-      0
-    ],
-    "99970076": [
-      "allenai/document-qa",
-      "allenai",
-      0
-    ],
-    "100521674": [
-      "allenai/allennlp-website",
-      "allenai",
-      0
-    ],
-    "103557619": [
-      "allenai/allennlp-docs",
-      "allenai",
-      0
-    ],
-    "103695766": [
-      "allenai/stardust.github.io",
-      "allenai",
-      0
-    ],
     "105298145": [
       "allenai/bilm-tf",
       "allenai",
@@ -12796,6 +13036,1332 @@
       "fscdc/dVoting",
       "arxiv in:readme topic:reasoning",
       0
+    ],
+    "35127847": [
+      "facebookresearch/CParser",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "54922422": [
+      "facebookresearch/pysparnn",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "58291809": [
+      "facebookresearch/darkforestGo",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "61702909": [
+      "facebookresearch/deepmask",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "63484632": [
+      "facebookresearch/fastText",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "66029808": [
+      "facebookresearch/multipathnet",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "69691737": [
+      "facebookresearch/adaptive-softmax",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "78594383": [
+      "facebookresearch/ResNeXt",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "80774092": [
+      "facebookresearch/TPRNN",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "81227005": [
+      "facebookresearch/faiss",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "84739175": [
+      "facebookresearch/fairseq-lua",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "89266735": [
+      "facebookresearch/ParlAI",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "90197765": [
+      "facebookresearch/clevr-iep",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "91736144": [
+      "facebookresearch/SentEval",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "91736182": [
+      "facebookresearch/InferSent",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "92451791": [
+      "facebookresearch/low-shot-shrink-hallucinate",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "92874033": [
+      "facebookresearch/HVVR",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "93457875": [
+      "facebookresearch/ELF",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "94235039": [
+      "facebookresearch/end-to-end-negotiator",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "95696288": [
+      "facebookresearch/StarSpace",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "96341686": [
+      "facebookresearch/clevr-dataset-gen",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "96553587": [
+      "facebookresearch/SparseConvNet",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "96581737": [
+      "facebookresearch/DrQA",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "98565575": [
+      "facebookresearch/ReAgent",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "110984017": [
+      "facebookresearch/kbc",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "138831170": [
+      "facebookresearch/mmf",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "156246276": [
+      "facebookresearch/text-simplification-evaluation",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "158468845": [
+      "facebookresearch/nevergrad",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "158744364": [
+      "facebookresearch/fbooja",
+      "facebookresearch",
+      0,
+      false
+    ],
+    "1232669890": [
+      "microsoft/SkillOpt",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1004147641": [
+      "microsoft/agent-lightning",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1461163610": [
+      "microsoft/FreeHand",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "860252770": [
+      "microsoft/OmniParser",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "781261349": [
+      "microsoft/RD-Agent",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1222257602": [
+      "microsoft/ResearchStudio",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "81887991": [
+      "microsoft/AirSim",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "740316987": [
+      "microsoft/UFO",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1269879658": [
+      "microsoft/Mage",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "621118467": [
+      "microsoft/JARVIS",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1348005664": [
+      "microsoft/Agensh",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "778431525": [
+      "microsoft/graphrag",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "371257414": [
+      "microsoft/Graphormer",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1236957585": [
+      "microsoft/Resource2Skill",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "472572915": [
+      "microsoft/DCVC",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "853204060": [
+      "microsoft/mattersim",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "861761349": [
+      "microsoft/MoGe",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1206534761": [
+      "microsoft/Orchard-Agentic",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1104435539": [
+      "microsoft/RPG-ZeroRepo",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "181388576": [
+      "microsoft/NeuronBlocks",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "705459649": [
+      "microsoft/SoM",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1232714995": [
+      "microsoft/SkillLens",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1064221999": [
+      "microsoft/multi-agent-marketplace",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "688379529": [
+      "microsoft/RecAI",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "730569410": [
+      "microsoft/promptbase",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "895926919": [
+      "microsoft/poml",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "152634113": [
+      "microsoft/Biodiversity",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "673095495": [
+      "microsoft/OptiGuide",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1225363703": [
+      "microsoft/Huabu",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "370805731": [
+      "microsoft/CvT",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "815271446": [
+      "microsoft/Trace",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "811092760": [
+      "microsoft/Samba",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1066223558": [
+      "microsoft/BC-Bench",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "680334504": [
+      "microsoft/fadtk",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "956539861": [
+      "microsoft/SWE-bench-Live",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "624214018": [
+      "microsoft/ChatGPT-Robot-Manipulation-Prompts",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "860251486": [
+      "microsoft/verus-proof-synthesis",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "94167466": [
+      "microsoft/O-CNN",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "372664885": [
+      "microsoft/TUTA_table_understanding",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "568939312": [
+      "microsoft/syntheseus",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "986645923": [
+      "microsoft/GUI-Actor",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "997254640": [
+      "microsoft/GenCodec",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "642236923": [
+      "microsoft/DPSDA",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "897148306": [
+      "microsoft/TRELLIS",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "643298473": [
+      "microsoft/LLaVA-Med",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "869385351": [
+      "microsoft/SeerAttention",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1008830587": [
+      "microsoft/DAViD",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1009405275": [
+      "microsoft/ArchScale",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "995925757": [
+      "microsoft/DeepVideoDiscovery",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "869996621": [
+      "microsoft/PEACE",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "757877046": [
+      "microsoft/LongRoPE",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "503315788": [
+      "microsoft/causica",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1309039999": [
+      "microsoft/EnvOpt",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "804733113": [
+      "microsoft/SeqSNN",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "198350484": [
+      "microsoft/unilm",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "848189443": [
+      "microsoft/rStar",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "892836375": [
+      "microsoft/Magma",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1052739483": [
+      "microsoft/RepoLaunch",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "432129876": [
+      "microsoft/VQ-Diffusion",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1237164513": [
+      "microsoft/flint-chart",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "989056491": [
+      "microsoft/fides",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "564864688": [
+      "microsoft/binder",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1085876386": [
+      "microsoft/fara",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "989867911": [
+      "microsoft/wina",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "764420850": [
+      "microsoft/chunk-attention",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "286576609": [
+      "microsoft/HoloLens2ForCV",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "808015120": [
+      "microsoft/PromptWizard",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "554730813": [
+      "microsoft/robustlearn",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1235183972": [
+      "microsoft/AutoSaddler",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "927333828": [
+      "microsoft/retrochimera",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "634734380": [
+      "microsoft/clinical-self-verification",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "784017467": [
+      "microsoft/rho",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1226087495": [
+      "microsoft/LatentSpatialMemory",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1004098930": [
+      "microsoft/villa-x",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1309587458": [
+      "microsoft/VibeASR.cpp",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "881200692": [
+      "microsoft/InvisMark",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "829565581": [
+      "microsoft/tale-suite",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "571382750": [
+      "microsoft/X-Decoder",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1203307976": [
+      "microsoft/delegate52",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1067453203": [
+      "microsoft/acon",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "151300728": [
+      "microsoft/jericho",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1064257469": [
+      "microsoft/global-renewables-watch",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "702765850": [
+      "microsoft/ToolTalk",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "834265687": [
+      "microsoft/SecRL",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "936035561": [
+      "microsoft/mineworld",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "633298050": [
+      "microsoft/CoML",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "731416069": [
+      "microsoft/Peekaboo",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1103711787": [
+      "microsoft/InfoAgent",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "716013291": [
+      "microsoft/Everything-of-Thoughts-XoT",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1052616930": [
+      "microsoft/SheetBrain",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "595569115": [
+      "microsoft/Imitating-Human-Behaviour-w-Diffusion",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1081950545": [
+      "microsoft/llm-42",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1410693378": [
+      "microsoft/Hybrid-Computer-Use",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "914751062": [
+      "microsoft/scene-aware-robot-BT-planner",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "1225799532": [
+      "microsoft/ai-diffusion-report",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "942419576": [
+      "microsoft/ReMe",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "614230777": [
+      "microsoft/MM-REACT",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "627226354": [
+      "microsoft/Swin3D",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "934550158": [
+      "microsoft/nanovppo",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "715691302": [
+      "microsoft/folx",
+      "arxiv in:readme org:microsoft",
+      0,
+      false
+    ],
+    "121539858": [
+      "NVIDIA/FastPhotoStyle",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "176982014": [
+      "NVIDIA/Megatron-LM",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "152616802": [
+      "NVIDIA/cuml",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "803302515": [
+      "NVIDIA/audio-flamingo",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1153657100": [
+      "NVIDIA/DreamDojo",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "639097338": [
+      "NVIDIA/garak",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1308157901": [
+      "NVIDIA/NOCA",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1218835372": [
+      "NVIDIA/flashdreams",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1128525239": [
+      "NVIDIA/personaplex",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "156152777": [
+      "NVIDIA/partialconv",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "587447959": [
+      "NVIDIA/torch-harmonics",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "696782184": [
+      "NVIDIA/makani",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "884452470": [
+      "NVIDIA/kvpress",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "683192493": [
+      "NVIDIA/earth2mip",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1189925573": [
+      "NVIDIA/Kumo-TS",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "999149797": [
+      "NVIDIA/GR00T-Dreams",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1173029243": [
+      "NVIDIA/SOL-ExecBench",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1034347645": [
+      "NVIDIA/Audio2Face-3D-Training-Framework",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1020309620": [
+      "NVIDIA/diffusion-audio-restoration",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1034647520": [
+      "NVIDIA/Audio2Face-3D-SDK",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "784470957": [
+      "NVIDIA/RULER",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "884321161": [
+      "NVIDIA/ngpt",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "946829547": [
+      "NVIDIA/Isaac-GR00T",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "144782044": [
+      "NVIDIA/vid2vid",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1243714244": [
+      "NVIDIA/harmonizer",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1277059539": [
+      "NVIDIA/Spatial-IQ",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1076526906": [
+      "NVIDIA/OWL",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "233710742": [
+      "NVIDIA/UnsupervisedLandmarkLearning",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "979041818": [
+      "NVIDIA/whetstone",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1376432890": [
+      "NVIDIA/swe-serve",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1076528530": [
+      "NVIDIA/barney",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1246936444": [
+      "NVIDIA/instant-nurec",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1171196334": [
+      "NVIDIA/Ising-Decoding",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1311287704": [
+      "NVIDIA/SymNMF-factors",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "1429957135": [
+      "NVIDIA/atom-game",
+      "arxiv in:readme org:NVIDIA",
+      0,
+      false
+    ],
+    "151619717": [
+      "google-research/google-research",
+      "google-research",
+      0,
+      false
+    ],
+    "153201352": [
+      "google-research/language",
+      "google-research",
+      0,
+      false
+    ],
+    "164580722": [
+      "google-research/arxiv-latex-cleaner",
+      "google-research",
+      0,
+      false
+    ],
+    "175291625": [
+      "google-research/morph-net",
+      "google-research",
+      0,
+      false
+    ],
+    "179392361": [
+      "google-research/lingvo-lab",
+      "google-research",
+      0,
+      false
+    ],
+    "183466056": [
+      "google-research/proteinfer",
+      "google-research",
+      0,
+      false
+    ],
+    "194179660": [
+      "google-research/tf-slim",
+      "google-research",
+      0,
+      false
+    ],
+    "209604654": [
+      "google-research/task_adaptation",
+      "google-research",
+      0,
+      false
+    ],
+    "215890886": [
+      "google-research/text-to-text-transfer-transformer",
+      "google-research",
+      0,
+      false
+    ],
+    "216298671": [
+      "google-research/neural-structural-optimization",
+      "google-research",
+      0,
+      false
+    ],
+    "217529714": [
+      "google-research/dex-lang",
+      "google-research",
+      0,
+      false
+    ],
+    "218764896": [
+      "google-research/lasertagger",
+      "google-research",
+      0,
+      false
+    ],
+    "224050000": [
+      "google-research/rigl",
+      "google-research",
+      0,
+      false
+    ],
+    "226020168": [
+      "google-research/augmix",
+      "google-research",
+      0,
+      false
+    ],
+    "238153894": [
+      "google-research/self-organising-systems",
+      "google-research",
+      0,
+      false
+    ],
+    "259940805": [
+      "google-research/bleurt",
+      "google-research",
+      0,
+      false
+    ],
+    "267927617": [
+      "google-research/usnea",
+      "google-research",
+      0,
+      false
+    ],
+    "275279303": [
+      "google-research/agent-based-epidemic-sim",
+      "google-research",
+      0,
+      false
+    ],
+    "281770989": [
+      "google-research/kubric",
+      "google-research",
+      0,
+      false
+    ],
+    "285369787": [
+      "google-research/dice_rl",
+      "google-research",
+      0,
+      false
+    ],
+    "287389464": [
+      "google-research/ml-for-systems-taxonomy",
+      "google-research",
+      0,
+      false
+    ],
+    "290962194": [
+      "google-research/structured-additive-IR",
+      "google-research",
+      0,
+      false
+    ],
+    "292792659": [
+      "google-research/robustness_metrics",
+      "google-research",
+      0,
+      false
+    ],
+    "295559343": [
+      "google-research/federated",
+      "google-research",
+      0,
+      false
+    ],
+    "299657495": [
+      "google-research/si-score",
+      "google-research",
+      0,
+      false
+    ],
+    "302175093": [
+      "google-research/social_cascades",
+      "google-research",
+      0,
+      false
+    ],
+    "302431141": [
+      "google-research/math-opt-benchmark",
+      "google-research",
+      0,
+      false
+    ],
+    "136460160": [
+      "vamshikrishna144/todoWithNode",
+      "2612.45392 in:readme",
+      0,
+      false
+    ],
+    "190036491": [
+      "shigurenimo/million",
+      "2612.45392 in:readme",
+      0,
+      false
+    ],
+    "714718279": [
+      "Carl251936/Finish-Story",
+      "2612.45391 in:readme",
+      0,
+      false
+    ],
+    "705773035": [
+      "mamta691/CREDIT-CARD-FAULT-DETECTION",
+      "2612.45391 in:readme",
+      0,
+      false
+    ],
+    "189299432": [
+      "ModelDBRepository/184298",
+      "2612.45391 in:readme",
+      0,
+      false
+    ],
+    "1016267825": [
+      "getquoteonline/Explore-Aviation-Procurement-Solutions-at-Optiaero.com",
+      "2612.45391 in:readme",
+      0,
+      false
+    ],
+    "1015546882": [
+      "getquoteonline/Valley-of-Parts-Electronic-NSN-Aviation-Parts-Supplier-USA",
+      "2612.45391 in:readme",
+      0,
+      false
+    ],
+    "1016970001": [
+      "getquoteonline/ValleyOfParts.com-Aircraft-Defense-Parts-Distributor-by-NSN",
+      "2612.45391 in:readme",
+      0,
+      false
+    ],
+    "1016974833": [
+      "getquoteonline/Optiaero.com-Defense-Logistics-NSN-Parts-Distribution",
+      "2612.45391 in:readme",
+      0,
+      false
+    ],
+    "1505961319": [
+      "y-y-sheng/Look-Ahead-Together-Act-Locally",
+      "2612.45387 in:readme",
+      0,
+      false
+    ],
+    "1214465760": [
+      "lolololololololololololollolollollolo/lolololololololololololollolollollolo.github.io",
+      "2612.45387 in:readme",
+      0,
+      false
+    ],
+    "714555551": [
+      "dapulmh/Tugas-Eksperimen-1-Daffa-MH",
+      "2612.45387 in:readme",
+      0,
+      false
+    ],
+    "189298179": [
+      "ModelDBRepository/184306",
+      "2612.45387 in:readme",
+      0,
+      false
+    ],
+    "1017537279": [
+      "getquoteonline/PartsQuoteHub.org-NSN-Aviation-Electronic-Parts-Supplier-Distributor-in-Denver-Colorado-USA",
+      "2612.45387 in:readme",
+      0,
+      false
+    ],
+    "1380208958": [
+      "AlokYaduvanshi14/DASHBOARD",
+      "2612.45387 in:readme",
+      0,
+      false
+    ],
+    "1511873378": [
+      "ely2ba/rl-can-be-unscrambled",
+      "arxiv:2612.45376",
+      0,
+      false
+    ],
+    "1482923069": [
+      "shaadam/p31DyslexiaData",
+      "arxiv:2612.45337",
+      0,
+      false
+    ],
+    "1513186633": [
+      "argosresearch/vtab1k-strong-baselines",
+      "arxiv:2612.45329",
+      0,
+      false
+    ],
+    "1514160996": [
+      "sorukumar/vow-parallel-collision-lean",
+      "2612.45388 in:readme",
+      0,
+      false
+    ],
+    "824097380": [
+      "wang748/test_dir",
+      "2612.45388 in:readme",
+      0,
+      false
+    ],
+    "1016275535": [
+      "getquoteonline/Electronic-Components-NSN-Distributors-Partsquotehub.org",
+      "2612.45388 in:readme",
+      0,
+      false
+    ],
+    "720553926": [
+      "Ganeshnaik-hub/Power-BI---Crypto_Currency_repport",
+      "2612.45388 in:readme",
+      0,
+      false
+    ],
+    "1134743839": [
+      "HaiseSasaki-MW/Barcode",
+      "2612.45386 in:readme",
+      0,
+      false
+    ],
+    "1134734167": [
+      "HaiseSasaki-MW/SongTest",
+      "2612.45386 in:readme",
+      0,
+      false
+    ],
+    "1016284599": [
+      "getquoteonline/Fast-Aerospace-Military-Parts-Fulfillment-Valleyofparts.com",
+      "2612.45386 in:readme",
+      0,
+      false
+    ],
+    "1017501982": [
+      "getquoteonline/Optiaero.com-NSN-Aviation-Electronic-Parts-Supplier-Distributor-in-Chicago-Illinois-USA",
+      "2612.45385 in:readme",
+      0,
+      false
+    ],
+    "189300323": [
+      "ModelDBRepository/184338",
+      "2612.45385 in:readme",
+      0,
+      false
+    ],
+    "189299943": [
+      "ModelDBRepository/184322",
+      "2612.45385 in:readme",
+      0,
+      false
+    ],
+    "816115701": [
+      "HKUDS/DiffMM",
+      "arxiv:2406.11781",
+      0,
+      false
+    ],
+    "725510888": [
+      "HKUDS/GraphPro",
+      "arxiv:2311.16716",
+      0,
+      false
     ]
   },
   "cursors": {
@@ -13613,6 +15179,46 @@
       },
       "queued": 171,
       "matches": 175
+    },
+    {
+      "day": "2026-12-30",
+      "mode": "daily",
+      "requests": 58,
+      "scanned": 239,
+      "areas": {
+        "Retrieval": 7,
+        "Coding": 6,
+        "Scientific discovery": 9,
+        "Agents": 43,
+        "Education": 1,
+        "Graph learning": 11,
+        "Language models": 24,
+        "Multimedia": 2,
+        "Spatiotemporal models": 7,
+        "Recommendation": 23,
+        "Reinforcement learning": 25,
+        "Clustering": 1,
+        "Optimization": 2,
+        "Image generation": 3,
+        "Evaluation": 36,
+        "Computer vision": 29,
+        "Programming languages": 1,
+        "Model efficiency": 39,
+        "Scientific computing": 18,
+        "Robotics": 8,
+        "Causal inference": 1,
+        "Video compression": 7,
+        "Image compression": 4,
+        "Privacy": 4,
+        "Reasoning": 2,
+        "Visualization": 2,
+        "Video generation": 6,
+        "Multimodal models": 14,
+        "Machine learning": 11,
+        "Speech": 5
+      },
+      "queued": 368,
+      "matches": 178
     }
   ],
   "blocked": [],
