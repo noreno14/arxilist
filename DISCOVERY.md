@@ -4,6 +4,7 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 
 | Score | Evidence | Paper | Action | Maturity | Activity | Age | Signals |
 |---:|---|---|---|---:|---:|---:|---|
+| 10 | [allenai/dqa-net](https://github.com/allenai/dqa-net/blob/master/README.md) | [1603.07396](https://arxiv.org/abs/1603.07396) | review | 50 | 0 | 0 | prominent |
 
 ## Archived or unavailable
 

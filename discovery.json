@@ -363,7 +363,202 @@
     "modeldbrepository/184338": "189300323",
     "modeldbrepository/184322": "189299943",
     "hkuds/diffmm": "816115701",
-    "hkuds/graphpro": "725510888"
+    "hkuds/graphpro": "725510888",
+    "allenai/nlpstack": "13838096",
+    "allenai/taggers": "15061155",
+    "allenai/common": "15063788",
+    "allenai/sbt-plugins": "15742018",
+    "allenai/tuffylite": "21746461",
+    "allenai/hackaton-realandrational": "22739816",
+    "allenai/gulp-cache-breaker": "23938094",
+    "allenai/angular-web.recipe": "24647659",
+    "allenai/node-express.recipe": "25057418",
+    "allenai/syrup": "25894924",
+    "allenai/datastore": "26135855",
+    "allenai/pesto": "26139580",
+    "allenai/ai2-project-starter": "26991534",
+    "allenai/pdffigures": "27358961",
+    "allenai/jverbnet": "28751881",
+    "allenai/meta-eval": "30378791",
+    "allenai/pipeline": "31559978",
+    "allenai/ml": "35112898",
+    "allenai/equationtree": "37549716",
+    "allenai/science-parse": "41012501",
+    "allenai/deep_qa": "47793051",
+    "allenai/dqa-net": "52249404",
+    "allenai/diagram-viz": "52380092",
+    "allenai/eccv_imagenet_temp": "53303524",
+    "allenai/tableilp": "56835594",
+    "allenai/pdffigures2": "58412647",
+    "allenai/ike": "59781489",
+    "allenai/openie-standalone": "59848411",
+    "allenai/bi-att-flow": "61758076",
+    "allenai/xnor-net": "64435927",
+    "allenai/open_vocab_semparse": "65414561",
+    "allenai/newtonian": "67056968",
+    "allenai/forces": "67057134",
+    "allenai/figureseer": "70000240",
+    "allenai/aristo-mini": "71180510",
+    "allenai/pnp": "72033164",
+    "allenai/deep_qa_experiments": "82223579",
+    "allenai/alexafsm": "83077200",
+    "allenai/citeomatic": "90894494",
+    "allenai/allennlp": "91356408",
+    "allenai/oasp-website": "92105863",
+    "allenai/essential-terms": "93787869",
+    "allenai/spv2": "94383073",
+    "allenai/kubernetes-initializer-python": "98580005",
+    "allenai/document-qa": "99970076",
+    "allenai/allennlp-website": "100521674",
+    "allenai/allennlp-docs": "103557619",
+    "allenai/stardust.github.io": "103695766",
+    "allenai/bilm-tf": "105298145",
+    "allenai/ai2thor": "107305157",
+    "allenai/hierplane": "107590297",
+    "allenai/ontoemma": "108581328",
+    "allenai/semanticilp": "110269537",
+    "allenai/allennlp-as-a-library-example": "110754703",
+    "allenai/scitail": "111721099",
+    "allenai/arc-solvers": "116291458",
+    "allenai/arxiv-vanity-magic-mirror": "116855127",
+    "allenai/wikitables-executor": "120368899",
+    "allenai/allennlp-simple-server-visualization": "120958381",
+    "allenai/peerread": "121447308",
+    "allenai/amti": "123380305",
+    "allenai/propara": "123499673",
+    "allenai/acl2018-semantic-parsing-tutorial": "123642104",
+    "allenai/twentyquestions": "123744855",
+    "allenai/deepfigures-open": "128428442",
+    "allenai/allennlp-conda-linux-anvil": "134892388",
+    "allenai/allennlp-demo": "136056285",
+    "allenai/semeval-2019-task-10": "139078248",
+    "allenai/homebrew-beaker": "140628570",
+    "tuannx/paper-implementations": "1516782793",
+    "edumorgado1/informe-3": "380383919",
+    "getquoteonline/777connect.com-complete-nsn-it-hardware-aircraft-parts-portal": "1016965571",
+    "getquoteonline/skyhighparts.com-authorized-nsn-avionics-product-distributors": "1016967024",
+    "getquoteonline/nsnpartlookup.com-find-nsn-oem-parts-for-aircraft-and-navy": "1016981259",
+    "getquoteonline/partsquote.org-global-distributor-for-nsn-avionic-parts": "1016983501",
+    "getquoteonline/777connect.com-aircraft-parts-nsn-lookup-instant-quotes": "1016979265",
+    "baishuanghao/my_arxiv_daily": "794601526",
+    "lylytm/poderua-lab": "1516400286",
+    "chironmind/pytechnicalindicators-benchmarks": "1029313821",
+    "titut07/pitek": "832721479",
+    "getquoteonline/verified-aviation-electronic-suppliers-at-nsnpartlookup.com": "1016264848",
+    "getquoteonline/k825-best-top-trusted-nsn-electronic-aviation-parts-distributor-supplier-usa": "1015557570",
+    "modeldbrepository/184342": "189300463",
+    "modeldbrepository/184172": "189297656",
+    "modeldbrepository/184304": "189300958",
+    "getquoteonline/skyhighparts-reputated-nsn-aviation-electronic-parts-distributor-supplier-united-state-near-me-": "1015542837",
+    "getquoteonline/nsnpartlookup.com-search-military-parts-by-niin-cage-fsc": "1016974440",
+    "getquoteonline/k825.store-smart-nsn-lookup-and-procurement-gateway": "1016970895",
+    "getquoteonline/k825.store-nsn-aviation-electronic-parts-supplier-distributor-in-denver-colorado-usa": "1017509861",
+    "lylytm/rlunscramble-lab": "1516378502",
+    "nathanawmk/ethereum-setup-on-ubuntu": "127773060",
+    "getquoteonline/search-quote-electronic-parts-in-seconds-getaquote.store": "1016286481",
+    "modeldbrepository/184345": "189300455",
+    "getquoteonline/getaquote.store-b2b-nsn-marketplace-for-global-buyers": "1016970434",
+    "getquoteonline/directorycomet.com-nsn-aviation-electronic-parts-supplier-distributor-in-minneapolis-minnesota-usa": "1017544780",
+    "hcplab-sysu/embodied_ai_paper_list": "811638645",
+    "sapientinc/hrm": "1016423859",
+    "skyworkai/skywork-r1v": "948904124",
+    "mbzuai-oryx/awesome-llm-post-training": "932076703",
+    "davidzwz/awesome-rag-reasoning": "1004563738",
+    "ysymyth/react": "565563619",
+    "seal-rg/recurrent-pretraining": "929050264",
+    "uditakhourii/neuroarxiv": "1323919094",
+    "shure-dev/awesome-llm-papers-comprehensive-topics": "742667785",
+    "prime-rl/prime": "910395438",
+    "njuagent/awesome-llm-reasoning-with-nesy": "881292539",
+    "sunrainyg/randopt": "1161038816",
+    "openbiolink/thoughtsource": "494468353",
+    "ruc-nlpir/search-o1": "911680526",
+    "reasoning-survey/awesome-reasoning-foundation-models": "721539172",
+    "ccclyu/awesome-deeplogic": "231780455",
+    "masamasa59/ai-agent-papers": "886448921",
+    "prime-rl/ttrl": "971091060",
+    "reasoning-machines/pal": "567774780",
+    "stepfun-ai/step1x-edit": "971293318",
+    "posgnu/rci-agent": "622581880",
+    "ruc-nlpir/webthinker": "956332356",
+    "lucidrains/tiny-recursive-model": "1071726124",
+    "open-thoughts/open-thoughts": "923252926",
+    "hustvl/alphadrive": "945406461",
+    "superbrucejia/awesome-llm-self-consistency": "702183597",
+    "sail-sg/oat": "872813089",
+    "balrog-ai/balrog": "891746957",
+    "wild-cooperation-hub/awesome-mllm-reasoning-benchmarks": "939771962",
+    "prime-rl/simplevla-rl": "989893422",
+    "rowanz/r2c": "161720525",
+    "nvlabs/alpamayo": "1099546176",
+    "gair-nlp/octothinker": "967908227",
+    "pseudotensor/open-strawberry": "857617034",
+    "clement-bonnet/lpn": "886164888",
+    "umass-embodied-agi/mirage": "1003770391",
+    "iaar-shanghai/icsfsurvey": "808947743",
+    "mbzuai-oryx/loopedwsp": "1468373092",
+    "startluxlabs/startlux-decision": "1395116154",
+    "meta-prompting/meta-prompting": "720608869",
+    "llm360/reasoning360": "930488698",
+    "ruc-nlpir/deepagent": "1066471156",
+    "iiis-ai/cumulative-reasoning": "676875275",
+    "leduckhai/sentiment-reasoning": "177295490",
+    "turningpoint-ai/visualthinker-r1-zero": "937837971",
+    "ucsc-vlaa/medreason": "958321496",
+    "prime-rl/entropy-mechanism-of-rl": "991919898",
+    "nvlabs/rlp": "1064849471",
+    "zhenyi4/codi": "996392031",
+    "allenai/lumos": "698799276",
+    "blacksnail789521/time-series-reasoning-survey": "1054631603",
+    "eqimp/hogwild_llm": "962524911",
+    "lcqysl/diffthinker": "1124623083",
+    "zjunlp/easyinstruct": "610618451",
+    "zchoi/awesome-post-training-for-mllms": "1249719310",
+    "bowang-lab/bioreason": "994415380",
+    "dataarctech/sql-r1": "981865038",
+    "davidzwz/awesome-deep-research": "997120524",
+    "lucidrains/coconut-pytorch": "902393964",
+    "lcqysl/gems": "1195892036",
+    "amap-ml/thinking-with-map": "1129387981",
+    "ekonwang/geovista": "1098112571",
+    "yifanzhang-pro/automathtext": "748922831",
+    "tyler-romero/micror1": "926933005",
+    "zjunlp/lightthinker": "901162780",
+    "lasgroup/sdpo": "1141366737",
+    "alab-nii/chain-of-thought": "679079596",
+    "lucidrains/hrm": "1025660537",
+    "tiger-ai-lab/structlm": "763236204",
+    "hoar012/awesome-multimodal-embodied-ai": "1007705288",
+    "alexiglad/ebt": "1008775535",
+    "genrm-star/genrm-critiques": "873703999",
+    "nvlabs/alpamayo-coc-autolabeler": "1248392769",
+    "tiger-ai-lab/mammoth": "687815603",
+    "rmanluo/chatrule": "746422578",
+    "vaew/awesome-spatial-visual-reasoning-mllms": "991431218",
+    "mrkkew/awesome-loop-transformers": "1356607698",
+    "tianhongzxy/core": "637456816",
+    "nvlabs/gdpo": "1112757335",
+    "nvlabs/alpamayo1.5": "1171205135",
+    "zjunlp/knowagent": "688046236",
+    "hkunlp/diffusion-vs-ar": "875867769",
+    "woooodyy/llm-reverse-curriculum-rl": "754690615",
+    "tmlr-group/alphaapollo": "1070226056",
+    "debjitpaul/refiner": "622628228",
+    "zai-org/glm-v": "1010055053",
+    "diagram-of-thought/diagram-of-thought": "857705179",
+    "baohaoliao/rsd": "931557915",
+    "sileod/reasoning-core": "945930963",
+    "zou-group/sirius": "927943606",
+    "uclaml/rephrase-and-respond": "705967381",
+    "cjreinforce/pure": "929766311",
+    "liziniu/gem": "877145640",
+    "nvlabs/nft": "1000161083",
+    "madaan/self-refine": "620333997",
+    "nvlabs/qerl": "1062171191",
+    "anchen1011/fireact": "701868592",
+    "zichengxu/decoding-tree-sketching": "1081581967",
+    "fannie1208/w4s": "961204508",
+    "fscdc/dvoting": "1151101945"
   },
   "repos": {
     "35127847": {
@@ -11290,33 +11485,121 @@
         "2311.16716"
       ],
       "remaining": 0
+    },
+    "13838096": {
+      "name": "allenai/nlpstack",
+      "created": "2013-10-24T16:43:22Z",
+      "branch": "master",
+      "push": "2017-04-08T00:10:40Z",
+      "checked": "2026-12-30",
+      "stars": 43,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "284c5903a3e7704b7dcf70fe8d68f29bd18828b7",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "b41ac75f093842485a24d6540ed417964e85c2fb",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "27358961": {
+      "name": "allenai/pdffigures",
+      "created": "2014-12-01T02:26:00Z",
+      "branch": "master",
+      "push": "2018-04-09T16:53:19Z",
+      "checked": "2026-12-30",
+      "stars": 130,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "bfc54419094fb91326fe81329e98da8551e115da",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "ffbeba09658341304c917d2277b680e6fc643f0d",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "41012501": {
+      "name": "allenai/science-parse",
+      "created": "2015-08-19T04:03:40Z",
+      "branch": "master",
+      "push": "2024-05-26T23:14:07Z",
+      "checked": "2026-12-30",
+      "stars": 714,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "65d5d22e5ac57d7ac88a301ac7f6d776ede3821a",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "f83983aa1b898f0e47c97f4997c57427bf277182",
+      "first": "2026-12-30",
+      "papers": [],
+      "remaining": 0
+    },
+    "52249404": {
+      "name": "allenai/dqa-net",
+      "created": "2016-02-22T05:30:10Z",
+      "branch": "master",
+      "push": "2017-04-11T22:13:55Z",
+      "checked": "2026-12-30",
+      "stars": 39,
+      "archived": false,
+      "source": "allenai",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "ea553b72285c3a4f69100638154daccae29a9f0b",
+          "evidence": {
+            "1603.07396": {
+              "section": "DQA-Net",
+              "path": "README.md",
+              "context": "# DQA-Net This is the original source code for DQA-Net described in [\"A Diagram is Worth a Dozen Images\"] (http://arxiv.org/abs/1603.07396) ## Quick Start ### 1. Install Requirements - Python (verified on 3.5.1) - Python packages: numpy, progressbar2, nltk, tensorflow, h5py, [qa2hypo](https://gi",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "c497e950017e69952deae3ffd07920a5bfb9f468",
+      "first": "2026-12-30",
+      "papers": [
+        "1603.07396"
+      ],
+      "remaining": 0
     }
   },
   "links": {
-    "HKUDS/RecDiff.": [
-      0,
-      "arxiv:2406.01629"
-    ],
-    "HKUDS/OpenGraph.": [
-      0,
-      "arxiv:2403.01121"
-    ],
-    "HKUDS/DSL.": [
-      0,
-      "arxiv:2305.12685"
-    ],
-    "HKUDS/STExplainer.": [
-      0,
-      "arxiv:2310.17149"
-    ],
-    "HKUDS/GraphAug.": [
-      0,
-      "arxiv:2403.16656"
-    ],
-    "HKUDS/GraphGPT.": [
-      0,
-      "arxiv:2310.13023"
-    ],
     "HKUDS/SelfGNN.": [
       0,
       "arxiv:2405.20878"
@@ -11658,30 +11941,869 @@
       "y-y-sheng/Look-Ahead-Together-Act-Locally"
     ]
   },
-  "pending": {},
+  "pending": {
+    "56835594": [
+      "allenai/tableilp",
+      "allenai",
+      0
+    ],
+    "58412647": [
+      "allenai/pdffigures2",
+      "allenai",
+      0
+    ],
+    "59781489": [
+      "allenai/ike",
+      "allenai",
+      0
+    ],
+    "59848411": [
+      "allenai/openie-standalone",
+      "allenai",
+      0
+    ],
+    "61758076": [
+      "allenai/bi-att-flow",
+      "allenai",
+      0
+    ],
+    "64435927": [
+      "allenai/XNOR-Net",
+      "allenai",
+      0
+    ],
+    "65414561": [
+      "allenai/open_vocab_semparse",
+      "allenai",
+      0
+    ],
+    "67056968": [
+      "allenai/newtonian",
+      "allenai",
+      0
+    ],
+    "67057134": [
+      "allenai/forces",
+      "allenai",
+      0
+    ],
+    "70000240": [
+      "allenai/figureseer",
+      "allenai",
+      0
+    ],
+    "71180510": [
+      "allenai/aristo-mini",
+      "allenai",
+      0
+    ],
+    "72033164": [
+      "allenai/pnp",
+      "allenai",
+      0
+    ],
+    "82223579": [
+      "allenai/deep_qa_experiments",
+      "allenai",
+      0
+    ],
+    "83077200": [
+      "allenai/alexafsm",
+      "allenai",
+      0
+    ],
+    "90894494": [
+      "allenai/citeomatic",
+      "allenai",
+      0
+    ],
+    "91356408": [
+      "allenai/allennlp",
+      "allenai",
+      0
+    ],
+    "92105863": [
+      "allenai/oasp-website",
+      "allenai",
+      0
+    ],
+    "93787869": [
+      "allenai/essential-terms",
+      "allenai",
+      0
+    ],
+    "94383073": [
+      "allenai/spv2",
+      "allenai",
+      0
+    ],
+    "98580005": [
+      "allenai/kubernetes-initializer-python",
+      "allenai",
+      0
+    ],
+    "99970076": [
+      "allenai/document-qa",
+      "allenai",
+      0
+    ],
+    "100521674": [
+      "allenai/allennlp-website",
+      "allenai",
+      0
+    ],
+    "103557619": [
+      "allenai/allennlp-docs",
+      "allenai",
+      0
+    ],
+    "103695766": [
+      "allenai/stardust.github.io",
+      "allenai",
+      0
+    ],
+    "105298145": [
+      "allenai/bilm-tf",
+      "allenai",
+      0
+    ],
+    "107305157": [
+      "allenai/ai2thor",
+      "allenai",
+      0
+    ],
+    "107590297": [
+      "allenai/hierplane",
+      "allenai",
+      0
+    ],
+    "108581328": [
+      "allenai/ontoemma",
+      "allenai",
+      0
+    ],
+    "110269537": [
+      "allenai/semanticilp",
+      "allenai",
+      0
+    ],
+    "110754703": [
+      "allenai/allennlp-as-a-library-example",
+      "allenai",
+      0
+    ],
+    "111721099": [
+      "allenai/scitail",
+      "allenai",
+      0
+    ],
+    "116291458": [
+      "allenai/ARC-Solvers",
+      "allenai",
+      0
+    ],
+    "116855127": [
+      "allenai/arxiv-vanity-magic-mirror",
+      "allenai",
+      0
+    ],
+    "120368899": [
+      "allenai/wikitables-executor",
+      "allenai",
+      0
+    ],
+    "120958381": [
+      "allenai/allennlp-simple-server-visualization",
+      "allenai",
+      0
+    ],
+    "121447308": [
+      "allenai/PeerRead",
+      "allenai",
+      0
+    ],
+    "123380305": [
+      "allenai/amti",
+      "allenai",
+      0
+    ],
+    "123499673": [
+      "allenai/propara",
+      "allenai",
+      0
+    ],
+    "123642104": [
+      "allenai/acl2018-semantic-parsing-tutorial",
+      "allenai",
+      0
+    ],
+    "123744855": [
+      "allenai/twentyquestions",
+      "allenai",
+      0
+    ],
+    "128428442": [
+      "allenai/deepfigures-open",
+      "allenai",
+      0
+    ],
+    "134892388": [
+      "allenai/allennlp-conda-linux-anvil",
+      "allenai",
+      0
+    ],
+    "136056285": [
+      "allenai/allennlp-demo",
+      "allenai",
+      0
+    ],
+    "139078248": [
+      "allenai/semeval-2019-task-10",
+      "allenai",
+      0
+    ],
+    "140628570": [
+      "allenai/homebrew-beaker",
+      "allenai",
+      0
+    ],
+    "1516782793": [
+      "tuannx/paper-implementations",
+      "2612.45380 in:readme",
+      0
+    ],
+    "380383919": [
+      "edumorgado1/informe-3",
+      "2612.45380 in:readme",
+      0
+    ],
+    "1016965571": [
+      "getquoteonline/777Connect.com-Complete-NSN-IT-Hardware-Aircraft-Parts-Portal",
+      "2612.45380 in:readme",
+      0
+    ],
+    "1016967024": [
+      "getquoteonline/SkyhighParts.com-Authorized-NSN-Avionics-Product-Distributors",
+      "2612.45380 in:readme",
+      0
+    ],
+    "1016981259": [
+      "getquoteonline/NSNPartLookup.com-Find-NSN-OEM-Parts-for-Aircraft-and-Navy",
+      "2612.45380 in:readme",
+      0
+    ],
+    "1016983501": [
+      "getquoteonline/PartsQuote.org-Global-Distributor-for-NSN-Avionic-Parts",
+      "2612.45380 in:readme",
+      0
+    ],
+    "1016979265": [
+      "getquoteonline/777Connect.com-Aircraft-Parts-NSN-Lookup-Instant-Quotes",
+      "2612.45380 in:readme",
+      0
+    ],
+    "794601526": [
+      "BaiShuanghao/my_arXiv_daily",
+      "2612.45377 in:readme",
+      0
+    ],
+    "1516400286": [
+      "LyLyTM/poderua-lab",
+      "2612.45377 in:readme",
+      0
+    ],
+    "1029313821": [
+      "chironmind/PyTechnicalIndicators-Benchmarks",
+      "2612.45377 in:readme",
+      0
+    ],
+    "832721479": [
+      "titut07/pitek",
+      "2612.45377 in:readme",
+      0
+    ],
+    "1016264848": [
+      "getquoteonline/Verified-Aviation-Electronic-Suppliers-at-Nsnpartlookup.com",
+      "2612.45377 in:readme",
+      0
+    ],
+    "1015557570": [
+      "getquoteonline/K825-Best-Top-Trusted-NSN-Electronic-Aviation-Parts-Distributor-Supplier-USA",
+      "2612.45377 in:readme",
+      0
+    ],
+    "189300463": [
+      "ModelDBRepository/184342",
+      "2612.45377 in:readme",
+      0
+    ],
+    "189297656": [
+      "ModelDBRepository/184172",
+      "2612.45377 in:readme",
+      0
+    ],
+    "189300958": [
+      "ModelDBRepository/184304",
+      "2612.45377 in:readme",
+      0
+    ],
+    "1015542837": [
+      "getquoteonline/Skyhighparts-Reputated-NSN-Aviation-Electronic-Parts-Distributor-Supplier-United-State-Near-Me-",
+      "2612.45377 in:readme",
+      0
+    ],
+    "1016974440": [
+      "getquoteonline/NSNPartLookup.com-Search-Military-Parts-by-NIIN-CAGE-FSC",
+      "2612.45377 in:readme",
+      0
+    ],
+    "1016970895": [
+      "getquoteonline/K825.store-Smart-NSN-Lookup-and-Procurement-Gateway",
+      "2612.45377 in:readme",
+      0
+    ],
+    "1017509861": [
+      "getquoteonline/K825.store-NSN-Aviation-Electronic-Parts-Supplier-Distributor-in-Denver-Colorado-USA",
+      "2612.45377 in:readme",
+      0
+    ],
+    "1516378502": [
+      "LyLyTM/rlunscramble-lab",
+      "2612.45376 in:readme",
+      0
+    ],
+    "127773060": [
+      "nathanawmk/ethereum-setup-on-ubuntu",
+      "2612.45376 in:readme",
+      0
+    ],
+    "1016286481": [
+      "getquoteonline/Search-Quote-Electronic-Parts-in-Seconds-Getaquote.store",
+      "2612.45376 in:readme",
+      0
+    ],
+    "189300455": [
+      "ModelDBRepository/184345",
+      "2612.45376 in:readme",
+      0
+    ],
+    "1016970434": [
+      "getquoteonline/GetaQuote.store-B2B-NSN-Marketplace-for-Global-Buyers",
+      "2612.45376 in:readme",
+      0
+    ],
+    "1017544780": [
+      "getquoteonline/DirectoryComet.com-NSN-Aviation-Electronic-Parts-Supplier-Distributor-in-Minneapolis-Minnesota-USA",
+      "2612.45376 in:readme",
+      0
+    ],
+    "811638645": [
+      "HCPLab-SYSU/Embodied_AI_Paper_List",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1016423859": [
+      "sapientinc/HRM",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "948904124": [
+      "SkyworkAI/Skywork-R1V",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "932076703": [
+      "mbzuai-oryx/Awesome-LLM-Post-training",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1004563738": [
+      "DavidZWZ/Awesome-RAG-Reasoning",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "565563619": [
+      "ysymyth/ReAct",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "929050264": [
+      "seal-rg/recurrent-pretraining",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1323919094": [
+      "UditAkhourii/neuroarxiv",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "742667785": [
+      "shure-dev/Awesome-LLM-Papers-Comprehensive-Topics",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "910395438": [
+      "PRIME-RL/PRIME",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "881292539": [
+      "NJUAgent/Awesome-LLM-Reasoning-with-NeSy",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1161038816": [
+      "sunrainyg/RandOpt",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "494468353": [
+      "OpenBioLink/ThoughtSource",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "911680526": [
+      "RUC-NLPIR/Search-o1",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "721539172": [
+      "reasoning-survey/Awesome-Reasoning-Foundation-Models",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "231780455": [
+      "ccclyu/awesome-deeplogic",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "886448921": [
+      "masamasa59/ai-agent-papers",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "971091060": [
+      "PRIME-RL/TTRL",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "567774780": [
+      "reasoning-machines/pal",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "971293318": [
+      "stepfun-ai/Step1X-Edit",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "622581880": [
+      "posgnu/rci-agent",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "956332356": [
+      "RUC-NLPIR/WebThinker",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1071726124": [
+      "lucidrains/tiny-recursive-model",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "923252926": [
+      "open-thoughts/open-thoughts",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "945406461": [
+      "hustvl/AlphaDrive",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "702183597": [
+      "SuperBruceJia/Awesome-LLM-Self-Consistency",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "872813089": [
+      "sail-sg/oat",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "891746957": [
+      "balrog-ai/BALROG",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "939771962": [
+      "Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "989893422": [
+      "PRIME-RL/SimpleVLA-RL",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "161720525": [
+      "rowanz/r2c",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1099546176": [
+      "NVlabs/alpamayo",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "967908227": [
+      "GAIR-NLP/OctoThinker",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "857617034": [
+      "pseudotensor/open-strawberry",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "886164888": [
+      "clement-bonnet/lpn",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1003770391": [
+      "UMass-Embodied-AGI/Mirage",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "808947743": [
+      "IAAR-Shanghai/ICSFSurvey",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1468373092": [
+      "mbzuai-oryx/LoopedWSP",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1395116154": [
+      "StartLuxLabs/StartLux-Decision",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "720608869": [
+      "meta-prompting/meta-prompting",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "930488698": [
+      "LLM360/Reasoning360",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1066471156": [
+      "RUC-NLPIR/DeepAgent",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "676875275": [
+      "iiis-ai/cumulative-reasoning",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "177295490": [
+      "leduckhai/Sentiment-Reasoning",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "937837971": [
+      "turningpoint-ai/VisualThinker-R1-Zero",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "958321496": [
+      "UCSC-VLAA/MedReason",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "991919898": [
+      "PRIME-RL/Entropy-Mechanism-of-RL",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1064849471": [
+      "NVlabs/RLP",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "996392031": [
+      "zhenyi4/codi",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "698799276": [
+      "allenai/lumos",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1054631603": [
+      "blacksnail789521/Time-Series-Reasoning-Survey",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "962524911": [
+      "eqimp/hogwild_llm",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1124623083": [
+      "lcqysl/DiffThinker",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "610618451": [
+      "zjunlp/EasyInstruct",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1249719310": [
+      "zchoi/Awesome-Post-Training-for-MLLMs",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "994415380": [
+      "bowang-lab/BioReason",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "981865038": [
+      "DataArcTech/SQL-R1",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "997120524": [
+      "DavidZWZ/Awesome-Deep-Research",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "902393964": [
+      "lucidrains/coconut-pytorch",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1195892036": [
+      "lcqysl/GEMS",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1129387981": [
+      "AMAP-ML/Thinking-with-Map",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1098112571": [
+      "ekonwang/GeoVista",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "748922831": [
+      "yifanzhang-pro/AutoMathText",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "926933005": [
+      "tyler-romero/microR1",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "901162780": [
+      "zjunlp/LightThinker",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1141366737": [
+      "lasgroup/SDPO",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "679079596": [
+      "Alab-NII/chain-of-thought",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1025660537": [
+      "lucidrains/HRM",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "763236204": [
+      "TIGER-AI-Lab/StructLM",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1007705288": [
+      "Hoar012/Awesome-Multimodal-Embodied-AI",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1008775535": [
+      "alexiglad/EBT",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "873703999": [
+      "genrm-star/genrm-critiques",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1248392769": [
+      "NVlabs/alpamayo-coc-autolabeler",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "687815603": [
+      "TIGER-AI-Lab/MAmmoTH",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "746422578": [
+      "RManLuo/ChatRule",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "991431218": [
+      "vaew/Awesome-spatial-visual-reasoning-MLLMs",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1356607698": [
+      "Mrkkew/Awesome-Loop-Transformers",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "637456816": [
+      "TianHongZXY/CoRe",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1112757335": [
+      "NVlabs/GDPO",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1171205135": [
+      "NVlabs/alpamayo1.5",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "688046236": [
+      "zjunlp/KnowAgent",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "875867769": [
+      "HKUNLP/diffusion-vs-ar",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "754690615": [
+      "WooooDyy/LLM-Reverse-Curriculum-RL",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1070226056": [
+      "tmlr-group/AlphaApollo",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "622628228": [
+      "debjitpaul/refiner",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1010055053": [
+      "zai-org/GLM-V",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "857705179": [
+      "diagram-of-thought/diagram-of-thought",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "931557915": [
+      "BaohaoLiao/RSD",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "945930963": [
+      "sileod/reasoning-core",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "927943606": [
+      "zou-group/sirius",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "705967381": [
+      "uclaml/Rephrase-and-Respond",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "929766311": [
+      "CJReinforce/PURE",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "877145640": [
+      "liziniu/GEM",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1000161083": [
+      "NVlabs/NFT",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "620333997": [
+      "madaan/self-refine",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1062171191": [
+      "NVlabs/qerl",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "701868592": [
+      "anchen1011/FireAct",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1081581967": [
+      "ZichengXu/Decoding-Tree-Sketching",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "961204508": [
+      "fannie1208/W4S",
+      "arxiv in:readme topic:reasoning",
+      0
+    ],
+    "1151101945": [
+      "fscdc/dVoting",
+      "arxiv in:readme topic:reasoning",
+      0
+    ]
+  },
   "cursors": {
     "facebookresearch": 2,
-    "google-research": 2
+    "google-research": 2,
+    "allenai": 2
   },
   "reverse": [
-    [
-      "2612.45380 in:readme",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
-    [
-      "2612.45377 in:readme",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
-    [
-      "2612.45376 in:readme",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
     [
       "2612.45373 in:readme",
       "2008-01-01",
@@ -12207,24 +13329,6 @@
   ],
   "search": [
     [
-      "arxiv in:readme topic:ai-agents",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
-    [
-      "arxiv in:readme topic:llm",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
-    [
-      "arxiv in:readme topic:reasoning",
-      "2008-01-01",
-      "2026-12-29",
-      1
-    ],
-    [
       "arxiv in:readme topic:multimodal",
       "2008-01-01",
       "2026-12-29",
@@ -12361,6 +13465,36 @@
       "2017-07-01",
       "2026-12-29",
       1
+    ],
+    [
+      "arxiv in:readme topic:ai-agents",
+      "2008-01-01",
+      "2017-06-30",
+      1
+    ],
+    [
+      "arxiv in:readme topic:ai-agents",
+      "2017-07-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv in:readme topic:llm",
+      "2008-01-01",
+      "2017-06-30",
+      1
+    ],
+    [
+      "arxiv in:readme topic:llm",
+      "2017-07-01",
+      "2026-12-29",
+      1
+    ],
+    [
+      "arxiv in:readme topic:reasoning",
+      "2008-01-01",
+      "2026-12-29",
+      2
     ]
   ],
   "history": [
@@ -12439,10 +13573,50 @@
       "scanned": 221,
       "queued": 0,
       "matches": 174
+    },
+    {
+      "day": "2026-12-30",
+      "mode": "discover",
+      "requests": 45,
+      "scanned": 225,
+      "areas": {
+        "Retrieval": 7,
+        "Coding": 6,
+        "Scientific discovery": 9,
+        "Agents": 43,
+        "Education": 1,
+        "Graph learning": 11,
+        "Language models": 24,
+        "Multimedia": 2,
+        "Spatiotemporal models": 7,
+        "Recommendation": 23,
+        "Reinforcement learning": 25,
+        "Clustering": 1,
+        "Optimization": 2,
+        "Image generation": 3,
+        "Evaluation": 36,
+        "Computer vision": 29,
+        "Programming languages": 1,
+        "Model efficiency": 39,
+        "Scientific computing": 18,
+        "Robotics": 8,
+        "Causal inference": 1,
+        "Video compression": 7,
+        "Image compression": 4,
+        "Privacy": 4,
+        "Reasoning": 2,
+        "Visualization": 2,
+        "Video generation": 6,
+        "Multimodal models": 14,
+        "Machine learning": 11,
+        "Speech": 5
+      },
+      "queued": 171,
+      "matches": 175
     }
   ],
   "blocked": [],
-  "lab": 2,
+  "lab": 3,
   "papers": {
     "2612.45392": {
       "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
@@ -12925,7 +14099,7 @@
     "2408.08821": 90,
     "2408.10269": 90
   },
-  "duplicates": 12,
+  "duplicates": 25,
   "drain": {
     "162531238": [
       "facebookresearch/randsent",

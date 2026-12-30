@@ -37,7 +37,7 @@ Programming languages [................] 1/351
 
 ## Discovery
 
-0 pending pairs · 0 repos awaiting inspection · 0 unresolved search windows
+1 pending pairs · 171 repos awaiting inspection · 0 unresolved search windows
 
 | Source | Inspected | Pairs | Approved | Rejected |
 |---|---:|---:|---:|---:|
@@ -47,6 +47,7 @@ Programming languages [................] 1/351
 | 2612.45388 in:readme | 4 | 0 | 0 | 0 |
 | 2612.45391 in:readme | 7 | 0 | 0 | 0 |
 | 2612.45392 in:readme | 2 | 0 | 0 | 0 |
+| allenai | 4 | 1 | 0 | 0 |
 | arxiv in:readme org:NVIDIA | 35 | 94 | 80 | 14 |
 | arxiv in:readme org:microsoft | 100 | 241 | 168 | 73 |
 | arxiv:2311.16716 | 1 | 1 | 1 | 0 |
@@ -66,6 +67,7 @@ Programming languages [................] 1/351
 | 2026-12-29 | papers | 42 | 26 | 21 | 280 |
 | 2026-12-29 | weekly | 46 | 29 | 23 | 294 |
 | 2026-12-29 | drain | 492 | 221 | 174 | 0 |
+| 2026-12-30 | discover | 45 | 225 | 175 | 171 |
 
 ## Papers with multiple projects
 
@@ -77,8 +79,41 @@ Programming languages [................] 1/351
 
 ## Cross-source quality
 
-- GitHub calls per active approval: 2.4 (703/296)
+- GitHub calls per active approval: 2.5 (748/296)
 - Rejected among reviewed pairs: 97/393
 - Median repository creation relative to publication: 0 days (3 pairs)
 - Archived or unavailable repositories: 22
-- Duplicate discovery events: 12 since tracking began.
+- Duplicate discovery events: 25 since tracking began.
+
+## Change since 2026-12-29
+
+- Agents +34
+- Causal inference +1
+- Clustering +1
+- Coding +5
+- Computer vision +29
+- Education +0
+- Evaluation +36
+- Graph learning +4
+- Image compression +4
+- Image generation +3
+- Language models +22
+- Machine learning +11
+- Model efficiency +39
+- Multimedia +0
+- Multimodal models +14
+- Optimization +2
+- Privacy +4
+- Programming languages +1
+- Reasoning +2
+- Recommendation +2
+- Reinforcement learning +25
+- Retrieval +3
+- Robotics +8
+- Scientific computing +18
+- Scientific discovery +6
+- Spatiotemporal models +0
+- Speech +5
+- Video compression +7
+- Video generation +6
+- Visualization +2
