@@ -8,24 +8,39 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 95 | [allenai/bilm-tf](https://github.com/allenai/bilm-tf/blob/master/README.md) | [1802.05365](https://arxiv.org/abs/1802.05365) | review | 100 | 0 | 1 | prominent, implementation, test_or_benchmark, implementation_with_code |
 | 85 | [tuannx/paper-implementations](https://github.com/tuannx/paper-implementations/blob/main/README.md) | [2612.45380](https://arxiv.org/abs/2612.45380) | review | 50 | 100 | 1 | prominent, implementation, implementation_with_code |
 | 85 | [sunrainyg/RandOpt](https://github.com/sunrainyg/RandOpt/blob/main/README.md) | [2603.12228](https://arxiv.org/abs/2603.12228) | review | 50 | 91 | 0 | prominent, structured, single_project_citation |
+| 85 | [sail-sg/oat](https://github.com/sail-sg/oat/blob/main/README.md) | [2411.01493](https://arxiv.org/abs/2411.01493) | review | 100 | 16 | 0 | prominent, test_or_benchmark, paper_badge |
+| 85 | [leduckhai/Sentiment-Reasoning](https://github.com/leduckhai/Sentiment-Reasoning/blob/master/README.md) | [2407.21054](https://arxiv.org/abs/2407.21054) | review | 50 | 10 | 0 | prominent, structured, single_project_citation |
+| 85 | [clement-bonnet/lpn](https://github.com/clement-bonnet/lpn/blob/main/README.md) | [2411.08706](https://arxiv.org/abs/2411.08706) | review | 75 | 0 | 0 | prominent, structured, single_project_citation |
+| 85 | [StartLuxLabs/StartLux-Decision](https://github.com/StartLuxLabs/StartLux-Decision/blob/main/README.md) | [2610.17309](https://arxiv.org/abs/2610.17309) | review | 100 | 99 | 0 | structured, test_or_benchmark, single_project_citation |
+| 85 | [NVlabs/alpamayo](https://github.com/NVlabs/alpamayo/blob/main/README.md) | [2511.00088](https://arxiv.org/abs/2511.00088) | review | 100 | 72 | 0 | prominent, test_or_benchmark, paper_badge |
+| 75 | [zhenyi4/codi](https://github.com/zhenyi4/codi/blob/main/README.md) | [2502.21074](https://arxiv.org/abs/2502.21074) | review | 50 | 5 | 0 | prominent, official, implementation |
+| 75 | [turningpoint-ai/VisualThinker-R1-Zero](https://github.com/turningpoint-ai/VisualThinker-R1-Zero/blob/main/README.md) | [2501.12948](https://arxiv.org/abs/2501.12948) | review | 50 | 0 | 0 | prominent, paper_badge |
 | 75 | [tuannx/paper-implementations](https://github.com/tuannx/paper-implementations/blob/main/papers/2612.45373-cascade-router-sim/README.md) | [2612.45373](https://arxiv.org/abs/2612.45373) | review | 50 | 100 | 1 | official, implementation |
 | 75 | [stepfun-ai/Step1X-Edit](https://github.com/stepfun-ai/Step1X-Edit/blob/main/README.md) | [2511.22625](https://arxiv.org/abs/2511.22625) | review | 50 | 39 | 0 | prominent, paper_badge |
 | 75 | [stepfun-ai/Step1X-Edit](https://github.com/stepfun-ai/Step1X-Edit/blob/main/README.md) | [2504.17761](https://arxiv.org/abs/2504.17761) | review | 50 | 39 | 0 | prominent, paper_badge |
 | 75 | [seal-rg/recurrent-pretraining](https://github.com/seal-rg/recurrent-pretraining/blob/main/README.md) | [2502.05171](https://arxiv.org/abs/2502.05171) | review | 75 | 9 | 0 | structured, single_project_citation |
 | 75 | [sapientinc/HRM](https://github.com/sapientinc/HRM/blob/main/README.md) | [2506.21734](https://arxiv.org/abs/2506.21734) | review | 50 | 32 | 0 | structured, single_project_citation |
+| 75 | [meta-prompting/meta-prompting](https://github.com/meta-prompting/meta-prompting/blob/main/README.md) | [2311.11482](https://arxiv.org/abs/2311.11482) | review | 50 | 63 | 0 | prominent, paper_badge |
 | 75 | [mbzuai-oryx/Awesome-LLM-Post-training](https://github.com/mbzuai-oryx/Awesome-LLM-Post-training/blob/main/README.md) | [2501.01904](https://arxiv.org/abs/2501.01904) | review | 50 | 71 | 0 | implementation, implementation_with_code |
+| 75 | [iiis-ai/cumulative-reasoning](https://github.com/iiis-ai/cumulative-reasoning/blob/main/README.md) | [2308.04371](https://arxiv.org/abs/2308.04371) | review | 50 | 0 | 0 | prominent, paper_badge |
 | 75 | [hustvl/AlphaDrive](https://github.com/hustvl/AlphaDrive/blob/main/README.md) | [2503.07608](https://arxiv.org/abs/2503.07608) | review | 50 | 0 | 0 | structured, single_project_citation |
+| 75 | [balrog-ai/BALROG](https://github.com/balrog-ai/BALROG/blob/main/README.md) | [2411.13543](https://arxiv.org/abs/2411.13543) | review | 75 | 34 | 0 | prominent, paper_badge |
 | 75 | [allenai/document-qa](https://github.com/allenai/document-qa/blob/master/README.md) | [1710.10723](https://arxiv.org/abs/1710.10723) | review | 50 | 0 | 1 | prominent, project_paper |
 | 75 | [allenai/ai2thor](https://github.com/allenai/ai2thor/blob/main/README.md) | [1712.05474](https://arxiv.org/abs/1712.05474) | review | 75 | 0 | 1 | prominent, paper_badge |
+| 75 | [UCSC-VLAA/MedReason](https://github.com/UCSC-VLAA/MedReason/blob/main/README.md) | [2504.00993](https://arxiv.org/abs/2504.00993) | review | 50 | 90 | 0 | structured, single_project_citation |
 | 75 | [RUC-NLPIR/Search-o1](https://github.com/RUC-NLPIR/Search-o1/blob/main/README.md) | [2504.21776](https://arxiv.org/abs/2504.21776) | review | 50 | 0 | 0 | prominent, paper_badge |
 | 75 | [PRIME-RL/TTRL](https://github.com/PRIME-RL/TTRL/blob/main/README.md) | [2504.16084](https://arxiv.org/abs/2504.16084) | review | 50 | 35 | 0 | prominent, paper_badge |
+| 75 | [PRIME-RL/SimpleVLA-RL](https://github.com/PRIME-RL/SimpleVLA-RL/blob/main/README.md) | [2509.09674](https://arxiv.org/abs/2509.09674) | review | 50 | 11 | 0 | prominent, paper_badge |
 | 75 | [PRIME-RL/PRIME](https://github.com/PRIME-RL/PRIME/blob/main/README.md) | [2502.01456](https://arxiv.org/abs/2502.01456) | review | 50 | 0 | 0 | prominent, paper_badge |
+| 75 | [PRIME-RL/Entropy-Mechanism-of-RL](https://github.com/PRIME-RL/Entropy-Mechanism-of-RL/blob/main/README.md) | [2505.22617](https://arxiv.org/abs/2505.22617) | review | 50 | 0 | 0 | prominent, paper_badge |
+| 75 | [GAIR-NLP/OctoThinker](https://github.com/GAIR-NLP/OctoThinker/blob/main/README.md) | [2506.20512](https://arxiv.org/abs/2506.20512) | review | 50 | 0 | 0 | prominent, paper_badge |
 | 75 | [BaiShuanghao/my_arXiv_daily](https://github.com/BaiShuanghao/my_arXiv_daily/blob/main/README.md) | [2612.39846](https://arxiv.org/abs/2612.39846) | review | 50 | 100 | 1 | implementation, implementation_with_code |
 | 75 | [BaiShuanghao/my_arXiv_daily](https://github.com/BaiShuanghao/my_arXiv_daily/blob/main/README.md) | [2612.39576](https://arxiv.org/abs/2612.39576) | review | 50 | 100 | 1 | implementation, implementation_with_code |
 | 75 | [BaiShuanghao/my_arXiv_daily](https://github.com/BaiShuanghao/my_arXiv_daily/blob/main/README.md) | [2611.40563](https://arxiv.org/abs/2611.40563) | review | 50 | 100 | 1 | implementation, implementation_with_code |
 | 75 | [BaiShuanghao/my_arXiv_daily](https://github.com/BaiShuanghao/my_arXiv_daily/blob/main/README.md) | [2611.40508](https://arxiv.org/abs/2611.40508) | review | 50 | 100 | 1 | implementation, implementation_with_code |
 | 75 | [BaiShuanghao/my_arXiv_daily](https://github.com/BaiShuanghao/my_arXiv_daily/blob/main/README.md) | [2611.27136](https://arxiv.org/abs/2611.27136) | review | 50 | 100 | 1 | implementation, implementation_with_code |
 | 75 | [BaiShuanghao/my_arXiv_daily](https://github.com/BaiShuanghao/my_arXiv_daily/blob/main/README.md) | [2611.27129](https://arxiv.org/abs/2611.27129) | review | 50 | 100 | 1 | implementation, implementation_with_code |
+| 65 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2409.18786](https://arxiv.org/abs/2409.18786) | review | 50 | 98 | 0 | project_paper |
 | 35 | [DavidZWZ/Awesome-RAG-Reasoning](https://github.com/DavidZWZ/Awesome-RAG-Reasoning/blob/main/README.md) | [2507.09477](https://arxiv.org/abs/2507.09477) | verify code | 25 | 60 | 0 | prominent, implementation |
 | 25 | [shure-dev/Awesome-LLM-Papers-Comprehensive-Topics](https://github.com/shure-dev/Awesome-LLM-Papers-Comprehensive-Topics/blob/main/README.md) | [2305.19352](https://arxiv.org/abs/2305.19352) | verify code | 25 | 0 | 0 | implementation |
 | 25 | [reasoning-survey/Awesome-Reasoning-Foundation-Models](https://github.com/reasoning-survey/Awesome-Reasoning-Foundation-Models/blob/main/README.md) | [2411.12498](https://arxiv.org/abs/2411.12498) | verify code | 25 | 71 | 0 | implementation |
@@ -38,14 +53,20 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 20 | [allenai/citeomatic](https://github.com/allenai/citeomatic/blob/master/README.md) | [1802.08301](https://arxiv.org/abs/1802.08301) | review | 100 | 0 | 1 | prominent, test_or_benchmark |
 | 20 | [LyLyTM/rlunscramble-lab](https://github.com/LyLyTM/rlunscramble-lab/blob/main/README.md) | [2612.45376](https://arxiv.org/abs/2612.45376) | review | 75 | 100 | 1 | prominent, test_or_benchmark |
 | 20 | [LyLyTM/poderua-lab](https://github.com/LyLyTM/poderua-lab/blob/main/README.md) | [2612.45377](https://arxiv.org/abs/2612.45377) | review | 75 | 100 | 1 | prominent, test_or_benchmark |
+| 20 | [LLM360/Reasoning360](https://github.com/LLM360/Reasoning360/blob/main/README.md) | [2506.14965](https://arxiv.org/abs/2506.14965) | review | 100 | 55 | 0 | prominent, test_or_benchmark |
+| 15 | [turningpoint-ai/VisualThinker-R1-Zero](https://github.com/turningpoint-ai/VisualThinker-R1-Zero/blob/main/README.md) | [2503.05132](https://arxiv.org/abs/2503.05132) | review | 50 | 0 | 0 | structured |
 | 15 | [reasoning-machines/pal](https://github.com/reasoning-machines/pal/blob/main/CITATION.cff) | [2211.10435](https://arxiv.org/abs/2211.10435) | review | 75 | 0 | 0 | structured |
 | 15 | [open-thoughts/open-thoughts](https://github.com/open-thoughts/open-thoughts/blob/main/README.md) | [2506.04178](https://arxiv.org/abs/2506.04178) | review | 75 | 2 | 0 | structured |
+| 15 | [mbzuai-oryx/LoopedWSP](https://github.com/mbzuai-oryx/LoopedWSP/blob/main/CITATION.cff) | [2612.41432](https://arxiv.org/abs/2612.41432) | review | 50 | 99 | 0 | structured |
 | 15 | [mbzuai-oryx/Awesome-LLM-Post-training](https://github.com/mbzuai-oryx/Awesome-LLM-Post-training/blob/main/README.md) | [2502.21321](https://arxiv.org/abs/2502.21321) | review | 50 | 71 | 0 | structured |
+| 15 | [UMass-Embodied-AGI/Mirage](https://github.com/UMass-Embodied-AGI/Mirage/blob/main/README.md) | [2506.17218](https://arxiv.org/abs/2506.17218) | review | 50 | 0 | 0 | structured |
 | 15 | [SkyworkAI/Skywork-R1V](https://github.com/SkyworkAI/Skywork-R1V/blob/main/README.md) | [2507.06167](https://arxiv.org/abs/2507.06167) | review | 50 | 62 | 0 | structured |
 | 15 | [SkyworkAI/Skywork-R1V](https://github.com/SkyworkAI/Skywork-R1V/blob/main/README.md) | [2504.16656](https://arxiv.org/abs/2504.16656) | review | 50 | 62 | 0 | structured |
 | 15 | [SkyworkAI/Skywork-R1V](https://github.com/SkyworkAI/Skywork-R1V/blob/main/README.md) | [2504.05599](https://arxiv.org/abs/2504.05599) | review | 50 | 62 | 0 | structured |
 | 15 | [RUC-NLPIR/WebThinker](https://github.com/RUC-NLPIR/WebThinker/blob/main/README.md) | [2504.21776](https://arxiv.org/abs/2504.21776) | review | 50 | 3 | 0 | structured |
 | 15 | [RUC-NLPIR/Search-o1](https://github.com/RUC-NLPIR/Search-o1/blob/main/README.md) | [2501.05366](https://arxiv.org/abs/2501.05366) | review | 50 | 0 | 0 | structured |
+| 15 | [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent/blob/main/README.md) | [2510.21618](https://arxiv.org/abs/2510.21618) | review | 50 | 35 | 0 | structured |
+| 15 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/CITATION.bib) | [2407.14507](https://arxiv.org/abs/2407.14507) | review | 50 | 98 | 0 | structured |
 | 10 | [ysymyth/ReAct](https://github.com/ysymyth/ReAct/blob/master/README.md) | [2210.03629](https://arxiv.org/abs/2210.03629) | review | 50 | 0 | 0 | prominent |
 | 10 | [shure-dev/Awesome-LLM-Papers-Comprehensive-Topics](https://github.com/shure-dev/Awesome-LLM-Papers-Comprehensive-Topics/blob/main/README.md) | [2404.07973](https://arxiv.org/abs/2404.07973) | verify code | 25 | 0 | 0 | prominent |
 | 10 | [shure-dev/Awesome-LLM-Papers-Comprehensive-Topics](https://github.com/shure-dev/Awesome-LLM-Papers-Comprehensive-Topics/blob/main/README.md) | [2402.03570](https://arxiv.org/abs/2402.03570) | verify code | 25 | 0 | 0 | prominent |
@@ -53,6 +74,10 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 10 | [shure-dev/Awesome-LLM-Papers-Comprehensive-Topics](https://github.com/shure-dev/Awesome-LLM-Papers-Comprehensive-Topics/blob/main/README.md) | [2308.01399](https://arxiv.org/abs/2308.01399) | verify code | 25 | 0 | 0 | prominent |
 | 10 | [shure-dev/Awesome-LLM-Papers-Comprehensive-Topics](https://github.com/shure-dev/Awesome-LLM-Papers-Comprehensive-Topics/blob/main/README.md) | [2305.14909](https://arxiv.org/abs/2305.14909) | verify code | 25 | 0 | 0 | prominent |
 | 10 | [shure-dev/Awesome-LLM-Papers-Comprehensive-Topics](https://github.com/shure-dev/Awesome-LLM-Papers-Comprehensive-Topics/blob/main/README.md) | [2305.10626](https://arxiv.org/abs/2305.10626) | verify code | 25 | 0 | 0 | prominent |
+| 10 | [sail-sg/oat](https://github.com/sail-sg/oat/blob/main/docs/preference_learning_examples.md) | [2405.21046](https://arxiv.org/abs/2405.21046) | review | 100 | 16 | 0 | test_or_benchmark |
+| 10 | [sail-sg/oat](https://github.com/sail-sg/oat/blob/main/docs/preference_learning_examples.md) | [2402.08114](https://arxiv.org/abs/2402.08114) | review | 100 | 16 | 0 | test_or_benchmark |
+| 10 | [sail-sg/oat](https://github.com/sail-sg/oat/blob/main/docs/preference_learning_examples.md) | [2402.00396](https://arxiv.org/abs/2402.00396) | review | 100 | 16 | 0 | test_or_benchmark |
+| 10 | [rowanz/r2c](https://github.com/rowanz/r2c/blob/master/README.md) | [1811.10830](https://arxiv.org/abs/1811.10830) | review | 50 | 0 | 0 | prominent |
 | 10 | [reasoning-survey/Awesome-Reasoning-Foundation-Models](https://github.com/reasoning-survey/Awesome-Reasoning-Foundation-Models/blob/main/README.md) | [2312.11562](https://arxiv.org/abs/2312.11562) | verify code | 25 | 71 | 0 | prominent |
 | 10 | [posgnu/rci-agent](https://github.com/posgnu/rci-agent/blob/main/README.md) | [2303.17491](https://arxiv.org/abs/2303.17491) | review | 50 | 0 | 0 | prominent |
 | 10 | [ccclyu/awesome-deeplogic](https://github.com/ccclyu/awesome-deeplogic/blob/master/README.md) | [2309.13339](https://arxiv.org/abs/2309.13339) | verify code | 25 | 0 | 0 | prominent |
@@ -70,12 +95,19 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 10 | [allenai/deepfigures-open](https://github.com/allenai/deepfigures-open/blob/master/readme.md) | [1804.02445](https://arxiv.org/abs/1804.02445) | review | 100 | 0 | 1 | test_or_benchmark |
 | 10 | [allenai/bilm-tf](https://github.com/allenai/bilm-tf/blob/master/README.md) | [1806.06259](https://arxiv.org/abs/1806.06259) | review | 100 | 0 | 1 | test_or_benchmark |
 | 10 | [allenai/PeerRead](https://github.com/allenai/PeerRead/blob/master/README.md) | [1804.09635](https://arxiv.org/abs/1804.09635) | review | 50 | 4 | 1 | prominent |
+| 10 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2409.02834](https://arxiv.org/abs/2409.02834) | verify code | 25 | 0 | 0 | prominent |
+| 10 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2408.07543](https://arxiv.org/abs/2408.07543) | verify code | 25 | 0 | 0 | prominent |
+| 10 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2407.01284](https://arxiv.org/abs/2407.01284) | verify code | 25 | 0 | 0 | prominent |
+| 10 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2403.14624](https://arxiv.org/abs/2403.14624) | verify code | 25 | 0 | 0 | prominent |
+| 10 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2402.14804](https://arxiv.org/abs/2402.14804) | verify code | 25 | 0 | 0 | prominent |
+| 10 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2310.02255](https://arxiv.org/abs/2310.02255) | verify code | 25 | 0 | 0 | prominent |
 | 10 | [PRIME-RL/TTRL](https://github.com/PRIME-RL/TTRL/blob/main/README.md) | [2603.08660](https://arxiv.org/abs/2603.08660) | review | 50 | 35 | 0 | prominent |
 | 10 | [OpenBioLink/ThoughtSource](https://github.com/OpenBioLink/ThoughtSource/blob/main/README.md) | [2305.02897](https://arxiv.org/abs/2305.02897) | review | 50 | 0 | 0 | prominent |
 | 10 | [OpenBioLink/ThoughtSource](https://github.com/OpenBioLink/ThoughtSource/blob/main/README.md) | [2301.11596](https://arxiv.org/abs/2301.11596) | review | 50 | 0 | 0 | prominent |
 | 10 | [OpenBioLink/ThoughtSource](https://github.com/OpenBioLink/ThoughtSource/blob/main/README.md) | [2205.11916](https://arxiv.org/abs/2205.11916) | review | 50 | 0 | 0 | prominent |
 | 10 | [OpenBioLink/ThoughtSource](https://github.com/OpenBioLink/ThoughtSource/blob/main/README.md) | [2201.11903](https://arxiv.org/abs/2201.11903) | review | 50 | 0 | 0 | prominent |
 | 10 | [OpenBioLink/ThoughtSource](https://github.com/OpenBioLink/ThoughtSource/blob/main/README.md) | [1811.00937](https://arxiv.org/abs/1811.00937) | review | 50 | 0 | 0 | prominent |
+| 10 | [NVlabs/RLP](https://github.com/NVlabs/RLP/blob/main/README.md) | [2510.01265](https://arxiv.org/abs/2510.01265) | verify code | 25 | 16 | 0 | prominent |
 | 10 | [HCPLab-SYSU/Embodied_AI_Paper_List](https://github.com/HCPLab-SYSU/Embodied_AI_Paper_List/blob/main/README.md) | [2407.06886](https://arxiv.org/abs/2407.06886) | verify code | 25 | 83 | 1 | prominent |
 | 10 | [DavidZWZ/Awesome-RAG-Reasoning](https://github.com/DavidZWZ/Awesome-RAG-Reasoning/blob/main/README.md) | [2506.18959](https://arxiv.org/abs/2506.18959) | verify code | 25 | 60 | 0 | prominent |
 | 10 | [BaiShuanghao/my_arXiv_daily](https://github.com/BaiShuanghao/my_arXiv_daily/blob/main/README.md) | [2612.46275](https://arxiv.org/abs/2612.46275) | review | 50 | 100 | 1 | prominent |
@@ -89,6 +121,7 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 10 | [BaiShuanghao/my_arXiv_daily](https://github.com/BaiShuanghao/my_arXiv_daily/blob/main/README.md) | [2612.45610](https://arxiv.org/abs/2612.45610) | review | 50 | 100 | 1 | prominent |
 | 10 | [BaiShuanghao/my_arXiv_daily](https://github.com/BaiShuanghao/my_arXiv_daily/blob/main/README.md) | [2612.45572](https://arxiv.org/abs/2612.45572) | review | 50 | 100 | 1 | prominent |
 | 10 | [BaiShuanghao/my_arXiv_daily](https://github.com/BaiShuanghao/my_arXiv_daily/blob/main/README.md) | [2612.45387](https://arxiv.org/abs/2612.45387) | review | 50 | 100 | 1 | prominent |
+| 0 | [turningpoint-ai/VisualThinker-R1-Zero](https://github.com/turningpoint-ai/VisualThinker-R1-Zero/blob/main/README.md) | [2412.07755](https://arxiv.org/abs/2412.07755) | review | 50 | 0 | 0 |  |
 | 0 | [stepfun-ai/Step1X-Edit](https://github.com/stepfun-ai/Step1X-Edit/blob/main/README.md) | [2505.16707](https://arxiv.org/abs/2505.16707) | review | 50 | 39 | 0 |  |
 | 0 | [shure-dev/Awesome-LLM-Papers-Comprehensive-Topics](https://github.com/shure-dev/Awesome-LLM-Papers-Comprehensive-Topics/blob/main/README.md) | [2407.16216](https://arxiv.org/abs/2407.16216) | verify code | 25 | 0 | 0 |  |
 | 0 | [shure-dev/Awesome-LLM-Papers-Comprehensive-Topics](https://github.com/shure-dev/Awesome-LLM-Papers-Comprehensive-Topics/blob/main/README.md) | [2405.00732](https://arxiv.org/abs/2405.00732) | verify code | 25 | 0 | 0 |  |
@@ -907,7 +940,20 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 0 | [reasoning-survey/Awesome-Reasoning-Foundation-Models](https://github.com/reasoning-survey/Awesome-Reasoning-Foundation-Models/blob/main/README.md) | [1409.0575](https://arxiv.org/abs/1409.0575) | verify code | 25 | 71 | 0 |  |
 | 0 | [reasoning-survey/Awesome-Reasoning-Foundation-Models](https://github.com/reasoning-survey/Awesome-Reasoning-Foundation-Models/blob/main/README.md) | [1404.7828](https://arxiv.org/abs/1404.7828) | verify code | 25 | 71 | 0 |  |
 | 0 | [reasoning-survey/Awesome-Reasoning-Foundation-Models](https://github.com/reasoning-survey/Awesome-Reasoning-Foundation-Models/blob/main/README.md) | [1310.5111](https://arxiv.org/abs/1310.5111) | verify code | 25 | 71 | 0 |  |
+| 0 | [pseudotensor/open-strawberry](https://github.com/pseudotensor/open-strawberry/blob/main/README.md) | [2409.12917](https://arxiv.org/abs/2409.12917) | review | 50 | 0 | 0 |  |
+| 0 | [pseudotensor/open-strawberry](https://github.com/pseudotensor/open-strawberry/blob/main/README.md) | [2409.09415](https://arxiv.org/abs/2409.09415) | review | 50 | 0 | 0 |  |
+| 0 | [pseudotensor/open-strawberry](https://github.com/pseudotensor/open-strawberry/blob/main/README.md) | [2408.03314](https://arxiv.org/abs/2408.03314) | review | 50 | 0 | 0 |  |
+| 0 | [pseudotensor/open-strawberry](https://github.com/pseudotensor/open-strawberry/blob/main/README.md) | [2403.09629](https://arxiv.org/abs/2403.09629) | review | 50 | 0 | 0 |  |
+| 0 | [pseudotensor/open-strawberry](https://github.com/pseudotensor/open-strawberry/blob/main/README.md) | [2312.00886](https://arxiv.org/abs/2312.00886) | review | 50 | 0 | 0 |  |
+| 0 | [pseudotensor/open-strawberry](https://github.com/pseudotensor/open-strawberry/blob/main/README.md) | [2310.02226](https://arxiv.org/abs/2310.02226) | review | 50 | 0 | 0 |  |
+| 0 | [pseudotensor/open-strawberry](https://github.com/pseudotensor/open-strawberry/blob/main/README.md) | [2306.08161](https://arxiv.org/abs/2306.08161) | review | 50 | 0 | 0 |  |
+| 0 | [pseudotensor/open-strawberry](https://github.com/pseudotensor/open-strawberry/blob/main/README.md) | [2305.20050](https://arxiv.org/abs/2305.20050) | review | 50 | 0 | 0 |  |
+| 0 | [pseudotensor/open-strawberry](https://github.com/pseudotensor/open-strawberry/blob/main/README.md) | [2203.14465](https://arxiv.org/abs/2203.14465) | review | 50 | 0 | 0 |  |
+| 0 | [pseudotensor/open-strawberry](https://github.com/pseudotensor/open-strawberry/blob/main/README.md) | [2201.11903](https://arxiv.org/abs/2201.11903) | review | 50 | 0 | 0 |  |
+| 0 | [pseudotensor/open-strawberry](https://github.com/pseudotensor/open-strawberry/blob/main/README.md) | [2104.03113](https://arxiv.org/abs/2104.03113) | review | 50 | 0 | 0 |  |
 | 0 | [open-thoughts/open-thoughts](https://github.com/open-thoughts/open-thoughts/blob/main/README.md) | [2502.07374](https://arxiv.org/abs/2502.07374) | review | 75 | 2 | 0 |  |
+| 0 | [mbzuai-oryx/LoopedWSP](https://github.com/mbzuai-oryx/LoopedWSP/blob/main/README.md) | [2506.21734](https://arxiv.org/abs/2506.21734) | review | 50 | 99 | 0 |  |
+| 0 | [mbzuai-oryx/LoopedWSP](https://github.com/mbzuai-oryx/LoopedWSP/blob/main/README.md) | [2506.06941](https://arxiv.org/abs/2506.06941) | review | 50 | 99 | 0 |  |
 | 0 | [mbzuai-oryx/Awesome-LLM-Post-training](https://github.com/mbzuai-oryx/Awesome-LLM-Post-training/blob/main/README.md) | [2512.03667](https://arxiv.org/abs/2512.03667) | review | 50 | 71 | 0 |  |
 | 0 | [mbzuai-oryx/Awesome-LLM-Post-training](https://github.com/mbzuai-oryx/Awesome-LLM-Post-training/blob/main/README.md) | [2509.25541](https://arxiv.org/abs/2509.25541) | review | 50 | 71 | 0 |  |
 | 0 | [mbzuai-oryx/Awesome-LLM-Post-training](https://github.com/mbzuai-oryx/Awesome-LLM-Post-training/blob/main/README.md) | [2507.06892](https://arxiv.org/abs/2507.06892) | review | 50 | 71 | 0 |  |
@@ -1048,12 +1094,92 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 0 | [ccclyu/awesome-deeplogic](https://github.com/ccclyu/awesome-deeplogic/blob/master/README.md) | [2006.07968](https://arxiv.org/abs/2006.07968) | verify code | 25 | 0 | 0 |  |
 | 0 | [ccclyu/awesome-deeplogic](https://github.com/ccclyu/awesome-deeplogic/blob/master/README.md) | [1905.13211](https://arxiv.org/abs/1905.13211) | verify code | 25 | 0 | 0 |  |
 | 0 | [allenai/bi-att-flow](https://github.com/allenai/bi-att-flow/blob/master/README.md) | [1611.01603](https://arxiv.org/abs/1611.01603) | review | 50 | 0 | 1 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2502.20808](https://arxiv.org/abs/2502.20808) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2502.13759](https://arxiv.org/abs/2502.13759) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2502.11859](https://arxiv.org/abs/2502.11859) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2502.09696](https://arxiv.org/abs/2502.09696) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2502.09621](https://arxiv.org/abs/2502.09621) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2502.08643](https://arxiv.org/abs/2502.08643) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2502.08636](https://arxiv.org/abs/2502.08636) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2502.03214](https://arxiv.org/abs/2502.03214) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2502.01081](https://arxiv.org/abs/2502.01081) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2502.00698](https://arxiv.org/abs/2502.00698) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2501.07542](https://arxiv.org/abs/2501.07542) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2501.06186](https://arxiv.org/abs/2501.06186) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2501.05444](https://arxiv.org/abs/2501.05444) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2501.04575](https://arxiv.org/abs/2501.04575) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2412.11906](https://arxiv.org/abs/2412.11906) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2411.17451](https://arxiv.org/abs/2411.17451) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2410.14179](https://arxiv.org/abs/2410.14179) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2410.13854](https://arxiv.org/abs/2410.13854) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2410.12381](https://arxiv.org/abs/2410.12381) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2409.02813](https://arxiv.org/abs/2409.02813) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2407.16837](https://arxiv.org/abs/2407.16837) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2407.04973](https://arxiv.org/abs/2407.04973) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2406.18521](https://arxiv.org/abs/2406.18521) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2406.09961](https://arxiv.org/abs/2406.09961) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2406.05862](https://arxiv.org/abs/2406.05862) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2405.16473](https://arxiv.org/abs/2405.16473) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2405.15638](https://arxiv.org/abs/2405.15638) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2405.07990](https://arxiv.org/abs/2405.07990) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2403.01777](https://arxiv.org/abs/2403.01777) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2402.15745](https://arxiv.org/abs/2402.15745) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2402.14008](https://arxiv.org/abs/2402.14008) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2401.11944](https://arxiv.org/abs/2401.11944) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2401.10935](https://arxiv.org/abs/2401.10935) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2312.15915](https://arxiv.org/abs/2312.15915) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2311.16502](https://arxiv.org/abs/2311.16502) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2311.07547](https://arxiv.org/abs/2311.07547) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2310.04671](https://arxiv.org/abs/2310.04671) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2306.06070](https://arxiv.org/abs/2306.06070) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2305.12524](https://arxiv.org/abs/2305.12524) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2303.11381](https://arxiv.org/abs/2303.11381) | verify code | 25 | 0 | 0 |  |
+| 0 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2209.09513](https://arxiv.org/abs/2209.09513) | verify code | 25 | 0 | 0 |  |
+| 0 | [UMass-Embodied-AGI/Mirage](https://github.com/UMass-Embodied-AGI/Mirage/blob/main/README.md) | [2501.07542](https://arxiv.org/abs/2501.07542) | review | 50 | 0 | 0 |  |
+| 0 | [UMass-Embodied-AGI/Mirage](https://github.com/UMass-Embodied-AGI/Mirage/blob/main/README.md) | [2412.12932](https://arxiv.org/abs/2412.12932) | review | 50 | 0 | 0 |  |
+| 0 | [UMass-Embodied-AGI/Mirage](https://github.com/UMass-Embodied-AGI/Mirage/blob/main/README.md) | [2412.07755](https://arxiv.org/abs/2412.07755) | review | 50 | 0 | 0 |  |
+| 0 | [UMass-Embodied-AGI/Mirage](https://github.com/UMass-Embodied-AGI/Mirage/blob/main/README.md) | [2412.06769](https://arxiv.org/abs/2412.06769) | review | 50 | 0 | 0 |  |
+| 0 | [UMass-Embodied-AGI/Mirage](https://github.com/UMass-Embodied-AGI/Mirage/blob/main/README.md) | [2407.01863](https://arxiv.org/abs/2407.01863) | review | 50 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2312.11562](https://arxiv.org/abs/2312.11562) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2312.08935](https://arxiv.org/abs/2312.08935) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2310.05506](https://arxiv.org/abs/2310.05506) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2309.10020](https://arxiv.org/abs/2309.10020) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2308.09138](https://arxiv.org/abs/2308.09138) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2308.01825](https://arxiv.org/abs/2308.01825) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2307.14334](https://arxiv.org/abs/2307.14334) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2306.00890](https://arxiv.org/abs/2306.00890) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2305.17100](https://arxiv.org/abs/2305.17100) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2305.14279](https://arxiv.org/abs/2305.14279) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2305.11860](https://arxiv.org/abs/2305.11860) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2305.11499](https://arxiv.org/abs/2305.11499) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2305.09617](https://arxiv.org/abs/2305.09617) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2303.17651](https://arxiv.org/abs/2303.17651) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2212.09561](https://arxiv.org/abs/2212.09561) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2211.05853](https://arxiv.org/abs/2211.05853) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2207.08143](https://arxiv.org/abs/2207.08143) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2201.11903](https://arxiv.org/abs/2201.11903) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [2108.06665](https://arxiv.org/abs/2108.06665) | verify code | 25 | 0 | 0 |  |
+| 0 | [SuperBruceJia/Awesome-LLM-Self-Consistency](https://github.com/SuperBruceJia/Awesome-LLM-Self-Consistency/blob/main/README.md) | [1811.00937](https://arxiv.org/abs/1811.00937) | verify code | 25 | 0 | 0 |  |
 | 0 | [RUC-NLPIR/WebThinker](https://github.com/RUC-NLPIR/WebThinker/blob/main/README.md) | [2510.21618](https://arxiv.org/abs/2510.21618) | review | 50 | 3 | 0 |  |
 | 0 | [RUC-NLPIR/WebThinker](https://github.com/RUC-NLPIR/WebThinker/blob/main/README.md) | [2501.14249](https://arxiv.org/abs/2501.14249) | review | 50 | 3 | 0 |  |
 | 0 | [RUC-NLPIR/WebThinker](https://github.com/RUC-NLPIR/WebThinker/blob/main/README.md) | [2501.07572](https://arxiv.org/abs/2501.07572) | review | 50 | 3 | 0 |  |
 | 0 | [RUC-NLPIR/WebThinker](https://github.com/RUC-NLPIR/WebThinker/blob/main/README.md) | [2501.05366](https://arxiv.org/abs/2501.05366) | review | 50 | 3 | 0 |  |
 | 0 | [RUC-NLPIR/WebThinker](https://github.com/RUC-NLPIR/WebThinker/blob/main/README.md) | [2311.12983](https://arxiv.org/abs/2311.12983) | review | 50 | 3 | 0 |  |
 | 0 | [RUC-NLPIR/WebThinker](https://github.com/RUC-NLPIR/WebThinker/blob/main/README.md) | [2311.12022](https://arxiv.org/abs/2311.12022) | review | 50 | 3 | 0 |  |
+| 0 | [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent/blob/main/README.md) | [2510.14545](https://arxiv.org/abs/2510.14545) | review | 50 | 35 | 0 |  |
+| 0 | [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent/blob/main/README.md) | [2507.19849](https://arxiv.org/abs/2507.19849) | review | 50 | 35 | 0 |  |
+| 0 | [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent/blob/main/README.md) | [2507.02652](https://arxiv.org/abs/2507.02652) | review | 50 | 35 | 0 |  |
+| 0 | [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent/blob/main/README.md) | [2505.16410](https://arxiv.org/abs/2505.16410) | review | 50 | 35 | 0 |  |
+| 0 | [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent/blob/main/README.md) | [2504.21776](https://arxiv.org/abs/2504.21776) | review | 50 | 35 | 0 |  |
+| 0 | [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent/blob/main/README.md) | [2501.14249](https://arxiv.org/abs/2501.14249) | review | 50 | 35 | 0 |  |
+| 0 | [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent/blob/main/README.md) | [2501.05366](https://arxiv.org/abs/2501.05366) | review | 50 | 35 | 0 |  |
+| 0 | [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent/blob/main/README.md) | [2501.02506](https://arxiv.org/abs/2501.02506) | review | 50 | 35 | 0 |  |
+| 0 | [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent/blob/main/README.md) | [2311.12983](https://arxiv.org/abs/2311.12983) | review | 50 | 35 | 0 |  |
+| 0 | [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent/blob/main/README.md) | [2307.16789](https://arxiv.org/abs/2307.16789) | review | 50 | 35 | 0 |  |
+| 0 | [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent/blob/main/README.md) | [2306.06624](https://arxiv.org/abs/2306.06624) | review | 50 | 35 | 0 |  |
+| 0 | [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent/blob/main/README.md) | [2304.08244](https://arxiv.org/abs/2304.08244) | review | 50 | 35 | 0 |  |
+| 0 | [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent/blob/main/README.md) | [2207.01206](https://arxiv.org/abs/2207.01206) | review | 50 | 35 | 0 |  |
+| 0 | [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent/blob/main/README.md) | [2010.03768](https://arxiv.org/abs/2010.03768) | review | 50 | 35 | 0 |  |
 | 0 | [PRIME-RL/PRIME](https://github.com/PRIME-RL/PRIME/blob/main/README.md) | [2412.01981](https://arxiv.org/abs/2412.01981) | review | 50 | 0 | 0 |  |
 | 0 | [OpenBioLink/ThoughtSource](https://github.com/OpenBioLink/ThoughtSource/blob/main/README.md) | [2303.17071](https://arxiv.org/abs/2303.17071) | review | 50 | 0 | 0 |  |
 | 0 | [OpenBioLink/ThoughtSource](https://github.com/OpenBioLink/ThoughtSource/blob/main/README.md) | [2207.08143](https://arxiv.org/abs/2207.08143) | review | 50 | 0 | 0 |  |
@@ -1237,6 +1363,141 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 0 | [NJUAgent/Awesome-LLM-Reasoning-with-NeSy](https://github.com/NJUAgent/Awesome-LLM-Reasoning-with-NeSy/blob/main/README.md) | [1808.07980](https://arxiv.org/abs/1808.07980) | verify code | 25 | 0 | 0 |  |
 | 0 | [NJUAgent/Awesome-LLM-Reasoning-with-NeSy](https://github.com/NJUAgent/Awesome-LLM-Reasoning-with-NeSy/blob/main/README.md) | [1805.10872](https://arxiv.org/abs/1805.10872) | verify code | 25 | 0 | 0 |  |
 | 0 | [NJUAgent/Awesome-LLM-Reasoning-with-NeSy](https://github.com/NJUAgent/Awesome-LLM-Reasoning-with-NeSy/blob/main/README.md) | [1711.04574](https://arxiv.org/abs/1711.04574) | verify code | 25 | 0 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2605.16757](https://arxiv.org/abs/2605.16757) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2601.14210](https://arxiv.org/abs/2601.14210) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2412.02904](https://arxiv.org/abs/2412.02904) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2412.02790](https://arxiv.org/abs/2412.02790) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2412.01113](https://arxiv.org/abs/2412.01113) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2411.19943](https://arxiv.org/abs/2411.19943) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2411.16579](https://arxiv.org/abs/2411.16579) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2411.15993](https://arxiv.org/abs/2411.15993) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2411.14405](https://arxiv.org/abs/2411.14405) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2411.11053](https://arxiv.org/abs/2411.11053) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2411.04847](https://arxiv.org/abs/2411.04847) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2410.18415](https://arxiv.org/abs/2410.18415) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2410.17131](https://arxiv.org/abs/2410.17131) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2410.15440](https://arxiv.org/abs/2410.15440) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2410.08964](https://arxiv.org/abs/2410.08964) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2410.02707](https://arxiv.org/abs/2410.02707) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2410.01215](https://arxiv.org/abs/2410.01215) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2409.12917](https://arxiv.org/abs/2409.12917) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2408.17017](https://arxiv.org/abs/2408.17017) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2408.02666](https://arxiv.org/abs/2408.02666) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2407.19813](https://arxiv.org/abs/2407.19813) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2407.19594](https://arxiv.org/abs/2407.19594) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2407.15160](https://arxiv.org/abs/2407.15160) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2407.13578](https://arxiv.org/abs/2407.13578) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2407.11421](https://arxiv.org/abs/2407.11421) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2407.10153](https://arxiv.org/abs/2407.10153) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2407.09417](https://arxiv.org/abs/2407.09417) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2407.08662](https://arxiv.org/abs/2407.08662) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2407.03282](https://arxiv.org/abs/2407.03282) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2407.03181](https://arxiv.org/abs/2407.03181) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2407.02056](https://arxiv.org/abs/2407.02056) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2407.00215](https://arxiv.org/abs/2407.00215) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.15673](https://arxiv.org/abs/2406.15673) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.12809](https://arxiv.org/abs/2406.12809) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.12784](https://arxiv.org/abs/2406.12784) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.12334](https://arxiv.org/abs/2406.12334) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.12053](https://arxiv.org/abs/2406.12053) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.11190](https://arxiv.org/abs/2406.11190) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.10881](https://arxiv.org/abs/2406.10881) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.10099](https://arxiv.org/abs/2406.10099) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.08391](https://arxiv.org/abs/2406.08391) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.07394](https://arxiv.org/abs/2406.07394) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.07168](https://arxiv.org/abs/2406.07168) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.07155](https://arxiv.org/abs/2406.07155) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.06590](https://arxiv.org/abs/2406.06590) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.06326](https://arxiv.org/abs/2406.06326) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.06140](https://arxiv.org/abs/2406.06140) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.04412](https://arxiv.org/abs/2406.04412) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.04271](https://arxiv.org/abs/2406.04271) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.03441](https://arxiv.org/abs/2406.03441) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.03194](https://arxiv.org/abs/2406.03194) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.02746](https://arxiv.org/abs/2406.02746) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.02543](https://arxiv.org/abs/2406.02543) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.02378](https://arxiv.org/abs/2406.02378) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.02120](https://arxiv.org/abs/2406.02120) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.01660](https://arxiv.org/abs/2406.01660) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2406.01297](https://arxiv.org/abs/2406.01297) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2405.20974](https://arxiv.org/abs/2405.20974) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2405.20309](https://arxiv.org/abs/2405.20309) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2405.18711](https://arxiv.org/abs/2405.18711) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2405.16908](https://arxiv.org/abs/2405.16908) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2405.16552](https://arxiv.org/abs/2405.16552) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2405.15071](https://arxiv.org/abs/2405.15071) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2405.13845](https://arxiv.org/abs/2405.13845) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2405.13022](https://arxiv.org/abs/2405.13022) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2405.02750](https://arxiv.org/abs/2405.02750) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2405.00675](https://arxiv.org/abs/2405.00675) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2405.00402](https://arxiv.org/abs/2405.00402) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2404.17140](https://arxiv.org/abs/2404.17140) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2404.15574](https://arxiv.org/abs/2404.15574) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2404.14387](https://arxiv.org/abs/2404.14387) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2404.12253](https://arxiv.org/abs/2404.12253) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2404.04298](https://arxiv.org/abs/2404.04298) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2404.02893](https://arxiv.org/abs/2404.02893) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2403.20046](https://arxiv.org/abs/2403.20046) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2403.09629](https://arxiv.org/abs/2403.09629) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2403.05632](https://arxiv.org/abs/2403.05632) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2403.02178](https://arxiv.org/abs/2403.02178) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2402.17811](https://arxiv.org/abs/2402.17811) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2402.16837](https://arxiv.org/abs/2402.16837) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2402.15631](https://arxiv.org/abs/2402.15631) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2402.14963](https://arxiv.org/abs/2402.14963) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2402.14809](https://arxiv.org/abs/2402.14809) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2402.12545](https://arxiv.org/abs/2402.12545) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2402.11436](https://arxiv.org/abs/2402.11436) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2402.10200](https://arxiv.org/abs/2402.10200) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2402.09267](https://arxiv.org/abs/2402.09267) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2401.14295](https://arxiv.org/abs/2401.14295) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2401.13275](https://arxiv.org/abs/2401.13275) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2401.12794](https://arxiv.org/abs/2401.12794) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2401.10020](https://arxiv.org/abs/2401.10020) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2401.07927](https://arxiv.org/abs/2401.07927) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2401.06855](https://arxiv.org/abs/2401.06855) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2401.05268](https://arxiv.org/abs/2401.05268) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2401.04925](https://arxiv.org/abs/2401.04925) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2401.02009](https://arxiv.org/abs/2401.02009) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2312.14591](https://arxiv.org/abs/2312.14591) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2312.13382](https://arxiv.org/abs/2312.13382) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2311.17311](https://arxiv.org/abs/2311.17311) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2311.09114](https://arxiv.org/abs/2311.09114) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2311.08516](https://arxiv.org/abs/2311.08516) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2311.08401](https://arxiv.org/abs/2311.08401) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2311.07466](https://arxiv.org/abs/2311.07466) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2310.20689](https://arxiv.org/abs/2310.20689) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2310.17918](https://arxiv.org/abs/2310.17918) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2310.12773](https://arxiv.org/abs/2310.12773) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2310.05910](https://arxiv.org/abs/2310.05910) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2309.17272](https://arxiv.org/abs/2309.17272) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2309.16797](https://arxiv.org/abs/2309.16797) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2309.13007](https://arxiv.org/abs/2309.13007) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2309.11495](https://arxiv.org/abs/2309.11495) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2309.03883](https://arxiv.org/abs/2309.03883) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2308.16175](https://arxiv.org/abs/2308.16175) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2308.11914](https://arxiv.org/abs/2308.11914) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2308.09138](https://arxiv.org/abs/2308.09138) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2308.08998](https://arxiv.org/abs/2308.08998) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2308.07758](https://arxiv.org/abs/2308.07758) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2307.03172](https://arxiv.org/abs/2307.03172) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2307.01379](https://arxiv.org/abs/2307.01379) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2306.04459](https://arxiv.org/abs/2306.04459) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2305.16635](https://arxiv.org/abs/2305.16635) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2305.14908](https://arxiv.org/abs/2305.14908) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2305.14739](https://arxiv.org/abs/2305.14739) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2305.13735](https://arxiv.org/abs/2305.13735) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2305.13534](https://arxiv.org/abs/2305.13534) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2305.10142](https://arxiv.org/abs/2305.10142) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2304.07327](https://arxiv.org/abs/2304.07327) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2302.12246](https://arxiv.org/abs/2302.12246) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2302.07459](https://arxiv.org/abs/2302.07459) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2212.14024](https://arxiv.org/abs/2212.14024) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2212.08073](https://arxiv.org/abs/2212.08073) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2207.05221](https://arxiv.org/abs/2207.05221) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2206.05802](https://arxiv.org/abs/2206.05802) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2204.05862](https://arxiv.org/abs/2204.05862) | review | 50 | 98 | 0 |  |
+| 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2010.02194](https://arxiv.org/abs/2010.02194) | review | 50 | 98 | 0 |  |
 | 0 | [HCPLab-SYSU/Embodied_AI_Paper_List](https://github.com/HCPLab-SYSU/Embodied_AI_Paper_List/blob/main/README.md) | [2609.35047](https://arxiv.org/abs/2609.35047) | verify code | 25 | 83 | 1 |  |
 | 0 | [HCPLab-SYSU/Embodied_AI_Paper_List](https://github.com/HCPLab-SYSU/Embodied_AI_Paper_List/blob/main/README.md) | [2604.20305](https://arxiv.org/abs/2604.20305) | verify code | 25 | 83 | 1 |  |
 | 0 | [HCPLab-SYSU/Embodied_AI_Paper_List](https://github.com/HCPLab-SYSU/Embodied_AI_Paper_List/blob/main/README.md) | [2602.04411](https://arxiv.org/abs/2602.04411) | verify code | 25 | 83 | 1 |  |

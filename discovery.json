@@ -877,7 +877,13 @@
     "idea-research/openseed": "613983414",
     "idea-research/groundingdino": "611591640",
     "ux-decoder/segment-everything-everywhere-all-at-once": "626753204",
-    "ux-decoder/semantic-sam": "664755638"
+    "ux-decoder/semantic-sam": "664755638",
+    "facebookresearch/segment-anything": "618058471",
+    "microsoft/unirec": "691414292",
+    "chenfei-wu/taskmatrix": "608555244",
+    "langchain-ai/langchain": "552661142",
+    "guidance-ai/guidance": "564443255",
+    "flagopen/flagembedding": "673596675"
   },
   "repos": {
     "35127847": {
@@ -52377,33 +52383,2981 @@
         "2503.07608"
       ],
       "remaining": 0
+    },
+    "702183597": {
+      "name": "SuperBruceJia/Awesome-LLM-Self-Consistency",
+      "created": "2023-10-08T18:27:36Z",
+      "branch": "main",
+      "push": "2025-07-20T15:59:04Z",
+      "checked": "2026-12-31",
+      "stars": 134,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": false,
+      "tests": false,
+      "maturity": 25,
+      "cache": {
+        "README.md": {
+          "sha": "ebc838d223dec5e3543f2bb123ee1e642e482423",
+          "evidence": {
+            "1811.00937": {
+              "section": "Commonsense Reasoning",
+              "path": "README.md",
+              "context": "uestion Answering Challenge Targeting Commonsense Knowledge** \\ *Alon Talmor, Jonathan Herzig, Nicholas Lourie, Jonathan Berant* \\ NAACL 2019, [[Paper](https://arxiv.org/pdf/1811.00937.pdf)] [[Webpage](https://www.tau-nlp.sites.tau.ac.il/commonsenseqa)] \\ 15 Mar 2019 ## Semantic Consistency **BECEL**: \\ **BECEL: Benchmark for Consistency Eva",
+              "version": null,
+              "rules": {}
+            },
+            "2305.14279": {
+              "section": "Hypothetical and Compositional Consistency",
+              "path": "README.md",
+              "context": "of LLMs** \\ *Angelica Chen, Jason Phang, Alicia Parrish, Vishakh Padmakumar, Chen Zhao, Samuel R. Bowman, Kyunghyun Cho* \\ arXiv 2023, [[Paper](https://browse.arxiv.org/pdf/2305.14279.pdf)]\\ 2 Oct 2023 ## Factual Consistency **mParaRel**: \\ **mParaRel: Factual Consistency of Multilingual Pretrained Language Models** \\ *Constanza Fierro, And",
+              "version": null,
+              "rules": {}
+            },
+            "2312.08935": {
+              "section": "Reasoning",
+              "path": "README.md",
+              "context": "tep without Human Annotations** \\ *Peiyi Wang, Lei Li, Zhihong Shao, R.X. Xu, Damai Dai, Yifei Li, Deli Chen, Y.Wu, Zhifang Sui* \\ arXiv 2023, [[Paper](https://arxiv.org/pdf/2312.08935.pdf)]\\ 28 Dec 2023 **A Survey of Reasoning with Foundation Models** \\ *Jiankai Sun, Chuanyang Zheng, Enze Xie, Zhengying Liu, Ruihang Chu, Jianing Qiu, Jiaqi",
+              "version": null,
+              "rules": {}
+            },
+            "2312.11562": {
+              "section": "Reasoning",
+              "path": "README.md",
+              "context": "g Zhang, Pheng Ann Heng, Jifeng Dai, Ping Luo, Jingdong Wang, Ji-Rong Wen, Xipeng Qiu, Yike Guo, Hui Xiong, Qun Liu, Zhenguo Li* \\ arXiv 2023, [[Paper](https://arxiv.org/pdf/2312.11562.pdf)] [[GitHub](https://github.com/reasoning-survey/Awesome-Reasoning-Foundation-Models)]\\ 26 Dec 2023 **Query and Response Augmentation Cannot Help Out-of-do",
+              "version": null,
+              "rules": {}
+            },
+            "2310.05506": {
+              "section": "Reasoning",
+              "path": "README.md",
+              "context": "alization** \\ *Chengpeng Li, Zheng Yuan, Hongyi Yuan, Guanting Dong, Keming Lu, Jiancan Wu, Chuanqi Tan, Xiang Wang, Chang Zhou* \\ arXiv 2023, [[Paper](https://arxiv.org/pdf/2310.05506.pdf)] [[GitHub](https://github.com/OFA-Sys/gsm8k-ScRel)]\\ 1 Nov 2023 **MetaMath: Bootstrap Your Own Mathematical Questions for Large Language Models** \\ *Long",
+              "version": null,
+              "rules": {}
+            },
+            "2212.09561": {
+              "section": "Reasoning",
+              "path": "README.md",
+              "context": "Self-Verification** \\ *Yixuan Weng, Minjun Zhu, Fei Xia, Bin Li, Shizhu He, Shengping Liu, Bin Sun, Kang Liu, Jun Zhao* \\ EMNLP 2023 Findings, [[Paper](https://arxiv.org/pdf/2212.09561.pdf)] [[GitHub](https://github.com/WENGSYX/Self-Verification)]\\ 19 Oct 2023 **Reasoning with Language Model Prompting: A Survey** \\ *Shuofei Qiao, Yixin Ou, N",
+              "version": null,
+              "rules": {}
+            },
+            "2308.01825": {
+              "section": "Reasoning",
+              "path": "README.md",
+              "context": "rge Language Models** \\ *Zheng Yuan, Hongyi Yuan, Chengpeng Li, Guanting Dong, Keming Lu, Chuanqi Tan, Chang Zhou, Jingren Zhou* \\ arXiv 2023, [[Paper](https://arxiv.org/pdf/2308.01825.pdf)] [[GitHub](https://github.com/OFA-Sys/gsm8k-ScRel)]\\ 3 Aug 2023 **Large Language Models Can Be Easily Distracted by Irrelevant Context** \\ *Freda Shi, Xi",
+              "version": null,
+              "rules": {}
+            },
+            "2303.17651": {
+              "section": "Reasoning",
+              "path": "README.md",
+              "context": "moye, Yiming Yang, Shashank Gupta, Bodhisattwa Prasad Majumder, Katherine Hermann, Sean Welleck, Amir Yazdanbakhsh, Peter Clark* \\ arXiv 2023, [[Paper](https://arxiv.org/pdf/2303.17651.pdf)] [[GitHub](https://github.com/madaan/self-refine)] [[Webpage](https://selfrefine.info/)]\\ 25 May 2023 **Self-Refine: Iterative Refinement with Self-Feedb",
+              "version": null,
+              "rules": {}
+            },
+            "2305.11860": {
+              "section": "Reasoning",
+              "path": "README.md",
+              "context": "by Step: Adaptive-Consistency for Efficient Reasoning with LLMs** \\ *Pranjal Aggarwal, Aman Madaan, Yiming Yang, Mausam* \\ arXiv 2023, [[Paper](https://browse.arxiv.org/pdf/2305.11860.pdf)] [[Website](http://sample-step-by-step.info/)] [[GitHub](https://github.com/Pranjal2041/AdaptiveConsistency)]\\ 19 May 2023 **Self-Consistency Improves Ch",
+              "version": null,
+              "rules": {}
+            },
+            "2201.11903": {
+              "section": "Reasoning",
+              "path": "README.md",
+              "context": "nguage Models** \\ *Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, Denny Zhou* \\ NeurIPS 2022, [[Paper](https://arxiv.org/pdf/2201.11903.pdf)]\\ 28 Jan 2022 ## Semantics **Semantic Consistency for Assuring Reliability of Large Language Models** \\ *Harsh Raj, Vipul Gupta, Domenic Rosati, Subhabra",
+              "version": null,
+              "rules": {}
+            },
+            "2308.09138": {
+              "section": "Semantics",
+              "path": "README.md",
+              "context": "Consistency for Assuring Reliability of Large Language Models** \\ *Harsh Raj, Vipul Gupta, Domenic Rosati, Subhabrata Majumdar* \\ arXiv 2023, [[Paper](https://arxiv.org/pdf/2308.09138.pdf)]\\ 17 Aug 2023 **Measuring Reliability of Large Language Models through Semantic Consistency** \\ *Harsh Raj, Domenic Rosati, Subhabrata Majumdar* \\ ML Saf",
+              "version": null,
+              "rules": {}
+            },
+            "2211.05853": {
+              "section": "Semantics",
+              "path": "README.md",
+              "context": "of Large Language Models through Semantic Consistency** \\ *Harsh Raj, Domenic Rosati, Subhabrata Majumdar* \\ ML Safety Workshop, NeurIPS 2022, [[Paper](https://arxiv.org/pdf/2211.05853.pdf)]\\ 28 Nov 2022 **Prompt Consistency for Zero-Shot Task Generalization** \\ *Chunting Zhou, Junxian He, Xuezhe Ma, Taylor Berg-Kirkpatrick, Graham Neubig* \\",
+              "version": null,
+              "rules": {}
+            },
+            "2108.06665": {
+              "section": "Semantics",
+              "path": "README.md",
+              "context": "Yet Inconsistent? Consistency Analysis on Language Understanding Models** \\ *Myeongjun Jang, Deuk Sin Kwon, Thomas Lukasiewicz* \\ arXiv 2021, [[Paper](https://arxiv.org/pdf/2108.06665.pdf)]\\ 15 Aug 2021 **Evolution of Semantic Similarity—A Survey** \\ *Dhivya Chandrasekaran, Vijay Mago* \\ ACM Computing Survey 2021, [[Paper](https://dl.acm.or",
+              "version": null,
+              "rules": {}
+            },
+            "2305.11499": {
+              "section": "Factuality",
+              "path": "README.md",
+              "context": "nsistency in Reasoning by Reversing Chain-of-Thought** \\ *Tianci Xue, Ziqi Wang, Zhenhailong Wang, Chi Han, Pengfei Yu, Heng Ji* \\ arXiv 2023, [[Paper](https://arxiv.org/pdf/2305.11499.pdf)] \\ 2 Oct 2023 **P-Adapters: Robustly Extracting Factual Information from Language Models with Diverse Prompts** \\ *Benjamin Newman, Prafulla Kumar Choube",
+              "version": null,
+              "rules": {}
+            },
+            "2305.17100": {
+              "section": "Medicine and Healthcare",
+              "path": "README.md",
+              "context": "ames Zou, Wei Liu, Jing Huang, Chen Chen, Yuyin Zhou, Tianming Liu, Xun Chen, Yong Chen, Quanzheng Li, Hongfang Liu, Lichao Sun* \\ arXiv 2024, [[Paper](https://arxiv.org/pdf/2305.17100.pdf)] [[GitHub](https://github.com/taokz/BiomedGPT)]\\ 9 Jan 2024 **Can Large Language Models Reason about Medical Questions?** \\ *Valentin Liévin, Christoffer",
+              "version": null,
+              "rules": {}
+            },
+            "2207.08143": {
+              "section": "Medicine and Healthcare",
+              "path": "README.md",
+              "context": "e Models Reason about Medical Questions?** \\ *Valentin Liévin, Christoffer Egeberg Hother, Andreas Geert Motzfeldt, Ole Winther* \\ arXiv 2023, [[Paper](https://arxiv.org/pdf/2207.08143.pdf)] [[GitHub](https://github.com/vlievin/medical-reasoning)]\\ 24 Dec 2023 **Towards Generalist Biomedical AI** \\ *Tao Tu, Shekoofeh Azizi, Danny Driess, Mik",
+              "version": null,
+              "rules": {}
+            },
+            "2307.14334": {
+              "section": "Medicine and Healthcare",
+              "path": "README.md",
+              "context": "oelle Barral, Dale Webster, Greg S. Corrado, Yossi Matias, Karan Singhal, Pete Florence, Alan Karthikesalingam, Vivek Natarajan* \\ arXiv 2023, [[Paper](https://arxiv.org/pdf/2307.14334.pdf)] [[GitHub](https://github.com/kyegomez/Med-PaLM)]\\ 26 Jul 2023 **LLaVA-Med: Training a Large Language-and-Vision Assistant for Biomedicine in One Day** \\",
+              "version": null,
+              "rules": {}
+            },
+            "2306.00890": {
+              "section": "Medicine and Healthcare",
+              "path": "README.md",
+              "context": "\\ *Chunyuan Li, Cliff Wong, Sheng Zhang, Naoto Usuyama, Haotian Liu, Jianwei Yang, Tristan Naumann, Hoifung Poon, Jianfeng Gao* \\ arXiv 2023, [[Paper](https://arxiv.org/pdf/2306.00890.pdf)] [[GitHub](https://github.com/microsoft/LLaVA-Med)]\\ 1 Jun 2023 **Towards Expert-Level Medical Question Answering with Large Language Models** \\ *Karan S",
+              "version": null,
+              "rules": {}
+            },
+            "2305.09617": {
+              "section": "Medicine and Healthcare",
+              "path": "README.md",
+              "context": "ra Mahdavi, Joelle Barral, Dale Webster, Greg S. Corrado, Yossi Matias, Shekoofeh Azizi, Alan Karthikesalingam, Vivek Natarajan* \\ arXiv 2023, [[Paper](https://arxiv.org/pdf/2305.09617.pdf)]\\ 16 May 2023 **Large Language Models Encode Clinical Knowledge** \\ *Karan Singhal, Shekoofeh Azizi, Tao Tu, S. Sara Mahdavi, Jason Wei, Hyung Won Chung,",
+              "version": null,
+              "rules": {}
+            },
+            "2309.10020": {
+              "section": "Multimodal Foundation Models",
+              "path": "README.md",
+              "context": "sts to General-Purpose Assistants** \\ *Chunyuan Li, Zhe Gan, Zhengyuan Yang, Jianwei Yang, Linjie Li, Lijuan Wang, Jianfeng Gao* \\ arXiv 2023, [[Paper](https://arxiv.org/pdf/2309.10020.pdf)] [[Webpage](https://vlp-tutorial.github.io/2023/)]\\ 18 Sep 2023",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "7a60adf9a2c34a44a6c40b394186dc9ae12f3881",
+      "first": "2026-12-31",
+      "papers": [
+        "1811.00937",
+        "2108.06665",
+        "2201.11903",
+        "2207.08143",
+        "2211.05853",
+        "2212.09561",
+        "2303.17651",
+        "2305.09617",
+        "2305.11499",
+        "2305.11860",
+        "2305.14279",
+        "2305.17100",
+        "2306.00890",
+        "2307.14334",
+        "2308.01825",
+        "2308.09138",
+        "2309.10020",
+        "2310.05506",
+        "2312.08935",
+        "2312.11562"
+      ],
+      "remaining": 0
+    },
+    "872813089": {
+      "name": "sail-sg/oat",
+      "created": "2024-10-15T05:53:45Z",
+      "branch": "main",
+      "push": "2026-01-29T05:21:54Z",
+      "checked": "2026-12-31",
+      "stars": 682,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 100,
+      "cache": {
+        "README.md": {
+          "sha": "0d65fbd3941934f50fbdb5838f743a039d064503",
+          "evidence": {
+            "2411.01493": {
+              "section": "",
+              "path": "README.md",
+              "context": ".io/github/license/sail-sg/oat)](https://github.com/sail-sg/oat/blob/main/LICENSE) [![arXiv](https://img.shields.io/badge/arXiv-2411.01493-b31b1b.svg)](https://arxiv.org/abs/2411.01493) [Installation](#installation) | [Usage](#usage) | [Examples](./examples/) | [Citation](#citation) --- ## Updates * 31/10/2025: We advocate for re-evaluatin",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": [
+            "vllm-project/vllm",
+            "microsoft/DeepSpeed",
+            "mosecorg/mosec",
+            "google-deepmind/launchpad",
+            "OpenRLHF/OpenRLHF"
+          ]
+        },
+        "docs/alignment_as_cdb.md": {
+          "sha": "f62c50da75240fe41be56b0bf1380069daa22120",
+          "evidence": {
+            "2411.01493": {
+              "section": "LLM alignment as contextual dueling bandits",
+              "path": "docs/alignment_as_cdb.md",
+              "context": "minimizing cumulative regret in the *Explore & Exploit* setting or minimizing anytime regret in the *Best Arm Identification* setting. In our [paper](https://arxiv.org/abs/2411.01493), we formalize LLM alignment as a **contextual dueling bandit (CDB)** problem (see illustration below) and propose a sample-efficient alignment approach based",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        },
+        "docs/preference_learning_examples.md": {
+          "sha": "a8eb0fdfe44b8993a446edf2c58527716b786343",
+          "evidence": {
+            "2411.01493": {
+              "section": "[SEA] Sample-Efficient Alignment for LLMs",
+              "path": "docs/preference_learning_examples.md",
+              "context": "ved preference oracle as done in the [section above](#locally-hosted-mosec-service). ### [SEA] Sample-Efficient Alignment for LLMs > [!NOTE] > Paper: https://arxiv.org/pdf/2411.01493. > > You can find a thorough comparison between all algorithms mentioned in this section in our paper. Oat natively supports SEA using the `oat.experiment.ma",
+              "version": null,
+              "rules": {}
+            },
+            "2402.00396": {
+              "section": "[EE4LLM] Efficient Exploration for LLMs",
+              "path": "docs/preference_learning_examples.md",
+              "context": "--max-model-data-ratio 0.3 \\ --use-wb \\ --wb-run-name 1b_skywork_dpo_sea ``` ### [EE4LLM] Efficient Exploration for LLMs > [!NOTE] > Paper: https://arxiv.org/pdf/2402.00396 Run EE4LLM by disabling policy learning and enabling best-of-n sampling for evaluation: ```diff python -m oat.experiment.main \\ --flash-attn \\ --gradi",
+              "version": null,
+              "rules": {}
+            },
+            "2402.08114": {
+              "section": "[APL] Active Preference Learning for Large Language Models",
+              "path": "docs/preference_learning_examples.md",
+              "context": "bon 10 \\ --use-wb \\ + --wb-run-name 1b_skywork_dpo_ee4llm ``` ### [APL] Active Preference Learning for Large Language Models > [!NOTE] > Paper: https://arxiv.org/pdf/2402.08114 APL can be implemented by inheriting oat's learner and actor classes ([codes](../oat/baselines/apl.py)). Run it with a dedicated entry script: ```diff + pytho",
+              "version": null,
+              "rules": {}
+            },
+            "2405.21046": {
+              "section": "[XPO] Exploratory Preference Optimization",
+              "path": "docs/preference_learning_examples.md",
+              "context": "+ --apl_pref_certainty_only \\ --use-wb \\ + --wb-run-name 1b_skywork_apl ``` ### [XPO] Exploratory Preference Optimization > [!NOTE] > Paper: https://arxiv.org/pdf/2405.21046 XPO can be implemented by inheriting oat's learner and actor classes ([codes](../oat/baselines/xpo.py)). Run it with a dedicated entry script: ```diff + pytho",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        },
+        "docs/reasoning_examples.md": {
+          "sha": "0c132a219a67ad6f591547de7726a6a735abd179",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "869706620a35ec5304fa80a0c74f0c566cc2bc57",
+      "first": "2026-12-31",
+      "papers": [
+        "2402.00396",
+        "2402.08114",
+        "2405.21046",
+        "2411.01493"
+      ],
+      "remaining": 0
+    },
+    "891746957": {
+      "name": "balrog-ai/BALROG",
+      "created": "2024-11-20T22:08:12Z",
+      "branch": "main",
+      "push": "2026-04-09T10:40:53Z",
+      "checked": "2026-12-31",
+      "stars": 280,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 75,
+      "cache": {
+        "README.md": {
+          "sha": "1ca65f7f88d8b856803da57b8fabe7a2a65acef0",
+          "evidence": {
+            "2411.13543": {
+              "section": "BALROG: Benchmarking Agentic LLM and VLM Reasoning On Games",
+              "path": "README.md",
+              "context": "ment learning environments. Check out how current models fare on our [leaderboard](https://balrogai.com). You can read more about BALROG in our [paper](https://arxiv.org/abs/2411.13543). ## Features - Comprehensive evaluation of agentic abilities - Support for both language and vision-language models - Integration with popular AI APIs and l",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        },
+        "docs/agents.md": {
+          "sha": "e2c1773f172f195c7fda67eee7de475841a74812",
+          "evidence": {},
+          "links": []
+        },
+        "docs/contribution.md": {
+          "sha": "361c82b921ff61dbc476013453069c490e46df2f",
+          "evidence": {},
+          "links": []
+        },
+        "docs/envs/babaisai.md": {
+          "sha": "c5f05580aa2cf9d90076fba64bb2aa2cea523eed",
+          "evidence": {},
+          "links": []
+        },
+        "docs/envs/babyai.md": {
+          "sha": "04d9c0fff6683fdaf31e61d601f719eabf436197",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "b7afe79e3e4265811cfa985ed7c95c4d1a11e3f5",
+      "first": "2026-12-31",
+      "papers": [
+        "2411.13543"
+      ],
+      "remaining": 7
+    },
+    "939771962": {
+      "name": "Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks",
+      "created": "2025-02-27T04:45:29Z",
+      "branch": "main",
+      "push": "2025-03-18T03:24:54Z",
+      "checked": "2026-12-31",
+      "stars": 78,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": false,
+      "tests": false,
+      "maturity": 25,
+      "cache": {
+        "README.md": {
+          "sha": "296f8e55383a9ddaaef649d998bbf07ff36657f4",
+          "evidence": {
+            "2407.01284": {
+              "section": "Mathematical Reasoning",
+              "path": "README.md",
+              "context": "-reasoning-benchmarks) ### Mathematical Reasoning - WE-MATH: Does Your Large Multimodal Model Achieve Human-like Mathematical Reasoning? - 📜 Paper: https://arxiv.org/pdf/2407.01284 - 🤗 Dataset: https://huggingface.co/datasets/We-Math/We-Math - (ICLR 2024 Oral) Mathvista: Evaluating math reasoning in visual contexts with gpt-4v, bard, a",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "2310.02255": {
+              "section": "Mathematical Reasoning",
+              "path": "README.md",
+              "context": "h/We-Math - (ICLR 2024 Oral) Mathvista: Evaluating math reasoning in visual contexts with gpt-4v, bard, and other large multimodal models - 📜 Paper: https://arxiv.org/pdf/2310.02255 - 📚 Project: https://mathvista.github.io - 💻 Code: https://github.com/lupantech/MathVista - 🤗 Dataset: https://huggingface.co/datasets/AI4Math/MathVista",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "2403.14624": {
+              "section": "Mathematical Reasoning",
+              "path": "README.md",
+              "context": "ps://mathvista.github.io/#leaderboard - (ECCV 2024) MathVerse: Does Your Multi-modal LLM Truly See the Diagrams in Visual Math Problems - 📜 Paper: https://arxiv.org/pdf/2403.14624 - 📚 Project: https://mathverse-cuhk.github.io - 💻 Code: https://github.com/ZrrSkywalker/MathVerse - 🤗 Dataset: https://huggingface.co/datasets/AI4Math/Ma",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "2402.14804": {
+              "section": "Mathematical Reasoning",
+              "path": "README.md",
+              "context": "e-cuhk.github.io/#leaderboard - (NeurIPS DB Track 2024) MATH-Vision: Measuring Multimodal Mathematical Reasoning with MATH-Vision Dataset - 📜 Paper: https://arxiv.org/pdf/2402.14804 - 📚 Project: https://mathllm.github.io/mathvision - 💻 Code: https://github.com/mathllm/MATH-V - 🤗 Dataset: https://huggingface.co/datasets/MathLLMs/MathV",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "2408.07543": {
+              "section": "Mathematical Reasoning",
+              "path": "README.md",
+              "context": "athllm.github.io/mathvision/#leaderboard - MathScape: Evaluating MLLMs in multimodal Math Scenarios through a Hierarchical Benchmark 【中文】 - 📜 Paper: https://arxiv.org/pdf/2408.07543 - 💻 Code: https://github.com/PKU-Baichuan-MLSystemLab/MathScape?tab=readme-ov-file - 🤗 Dataset: https://drive.google.com/file/d/1Y3cnKPyryM0_m5QJQIOkF09KjD",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "2409.02834": {
+              "section": "Mathematical Reasoning",
+              "path": "README.md",
+              "context": "M0_m5QJQIOkF09KjDO9Q_QH/view - CMM-Math: A Chinese Multimodal Math Dataset To Evaluate and Enhance the Mathematics Reasoning of LMMs 【中文】 - 📜 Paper: https://arxiv.org/pdf/2409.02834 - 💻 Code: https://github.com/ECNU-ICALK/EduChat-Math/ - OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Sc",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "2402.14008": {
+              "section": "Mathematical Reasoning",
+              "path": "README.md",
+              "context": "ALK/EduChat-Math/ - OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems - 📜 Paper: https://arxiv.org/pdf/2402.14008 - 🤗 Dataset: https://huggingface.co/datasets/Hothan/OlympiadBench - MV-MATH: Evaluating Multimodal Math Reasoning in Multi-Visual Contexts - 📜 Paper: https:",
+              "version": null,
+              "rules": {}
+            },
+            "2502.20808": {
+              "section": "Mathematical Reasoning",
+              "path": "README.md",
+              "context": "- 🤗 Dataset: https://huggingface.co/datasets/Hothan/OlympiadBench - MV-MATH: Evaluating Multimodal Math Reasoning in Multi-Visual Contexts - 📜 Paper: https://arxiv.org/pdf/2502.20808 - 📚 Project: https://eternal8080.github.io/MV-MATH.github.io/ - 💻 Code: https://github.com/eternal8080/MV-MATH - 🤗 Dataset: https://huggingface.co/datasets/Pei",
+              "version": null,
+              "rules": {}
+            },
+            "2312.15915": {
+              "section": "Chart Reasoning",
+              "path": "README.md",
+              "context": ": https://huggingface.co/datasets/PeijieWang/MV-MATH ### Chart Reasoning - ChartBench: A Benchmark for Complex Visual Reasoning in Charts - 📜 Paper: https://arxiv.org/pdf/2312.15915 - 📚 Project: https://chartbench.github.io/ - 🤗 Dataset: https://huggingface.co/datasets/SincereX/ChartBench - MultiChartQA: Benchmarking Vision-Language",
+              "version": null,
+              "rules": {}
+            },
+            "2410.14179": {
+              "section": "Chart Reasoning",
+              "path": "README.md",
+              "context": "ataset: https://huggingface.co/datasets/SincereX/ChartBench - MultiChartQA: Benchmarking Vision-Language Models on Multi-Chart Problems - 📜 Paper: https://arxiv.org/pdf/2410.14179v2 - 💻 Code: https://github.com/Zivenzhu/Multi-chart-QA - (Neurips DB Track 2024) Chartxiv: Charting Gaps in Realistic Chart Understanding in Multimodal LLMs",
+              "version": "v2",
+              "rules": {}
+            },
+            "2406.18521": {
+              "section": "Chart Reasoning",
+              "path": "README.md",
+              "context": "/github.com/Zivenzhu/Multi-chart-QA - (Neurips DB Track 2024) Chartxiv: Charting Gaps in Realistic Chart Understanding in Multimodal LLMs - 📜 Paper: https://arxiv.org/pdf/2406.18521 - 📚 Project: https://charxiv.github.io/ - 🤗 Dataset: https://huggingface.co/datasets/princeton-nlp/CharXiv ### Scientific Reasoning - M4U: Evaluating Mu",
+              "version": null,
+              "rules": {}
+            },
+            "2405.15638": {
+              "section": "Scientific Reasoning",
+              "path": "README.md",
+              "context": "s/princeton-nlp/CharXiv ### Scientific Reasoning - M4U: Evaluating Multilingual Understanding and Reasoning for Large Multimodal Models - 📜 Paper: https://arxiv.org/pdf/2405.15638 - 📚 Project: https://m4u-benchmark.github.io/m4u.github.io/ - 🤗 Dataset: https://huggingface.co/datasets/M4U-Benchmark/M4U - MMMU: A Massive Multi-disci",
+              "version": null,
+              "rules": {}
+            },
+            "2311.16502": {
+              "section": "Scientific Reasoning",
+              "path": "README.md",
+              "context": "ngface.co/datasets/M4U-Benchmark/M4U - MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI - 📜 Paper: https://arxiv.org/pdf/2311.16502 - 🤗 Dataset: https://huggingface.co/datasets/MMMU/MMMU - MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark - 📜 Paper: https://",
+              "version": null,
+              "rules": {}
+            },
+            "2409.02813": {
+              "section": "Scientific Reasoning",
+              "path": "README.md",
+              "context": "- 🤗 Dataset: https://huggingface.co/datasets/MMMU/MMMU - MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark - 📜 Paper: https://arxiv.org/pdf/2409.02813 - 🤗 Dataset: https://huggingface.co/datasets/MMMU/MMMU_Pro - Science qa : Learn to Explain: Multimodal Reasoning via Thought Chains for Science Question A",
+              "version": null,
+              "rules": {}
+            },
+            "2209.09513": {
+              "section": "Scientific Reasoning",
+              "path": "README.md",
+              "context": "gface.co/datasets/MMMU/MMMU_Pro - Science qa : Learn to Explain: Multimodal Reasoning via Thought Chains for Science Question Answering - 📜 Paper: https://arxiv.org/pdf/2209.09513 - 🤗 Dataset: https://huggingface.co/datasets/derek-thomas/ScienceQA - TheoremQA: A Theorem-driven Question Answering Dataset - 📜 Paper: https://arxiv.org/",
+              "version": null,
+              "rules": {}
+            },
+            "2305.12524": {
+              "section": "Scientific Reasoning",
+              "path": "README.md",
+              "context": "2209.09513 - 🤗 Dataset: https://huggingface.co/datasets/derek-thomas/ScienceQA - TheoremQA: A Theorem-driven Question Answering Dataset - 📜 Paper: https://arxiv.org/pdf/2305.12524 - 🤗 Dataset: https://huggingface.co/datasets/TIGER-Lab/TheoremQA - Can MLLMs Reason in Multimodality? EMMA: An Enhanced MultiModal ReAsoning Benchmark - 📜",
+              "version": null,
+              "rules": {}
+            },
+            "2501.05444": {
+              "section": "Scientific Reasoning",
+              "path": "README.md",
+              "context": "https://huggingface.co/datasets/TIGER-Lab/TheoremQA - Can MLLMs Reason in Multimodality? EMMA: An Enhanced MultiModal ReAsoning Benchmark - 📜 Paper: https://arxiv.org/pdf/2501.05444v1 - 🤗 Dataset: https://huggingface.co/datasets/luckychao/EMMA - GAOKAO-MM: A Chinese Human-Level Benchmark for Multimodal Models Evaluation - 📜 Paper: https",
+              "version": "v1",
+              "rules": {}
+            },
+            "2402.15745": {
+              "section": "Scientific Reasoning",
+              "path": "README.md",
+              "context": "- 🤗 Dataset: https://huggingface.co/datasets/luckychao/EMMA - GAOKAO-MM: A Chinese Human-Level Benchmark for Multimodal Models Evaluation - 📜 Paper: https://arxiv.org/pdf/2402.15745 - 💻 Code: https://github.com/OpenMOSS/GAOKAO-MM - OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientif",
+              "version": null,
+              "rules": {}
+            },
+            "2401.11944": {
+              "section": "Scientific Reasoning",
+              "path": "README.md",
+              "context": "https://huggingface.co/datasets/Hothan/OlympiadBench - CMMMU: A Chinese Massive Multi-discipline Multimodal Understanding Benchmark [中文] - 📜 Paper: https://arxiv.org/pdf/2401.11944 - 🤗 Dataset: https://huggingface.co/datasets/m-a-p/CMMMU ### Code Generation - ChartMimic: Evaluating LMM’s Cross-Modal Reasoning Capability via Chart-to-C",
+              "version": null,
+              "rules": {}
+            },
+            "2406.09961": {
+              "section": "Code Generation",
+              "path": "README.md",
+              "context": "co/datasets/m-a-p/CMMMU ### Code Generation - ChartMimic: Evaluating LMM’s Cross-Modal Reasoning Capability via Chart-to-Code Generation - 📜 Paper: https://arxiv.org/pdf/2406.09961 - 💻 Code: https://github.com/ChartMimic/ChartMimic - 🤗 Dataset: https://huggingface.co/datasets/ChartMimic/ChartMimic - Plot2Code: A Comprehensive Benchma",
+              "version": null,
+              "rules": {}
+            },
+            "2405.07990": {
+              "section": "Code Generation",
+              "path": "README.md",
+              "context": "rtMimic - Plot2Code: A Comprehensive Benchmark for Evaluating Multi-modal Large Language Models in Code Generation from Scientific Plots - 📜 Paper: https://arxiv.org/pdf/2405.07990 - 🤗 Dataset: https://huggingface.co/datasets/TencentARC/Plot2Code - HumanEval-V: Evaluating Visual Understanding and Reasoning Abilities of Large Multimodal",
+              "version": null,
+              "rules": {}
+            },
+            "2410.12381": {
+              "section": "Code Generation",
+              "path": "README.md",
+              "context": "ncentARC/Plot2Code - HumanEval-V: Evaluating Visual Understanding and Reasoning Abilities of Large Multimodal Models Through Coding Tasks - 📜 Paper: https://arxiv.org/pdf/2410.12381 - 💻 Code: https://github.com/HumanEval-V/HumanEval-V-Benchmark - 🤗 Dataset: https://huggingface.co/datasets/HumanEval-V/HumanEval-V-Benchmark - 🏆 LeaderB",
+              "version": null,
+              "rules": {}
+            },
+            "2502.00698": {
+              "section": "Multi-Image Based Inductive Reasoning",
+              "path": "README.md",
+              "context": "o/#leaderboard ### Multi-Image Based Inductive Reasoning - MM-IQ: Benchmarking Human-Like Abstraction and Reasoning in Multimodal Models - 📜 Paper: https://arxiv.org/pdf/2502.00698 - 🤗 Dataset: https://huggingface.co/datasets/huanqia/MM-IQ - LogicVista: Multimodal LLM Logical Reasoning Benchmark in Visual Contexts - 📜 Paper: https:",
+              "version": null,
+              "rules": {}
+            },
+            "2407.04973": {
+              "section": "Multi-Image Based Inductive Reasoning",
+              "path": "README.md",
+              "context": "- 🤗 Dataset: https://huggingface.co/datasets/huanqia/MM-IQ - LogicVista: Multimodal LLM Logical Reasoning Benchmark in Visual Contexts - 📜 Paper: https://arxiv.org/pdf/2407.04973 - 💻 Code: https://github.com/Yijia-Xiao/LogicVista - The Jumping Reasoning Curve? Tracking the Evolution of Reasoning Performance in GPT-[n] and o-[n] Model",
+              "version": null,
+              "rules": {}
+            },
+            "2502.01081": {
+              "section": "Multi-Image Based Inductive Reasoning",
+              "path": "README.md",
+              "context": "gicVista - The Jumping Reasoning Curve? Tracking the Evolution of Reasoning Performance in GPT-[n] and o-[n] Models on Multimodal Puzzles - 📜 Paper: https://arxiv.org/pdf/2502.01081 - 💻 Code: https://github.com/declare-lab/LLM-PuzzleTest/ ### Social and Cultural Knowledge Reasoning - Computational Meme Understanding: A Survey - 📜 Pap",
+              "version": null,
+              "rules": {}
+            },
+            "2406.05862": {
+              "section": "Social and Cultural Knowledge Reasoning",
+              "path": "README.md",
+              "context": "aclanthology.org/2024.emnlp-main.1184.pdf - II-Bench: An Image Implication Understanding Benchmark for Multimodal Large Language Models - 📜 Paper: https://arxiv.org/pdf/2406.05862 - 🤗 Dataset: https://huggingface.co/datasets/m-a-p/II-Bench - Can MLLMs Understand the Deep Implication Behind Chinese Images? [中文] - 📜 Paper: https://arx",
+              "version": null,
+              "rules": {}
+            },
+            "2410.13854": {
+              "section": "Social and Cultural Knowledge Reasoning",
+              "path": "README.md",
+              "context": "862 - 🤗 Dataset: https://huggingface.co/datasets/m-a-p/II-Bench - Can MLLMs Understand the Deep Implication Behind Chinese Images? [中文] - 📜 Paper: https://arxiv.org/pdf/2410.13854 - 📚 Project: https://cii-bench.github.io/ - 🤗 Dataset: https://huggingface.co/datasets/m-a-p/CII-Bench - 🏆 LeaderBoard: https://cii-bench.github.io/#lead",
+              "version": null,
+              "rules": {}
+            },
+            "2412.11906": {
+              "section": "Social and Cultural Knowledge Reasoning",
+              "path": "README.md",
+              "context": "-Bench - 🏆 LeaderBoard: https://cii-bench.github.io/#leaderboard - PunchBench: Benchmarking MLLMs in Multimodal Punchline Comprehension - 📜 Paper: https://arxiv.org/pdf/2412.11906 - GPT-4V(ision) as A Social Media Analysis Engine - 📜 Paper: https://arxiv.org/pdf/2311.07547 - 💻 Code: https://github.com/VIStA-H/GPT-4V_Social_Media",
+              "version": null,
+              "rules": {}
+            },
+            "2311.07547": {
+              "section": "Social and Cultural Knowledge Reasoning",
+              "path": "README.md",
+              "context": "s in Multimodal Punchline Comprehension - 📜 Paper: https://arxiv.org/pdf/2412.11906 - GPT-4V(ision) as A Social Media Analysis Engine - 📜 Paper: https://arxiv.org/pdf/2311.07547 - 💻 Code: https://github.com/VIStA-H/GPT-4V_Social_Media - Geolocation with Real Human Gameplay Data:A Large-Scale Dataset and Human-Like Reasoning Framew",
+              "version": null,
+              "rules": {}
+            },
+            "2502.13759": {
+              "section": "Social and Cultural Knowledge Reasoning",
+              "path": "README.md",
+              "context": "ub.com/VIStA-H/GPT-4V_Social_Media - Geolocation with Real Human Gameplay Data:A Large-Scale Dataset and Human-Like Reasoning Framework - 📜 Paper: https://arxiv.org/pdf/2502.13759 ### Algorithmic Problem - NPHardEval4V: A Dynamic Reasoning Benchmark of Multimodal Large Language Models - 📜 Paper: https://arxiv.org/pdf/2403.01777 - 💻",
+              "version": null,
+              "rules": {}
+            },
+            "2403.01777": {
+              "section": "Algorithmic Problem",
+              "path": "README.md",
+              "context": "tps://arxiv.org/pdf/2502.13759 ### Algorithmic Problem - NPHardEval4V: A Dynamic Reasoning Benchmark of Multimodal Large Language Models - 📜 Paper: https://arxiv.org/pdf/2403.01777 - 💻 Code: https://github.com/lizhouf/NPHardEval4V ### Action Prediction - Autonomous Driving - Exploring the Potential of Multi-Modal AI for Driving Ha",
+              "version": null,
+              "rules": {}
+            },
+            "2310.04671": {
+              "section": "Action Prediction",
+              "path": "README.md",
+              "context": "PHardEval4V ### Action Prediction - Autonomous Driving - Exploring the Potential of Multi-Modal AI for Driving Hazard Prediction - 📜 Paper: https://arxiv.org/pdf/2310.04671v4 - 💻 Code: https://github.com/DHPR-dataset/DHPR-dataset - 🤗 Dataset: https://huggingface.co/datasets/DHPR/Driving-Hazard-Prediction-and-Reasoning",
+              "version": "v4",
+              "rules": {}
+            },
+            "2502.08643": {
+              "section": "Action Prediction",
+              "path": "README.md",
+              "context": "g - Robot Manipulation - A Real-to-Sim-to-Real Approach to Robotic Manipulation with VLM-Generated Iterative Keypoint Rewards - 📜 Paper: https://arxiv.org/pdf/2502.08643 - 💻 Code: https://github.com/shivanshpatel35/IKER - 📚 Project: https://iker-robot.github.io/ - 📚 Project: https://simpler-env.github.io/ - G",
+              "version": null,
+              "rules": {}
+            },
+            "2501.04575": {
+              "section": "Action Prediction",
+              "path": "README.md",
+              "context": ": https://simpler-env.github.io/ - Gui Agent - InfiGUIAgent: A Multimodal Generalist GUI Agent with Native Reasoning and Reflection - 📜 Paper: https://arxiv.org/pdf/2501.04575 - 💻 Code: https://github.com/Reallm-Labs/InfiGUIAgent - 🤗 Dataset: https://huggingface.co/datasets/Reallm-Labs/InfiGUIAgent-Data - Mind2Web: Tow",
+              "version": null,
+              "rules": {}
+            },
+            "2306.06070": {
+              "section": "Action Prediction",
+              "path": "README.md",
+              "context": "- 🤗 Dataset: https://huggingface.co/datasets/Reallm-Labs/InfiGUIAgent-Data - Mind2Web: Towards a Generalist Agent for the Web - 📜 Paper: https://arxiv.org/abs/2306.06070 - 📚 Project: https://osu-nlp-group.github.io/Mind2Web/ - 💻 Code: https://github.com/OSU-NLP-Group/Mind2Web - 🤗 Dataset: https://huggingface.c",
+              "version": null,
+              "rules": {}
+            },
+            "2401.10935": {
+              "section": "Action Prediction",
+              "path": "README.md",
+              "context": "- 🤗 Dataset: https://huggingface.co/datasets/osunlp/Mind2Web - SeeClick: Harnessing GUI Grounding for Advanced Visual GUI Agents - 📜 Paper: https://arxiv.org/pdf/2401.10935 ### Spatial Reasoning - Spatial Planing - Imagine while Reasoning in Space: Multimodal Visualization-of-Thought - 📜 Paper: https://arxiv.org/pdf",
+              "version": null,
+              "rules": {}
+            },
+            "2501.07542": {
+              "section": "Spatial Reasoning",
+              "path": "README.md",
+              "context": "df/2401.10935 ### Spatial Reasoning - Spatial Planing - Imagine while Reasoning in Space: Multimodal Visualization-of-Thought - 📜 Paper: https://arxiv.org/pdf/2501.07542 - iVISPAR — An Interactive Visual-Spatial Reasoning Benchmark for VLMs - 📜 Paper: https://arxiv.org/pdf/2502.03214v1 - 💻 Code: https:",
+              "version": null,
+              "rules": {}
+            },
+            "2502.03214": {
+              "section": "Spatial Reasoning",
+              "path": "README.md",
+              "context": "- 📜 Paper: https://arxiv.org/pdf/2501.07542 - iVISPAR — An Interactive Visual-Spatial Reasoning Benchmark for VLMs - 📜 Paper: https://arxiv.org/pdf/2502.03214v1 - 💻 Code: https://github.com/SharkyBamboozle/iVISPAR - Spatial Relationship - PulseCheck457: A Diagnostic Benchmark for Comprehensive Spatial Reas",
+              "version": "v1",
+              "rules": {}
+            },
+            "2502.08636": {
+              "section": "Spatial Reasoning",
+              "path": "README.md",
+              "context": "Spatial Relationship - PulseCheck457: A Diagnostic Benchmark for Comprehensive Spatial Reasoning of Large Multimodal Models - 📜 Paper: https://www.arxiv.org/pdf/2502.08636 - Defining and Evaluating Visual Language Models’ Basic Spatial Abilities:A Perspective from Psychometrics - 📜 Paper: https://arxiv.org/pdf/25",
+              "version": null,
+              "rules": {}
+            },
+            "2502.11859": {
+              "section": "Spatial Reasoning",
+              "path": "README.md",
+              "context": "g/pdf/2502.08636 - Defining and Evaluating Visual Language Models’ Basic Spatial Abilities:A Perspective from Psychometrics - 📜 Paper: https://arxiv.org/pdf/2502.11859 ### Other Comprehensive MM Reasoning Benchmarks - M3CoT: A Novel Benchmark for Multi-Domain Multi-step Multi-modal Chain-of-Thought - 📜 Paper: https://arxi",
+              "version": null,
+              "rules": {}
+            },
+            "2405.16473": {
+              "section": "Other Comprehensive MM Reasoning Benchmarks",
+              "path": "README.md",
+              "context": "1859 ### Other Comprehensive MM Reasoning Benchmarks - M3CoT: A Novel Benchmark for Multi-Domain Multi-step Multi-modal Chain-of-Thought - 📜 Paper: https://arxiv.org/pdf/2405.16473 - 🤗 Dataset: https://huggingface.co/datasets/LightChen2333/M3CoT - MM-REACT: Prompting ChatGPT for Multimodal Reasoning and Action - 📜 Paper: https://arxi",
+              "version": null,
+              "rules": {}
+            },
+            "2303.11381": {
+              "section": "Other Comprehensive MM Reasoning Benchmarks",
+              "path": "README.md",
+              "context": "6473 - 🤗 Dataset: https://huggingface.co/datasets/LightChen2333/M3CoT - MM-REACT: Prompting ChatGPT for Multimodal Reasoning and Action - 📜 Paper: https://arxiv.org/pdf/2303.11381 - 💻 Code: https://github.com/microsoft/MM-REACT - MME-CoT: Benchmarking Chain-of-Thought in Large Multimodal Models for Reasoning Quality, Robustness, and E",
+              "version": null,
+              "rules": {}
+            },
+            "2502.09621": {
+              "section": "Other Comprehensive MM Reasoning Benchmarks",
+              "path": "README.md",
+              "context": "/microsoft/MM-REACT - MME-CoT: Benchmarking Chain-of-Thought in Large Multimodal Models for Reasoning Quality, Robustness, and Efficiency - 📜 Paper: https://arxiv.org/pdf/2502.09621 - 📚 Project: https://mmecot.github.io/ - 🤗 Dataset: https://huggingface.co/datasets/CaraJ/MME-CoT - LlamaV-o1: Rethinking Step-by-step Visual Reasoning in",
+              "version": null,
+              "rules": {}
+            },
+            "2501.06186": {
+              "section": "Other Comprehensive MM Reasoning Benchmarks",
+              "path": "README.md",
+              "context": "cot.github.io/ - 🤗 Dataset: https://huggingface.co/datasets/CaraJ/MME-CoT - LlamaV-o1: Rethinking Step-by-step Visual Reasoning in LLMs - 📜 Paper: https://arxiv.org/pdf/2501.06186 - 🤗 Dataset: https://huggingface.co/datasets/omkarthawakar/VRC-Bench - (Neurips DB Track 2024) MLLM-CompBench: A Comparative Reasoning Benchmark for Multimo",
+              "version": null,
+              "rules": {}
+            },
+            "2407.16837": {
+              "section": "Other Comprehensive MM Reasoning Benchmarks",
+              "path": "README.md",
+              "context": "gface.co/datasets/omkarthawakar/VRC-Bench - (Neurips DB Track 2024) MLLM-CompBench: A Comparative Reasoning Benchmark for Multimodal LLMs - 📜 Paper: https://arxiv.org/pdf/2407.16837 - 📚 Project: https://compbench.github.io/ - ZeroBench: An Impossible* Visual Benchmark for Contemporary Large Multimodal Models - 📜 Paper: https://arxiv.",
+              "version": null,
+              "rules": {}
+            },
+            "2502.09696": {
+              "section": "Other Comprehensive MM Reasoning Benchmarks",
+              "path": "README.md",
+              "context": ".16837 - 📚 Project: https://compbench.github.io/ - ZeroBench: An Impossible* Visual Benchmark for Contemporary Large Multimodal Models - 📜 Paper: https://arxiv.org/pdf/2502.09696 - 📚 Project: https://zerobench.github.io/ - R1-onevision - 📚 Project: https://yangyi-vai.notion.site/r1-onevision - 🤗 Dataset: https://huggingface.co/da",
+              "version": null,
+              "rules": {}
+            },
+            "2411.17451": {
+              "section": "Other Comprehensive MM Reasoning Benchmarks",
+              "path": "README.md",
+              "context": "ingface.co/datasets/Fancy-MLLM/R1-Onevision-Bench - LRMBench: A Comprehensive and Challenging Benchmark for Vision-Language Reward Models - 📜 Paper: https://arxiv.org/pdf/2411.17451 - 📚 Project: https://vl-rewardbench.github.io/ - 💻 Code: https://github.com/vl-rewardbench/VL_RewardBench - 🤗 Dataset: https://huggingface.co/datasets/MM",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "d0eaea117710a6126c8e18cfcb5fa8e10ffa53d1",
+      "first": "2026-12-31",
+      "papers": [
+        "2209.09513",
+        "2303.11381",
+        "2305.12524",
+        "2306.06070",
+        "2310.02255",
+        "2310.04671",
+        "2311.07547",
+        "2311.16502",
+        "2312.15915",
+        "2401.10935",
+        "2401.11944",
+        "2402.14008",
+        "2402.14804",
+        "2402.15745",
+        "2403.01777",
+        "2403.14624",
+        "2405.07990",
+        "2405.15638",
+        "2405.16473",
+        "2406.05862",
+        "2406.09961",
+        "2406.18521",
+        "2407.01284",
+        "2407.04973",
+        "2407.16837",
+        "2408.07543",
+        "2409.02813",
+        "2409.02834",
+        "2410.12381",
+        "2410.13854",
+        "2410.14179",
+        "2411.17451",
+        "2412.11906",
+        "2501.04575",
+        "2501.05444",
+        "2501.06186",
+        "2501.07542",
+        "2502.00698",
+        "2502.01081",
+        "2502.03214",
+        "2502.08636",
+        "2502.08643",
+        "2502.09621",
+        "2502.09696",
+        "2502.11859",
+        "2502.13759",
+        "2502.20808"
+      ],
+      "remaining": 0
+    },
+    "989893422": {
+      "name": "PRIME-RL/SimpleVLA-RL",
+      "created": "2025-05-25T03:59:44Z",
+      "branch": "main",
+      "push": "2026-01-06T15:01:06Z",
+      "checked": "2026-12-31",
+      "stars": 1931,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "f490faefe2c8a8764cab04be413c4efadbdfc6a9",
+          "evidence": {
+            "2509.09674": {
+              "section": "SimpleVLA-RL: Open RL Framework for Vision–Language–Action Models",
+              "path": "README.md",
+              "context": "en RL Framework for Vision–Language–Action Models [![Paper](https://img.shields.io/badge/Paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2509.09674) [![Github](https://img.shields.io/badge/SimpleVLA--RL-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PRIME-RL/SimpleVLA-RL) [![Hu",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": [
+            "volcengine/verl",
+            "moojink/openvla-oft",
+            "RoboTwin-Platform/RoboTwin.git",
+            "PRIME-RL/PRIME"
+          ]
+        }
+      },
+      "revision": "7c51662df27b586f9e8a1ab35fcf849f2b8852f9",
+      "first": "2026-12-31",
+      "papers": [
+        "2509.09674"
+      ],
+      "remaining": 0
+    },
+    "161720525": {
+      "name": "rowanz/r2c",
+      "created": "2018-12-14T02:22:29Z",
+      "branch": "master",
+      "push": "2021-05-06T19:24:28Z",
+      "checked": "2026-12-31",
+      "stars": 469,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "a4cb9fe0aadf29d590e33fff5ac1d0c0a08c8791",
+          "evidence": {
+            "1811.10830": {
+              "section": "Background as to the Recognition to Cognition model",
+              "path": "README.md",
+              "context": "y its answer is right*. In particular, I have code and checkpoints for the Recognition to Cognition (R2C) model, as discussed in the paper [VCR paper](https://arxiv.org/abs/1811.10830). Here's a diagram that explains what's going on: ![modelfig](https://i.imgur.com/SNyz40p.png \"Model figure\") We'll treat going from Q->A and QA->R as two s",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "77813d9e335711759c25df79c348a7c2a8275d72",
+      "first": "2026-12-31",
+      "papers": [
+        "1811.10830"
+      ],
+      "remaining": 0
+    },
+    "1099546176": {
+      "name": "NVlabs/alpamayo",
+      "created": "2025-11-19T06:07:06Z",
+      "branch": "main",
+      "push": "2026-09-09T23:38:54Z",
+      "checked": "2026-12-31",
+      "stars": 2109,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 100,
+      "cache": {
+        "README.md": {
+          "sha": "7cd073a6e65a04026a64595cd9a23e5b0591b355",
+          "evidence": {
+            "2511.00088": {
+              "section": "Bridging Reasoning and Action Prediction for Generalizable Autonomous Driving",
+              "path": "README.md",
+              "context": "97%20Model-Alpamayo--R1--10B-blue)](https://huggingface.co/nvidia/Alpamayo-R1-10B) [![arXiv](https://img.shields.io/badge/arXiv-2511.00088-b31b1b.svg)](https://arxiv.org/abs/2511.00088) [![License](https://img.shields.io/badge/License-Apache%202.0-green.svg)](./LICENSE) </div> ## Updates - [May 2026] Fine-tuning and post-training scripts m",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "11a0e01c13a5622377c45ee37d653351453ec43b",
+      "first": "2026-12-31",
+      "papers": [
+        "2511.00088"
+      ],
+      "remaining": 0
+    },
+    "967908227": {
+      "name": "GAIR-NLP/OctoThinker",
+      "created": "2025-04-17T07:30:51Z",
+      "branch": "main",
+      "push": "2025-07-23T06:17:45Z",
+      "checked": "2026-12-31",
+      "stars": 189,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "c4ce1d2c369d22deaa8daf8251bd6764f8d279db",
+          "evidence": {
+            "2506.20512": {
+              "section": "",
+              "path": "README.md",
+              "context": "einforcement Learning Scaling </h1> </div> <div align=\"center\"> [![arXiv](https://img.shields.io/badge/arXiv-2506.20512-red?style=for-the-badge&.svg)](https://arxiv.org/abs/2506.20512) [![Notion](https://img.shields.io/badge/Notion_Blog-4d8cd8?style=for-the-badge&logo=notion&logoColor=white)](https://tinyurl.com/OctoThinker) [![HF Org (Model",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": [
+            "volcengine/verl",
+            "vllm-project/vllm",
+            "hkust-nlp/simpleRL-reason"
+          ]
+        }
+      },
+      "revision": "35de771851ed5138d5300b4636cae62af77f0f18",
+      "first": "2026-12-31",
+      "papers": [
+        "2506.20512"
+      ],
+      "remaining": 0
+    },
+    "857617034": {
+      "name": "pseudotensor/open-strawberry",
+      "created": "2024-09-15T06:14:09Z",
+      "branch": "main",
+      "push": "2024-10-15T20:23:06Z",
+      "checked": "2026-12-31",
+      "stars": 189,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "2d24509f1a076e4c5fb9f61513b2c6a4b1f2214e",
+          "evidence": {
+            "2306.08161": {
+              "section": "References",
+              "path": "README.md",
+              "context": "le.com/citations?user=5L3LfOYAAAAJ&hl=en [B5] https://h2o.ai/company/team/makers/ [B6] https://h2o.ai/platform/ai-cloud/make/h2o-driverless-ai/ [B7] https://arxiv.org/abs/2306.08161 [B8] https://github.com/h2oai/h2ogpt [P0] Chain-of-Thought Prompting Elicits Reasoning in Large Language Models: https://arxiv.org/abs/2201.11903 [P1] STaR:",
+              "version": null,
+              "rules": {}
+            },
+            "2201.11903": {
+              "section": "References",
+              "path": "README.md",
+              "context": "B7] https://arxiv.org/abs/2306.08161 [B8] https://github.com/h2oai/h2ogpt [P0] Chain-of-Thought Prompting Elicits Reasoning in Large Language Models: https://arxiv.org/abs/2201.11903 [P1] STaR: Bootstrapping Reasoning With Reasoning: https://arxiv.org/abs/2203.14465 [P2] Let's Verify Step by Step: https://arxiv.org/abs/2305.20050 [P3] Qu",
+              "version": null,
+              "rules": {}
+            },
+            "2203.14465": {
+              "section": "References",
+              "path": "README.md",
+              "context": "n-of-Thought Prompting Elicits Reasoning in Large Language Models: https://arxiv.org/abs/2201.11903 [P1] STaR: Bootstrapping Reasoning With Reasoning: https://arxiv.org/abs/2203.14465 [P2] Let's Verify Step by Step: https://arxiv.org/abs/2305.20050 [P3] Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking: https://arxi",
+              "version": null,
+              "rules": {}
+            },
+            "2305.20050": {
+              "section": "References",
+              "path": "README.md",
+              "context": "https://arxiv.org/abs/2201.11903 [P1] STaR: Bootstrapping Reasoning With Reasoning: https://arxiv.org/abs/2203.14465 [P2] Let's Verify Step by Step: https://arxiv.org/abs/2305.20050 [P3] Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking: https://arxiv.org/abs/2403.09629 [P4] Think before you speak: Training Langua",
+              "version": null,
+              "rules": {}
+            },
+            "2403.09629": {
+              "section": "References",
+              "path": "README.md",
+              "context": "4465 [P2] Let's Verify Step by Step: https://arxiv.org/abs/2305.20050 [P3] Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking: https://arxiv.org/abs/2403.09629 [P4] Think before you speak: Training Language Models With Pause Tokens: https://arxiv.org/abs/2310.02226 [P5] Nash Learning from Human Feedback: https://arx",
+              "version": null,
+              "rules": {}
+            },
+            "2310.02226": {
+              "section": "References",
+              "path": "README.md",
+              "context": "n Teach Themselves to Think Before Speaking: https://arxiv.org/abs/2403.09629 [P4] Think before you speak: Training Language Models With Pause Tokens: https://arxiv.org/abs/2310.02226 [P5] Nash Learning from Human Feedback: https://arxiv.org/abs/2312.00886 [P6] Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Mode",
+              "version": null,
+              "rules": {}
+            },
+            "2312.00886": {
+              "section": "References",
+              "path": "README.md",
+              "context": "629 [P4] Think before you speak: Training Language Models With Pause Tokens: https://arxiv.org/abs/2310.02226 [P5] Nash Learning from Human Feedback: https://arxiv.org/abs/2312.00886 [P6] Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters https://arxiv.org/abs/2408.03314 [P7] Enhancing LLM Problem",
+              "version": null,
+              "rules": {}
+            },
+            "2408.03314": {
+              "section": "References",
+              "path": "README.md",
+              "context": "from Human Feedback: https://arxiv.org/abs/2312.00886 [P6] Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters https://arxiv.org/abs/2408.03314 [P7] Enhancing LLM Problem Solving with REAP: Reflection, Explicit Problem Deconstruction, and Advanced Prompting https://arxiv.org/abs/2409.09415 [P8] Agent",
+              "version": null,
+              "rules": {}
+            },
+            "2409.09415": {
+              "section": "References",
+              "path": "README.md",
+              "context": "ers https://arxiv.org/abs/2408.03314 [P7] Enhancing LLM Problem Solving with REAP: Reflection, Explicit Problem Deconstruction, and Advanced Prompting https://arxiv.org/abs/2409.09415 [P8] Agent Q: Advanced Reasoning and Learning for Autonomous AI Agents https://arxiv.org/abs//2408.07199 [P9] Scaling Scaling Laws with Board Games https://a",
+              "version": null,
+              "rules": {}
+            },
+            "2104.03113": {
+              "section": "References",
+              "path": "README.md",
+              "context": "5 [P8] Agent Q: Advanced Reasoning and Learning for Autonomous AI Agents https://arxiv.org/abs//2408.07199 [P9] Scaling Scaling Laws with Board Games https://arxiv.org/abs/2104.03113 [P10] Training Language Models to Self-Correct via Reinforcement Learning https://arxiv.org/abs/2409.12917 Related Projects: - [OpenO1 Team] [Open-Source O1]",
+              "version": null,
+              "rules": {}
+            },
+            "2409.12917": {
+              "section": "References",
+              "path": "README.md",
+              "context": "[P9] Scaling Scaling Laws with Board Games https://arxiv.org/abs/2104.03113 [P10] Training Language Models to Self-Correct via Reinforcement Learning https://arxiv.org/abs/2409.12917 Related Projects: - [OpenO1 Team] [Open-Source O1](https://opensource-o1.github.io/) - [GAIR-NLP] [O1 Replication Journey: A Strategic Progress Report](https:",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "0c003cc7aeec2dac8de514c465686568bbfe29ba",
+      "first": "2026-12-31",
+      "papers": [
+        "2104.03113",
+        "2201.11903",
+        "2203.14465",
+        "2305.20050",
+        "2306.08161",
+        "2310.02226",
+        "2312.00886",
+        "2403.09629",
+        "2408.03314",
+        "2409.09415",
+        "2409.12917"
+      ],
+      "remaining": 0
+    },
+    "886164888": {
+      "name": "clement-bonnet/lpn",
+      "created": "2024-11-10T11:29:20Z",
+      "branch": "main",
+      "push": "2025-11-25T10:55:20Z",
+      "checked": "2026-12-31",
+      "stars": 116,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 75,
+      "cache": {
+        "README.md": {
+          "sha": "9d3f756d1aa195605cf1c5693f61e93f4a8e039c",
+          "evidence": {
+            "2411.08706": {
+              "section": "Citation",
+              "path": "README.md",
+              "context": "5searchinglatentprogramspaces, title={Searching Latent Program Spaces}, author={Matthew V Macfarlane and Clement Bonnet}, year={2025}, eprint={2411.08706}, archivePrefix={arXiv}, primaryClass={cs.LG}, url={https://arxiv.org/abs/2411.08706}, } ```",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "structured": 15
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "0adfe56b86d2cba5ae5794edb02da6399a96d98a",
+      "first": "2026-12-31",
+      "papers": [
+        "2411.08706"
+      ],
+      "remaining": 0
+    },
+    "1003770391": {
+      "name": "UMass-Embodied-AGI/Mirage",
+      "created": "2025-06-17T16:32:47Z",
+      "branch": "main",
+      "push": "2025-08-02T01:27:08Z",
+      "checked": "2026-12-31",
+      "stars": 322,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "83eb8d60fd5b4bedb7399a00c38aafc1d7f89f3b",
+          "evidence": {
+            "2506.17218": {
+              "section": "Citation",
+              "path": "README.md",
+              "context": "Empower Multimodal Reasoning with Latent Visual Tokens}, author={Zeyuan Yang and Xueyang Yu and Delin Chen and Maohao Shen and Chuang Gan}, year={2025}, eprint={2506.17218}, archivePrefix={arXiv}, primaryClass={cs.CV}, url={https://arxiv.org/abs/2506.17218}, } ``` ## Acknowledgement We would like to thank the following wo",
+              "version": null,
+              "rules": {
+                "structured": 15
+              }
+            },
+            "2412.06769": {
+              "section": "Acknowledgement",
+              "path": "README.md",
+              "context": "tps://arxiv.org/abs/2506.17218}, } ``` ## Acknowledgement We would like to thank the following works for their code and models: - Training: [Coconut](https://arxiv.org/abs/2412.06769), [Qwen](https://huggingface.co/Qwen) and [MVoT](https://arxiv.org/pdf/2501.07542) - Datasets: [VSP](https://arxiv.org/abs/2407.01863), [Blink](https://zeyofu.",
+              "version": null,
+              "rules": {}
+            },
+            "2501.07542": {
+              "section": "Acknowledgement",
+              "path": "README.md",
+              "context": "the following works for their code and models: - Training: [Coconut](https://arxiv.org/abs/2412.06769), [Qwen](https://huggingface.co/Qwen) and [MVoT](https://arxiv.org/pdf/2501.07542) - Datasets: [VSP](https://arxiv.org/abs/2407.01863), [Blink](https://zeyofu.github.io/blink/), [COMT](https://arxiv.org/abs/2412.12932) and [SAT](https://arxi",
+              "version": null,
+              "rules": {}
+            },
+            "2407.01863": {
+              "section": "Acknowledgement",
+              "path": "README.md",
+              "context": "aining: [Coconut](https://arxiv.org/abs/2412.06769), [Qwen](https://huggingface.co/Qwen) and [MVoT](https://arxiv.org/pdf/2501.07542) - Datasets: [VSP](https://arxiv.org/abs/2407.01863), [Blink](https://zeyofu.github.io/blink/), [COMT](https://arxiv.org/abs/2412.12932) and [SAT](https://arxiv.org/abs/2412.07755) We are extremely grateful to",
+              "version": null,
+              "rules": {}
+            },
+            "2412.12932": {
+              "section": "Acknowledgement",
+              "path": "README.md",
+              "context": "wen) and [MVoT](https://arxiv.org/pdf/2501.07542) - Datasets: [VSP](https://arxiv.org/abs/2407.01863), [Blink](https://zeyofu.github.io/blink/), [COMT](https://arxiv.org/abs/2412.12932) and [SAT](https://arxiv.org/abs/2412.07755) We are extremely grateful to Haoyu Zhen, Bairu Hou, Guangtao Zeng, Yuncong Yang, Jiaben Chen, Ziwei Liu, Zonghan",
+              "version": null,
+              "rules": {}
+            },
+            "2412.07755": {
+              "section": "Acknowledgement",
+              "path": "README.md",
+              "context": "7542) - Datasets: [VSP](https://arxiv.org/abs/2407.01863), [Blink](https://zeyofu.github.io/blink/), [COMT](https://arxiv.org/abs/2412.12932) and [SAT](https://arxiv.org/abs/2412.07755) We are extremely grateful to Haoyu Zhen, Bairu Hou, Guangtao Zeng, Yuncong Yang, Jiaben Chen, Ziwei Liu, Zonghan Yang, Sunli Chen, Lixing Fang, and many othe",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "53f26de2682025e146781c5b198ec93bdfe4c4d6",
+      "first": "2026-12-31",
+      "papers": [
+        "2407.01863",
+        "2412.06769",
+        "2412.07755",
+        "2412.12932",
+        "2501.07542",
+        "2506.17218"
+      ],
+      "remaining": 0
+    },
+    "808947743": {
+      "name": "IAAR-Shanghai/ICSFSurvey",
+      "created": "2024-06-01T08:40:43Z",
+      "branch": "master",
+      "push": "2026-12-20T14:27:33Z",
+      "checked": "2026-12-31",
+      "stars": 170,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "ca1968e22d6f0458b51428c7b51e828e7e88ec45",
+          "evidence": {
+            "2407.14507": {
+              "section": "",
+              "path": "README.md",
+              "context": "Self-Play, and Self-Knowledge, alongside o1-like reasoning elevation🍓 and hallucination alleviation🍄. </i> <p> <p align=\"center\"> <a href=\"https://arxiv.org/abs/2407.14507\"> <img src=\"https://img.shields.io/badge/Paper-red?style=flat&logo=arxiv\"> </a> <a href=\"https://github.com/IAAR-Shanghai/ICSFSurvey\">",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "2409.18786": {
+              "section": "Related Survey Papers",
+              "path": "README.md",
+              "context": "se are some of the most relevant surveys related to our paper. - **A Survey on the Honesty of Large Language Models** CUHK, arXiv, 2024 [[Paper](https://arxiv.org/pdf/2409.18786)] [[Code](https://github.com/SihengLi99/LLM-Honesty-Survey)] - **Awesome LLM Reasoning** NTU, GitHub, 2024 [[Code](https://github.com/atfortes/Awesome",
+              "version": null,
+              "rules": {}
+            },
+            "2406.01297": {
+              "section": "Related Survey Papers",
+              "path": "README.md",
+              "context": "ased-detection)] - **When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs** PSU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.01297)] - **A Survey on Self-Evolution of Large Language Models** PKU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2404.14387)] [[Code](https://github.com/Al",
+              "version": null,
+              "rules": {}
+            },
+            "2404.14387": {
+              "section": "Related Survey Papers",
+              "path": "README.md",
+              "context": "U, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.01297)] - **A Survey on Self-Evolution of Large Language Models** PKU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2404.14387)] [[Code](https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/Awesome-Self-Evolution-of-LLM)] - **Demystifying Chains, Trees, and Graphs of Thoughts**",
+              "version": null,
+              "rules": {}
+            },
+            "2401.14295": {
+              "section": "Related Survey Papers",
+              "path": "README.md",
+              "context": "esearch/DAMO-ConvAI/tree/main/Awesome-Self-Evolution-of-LLM)] - **Demystifying Chains, Trees, and Graphs of Thoughts** ETH, arXiv, 2024 [[Paper](https://arxiv.org/abs/2401.14295)] - **Automatically Correcting Large Language Models: Surveying the Landscape of Diverse Automated Correction Strategies** UCSB, TACL, 2024 [[Paper](htt",
+              "version": null,
+              "rules": {}
+            },
+            "2306.04459": {
+              "section": "Related Survey Papers",
+              "path": "README.md",
+              "context": "correction-llm-papers)] - **Uncertainty in Natural Language Processing: Sources, Quantification, and Applications** Nankai, arXiv, 2023 [[Paper](https://arxiv.org/abs/2306.04459)] ### Section IV: Consistency Signal Acquisition For various forms of expressions from an LLM, we can obtain various forms of consistency signals, which can",
+              "version": null,
+              "rules": {}
+            },
+            "2406.12053": {
+              "section": "Confidence Estimation",
+              "path": "README.md",
+              "context": "u-lab/linguistic_calibration)] - **InternalInspector I2: Robust Confidence Estimation in LLMs through Internal States** VT, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.12053)] - **Cycles of Thought: Measuring LLM Confidence through Stable Explanations** UCLA, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.03441)] - **Trust",
+              "version": null,
+              "rules": {}
+            },
+            "2406.03441": {
+              "section": "Confidence Estimation",
+              "path": "README.md",
+              "context": "per](https://arxiv.org/abs/2406.12053)] - **Cycles of Thought: Measuring LLM Confidence through Stable Explanations** UCLA, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.03441)] - **TrustScore: Reference-Free Evaluation of LLM Response Trustworthiness** UoEdin, arXiv, 2024 [[Paper](https://arxiv.org/abs/2402.12545)] [[Code](",
+              "version": null,
+              "rules": {}
+            },
+            "2402.12545": {
+              "section": "Confidence Estimation",
+              "path": "README.md",
+              "context": "per](https://arxiv.org/abs/2406.03441)] - **TrustScore: Reference-Free Evaluation of LLM Response Trustworthiness** UoEdin, arXiv, 2024 [[Paper](https://arxiv.org/abs/2402.12545)] [[Code](https://github.com/dannalily/TrustScore)] - **Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generati",
+              "version": null,
+              "rules": {}
+            },
+            "2308.16175": {
+              "section": "Confidence Estimation",
+              "path": "README.md",
+              "context": "tic_uncertainty)] - **Quantifying Uncertainty in Answers from any Language Model and Enhancing their Trustworthiness** UMD, arXiv, 2023 [[Paper](https://arxiv.org/abs/2308.16175)] - **Teaching models to express their uncertainty in words** Oxford, TMLR, 2022 [[Paper](https://openreview.net/forum?id=8s8K2UZGTZ)] [[Code](https:/",
+              "version": null,
+              "rules": {}
+            },
+            "2207.05221": {
+              "section": "Confidence Estimation",
+              "path": "README.md",
+              "context": "UZGTZ)] [[Code](https://github.com/sylinrl/CalibratedMath)] - **Language Models (Mostly) Know What They Know** Anthropic, arXiv, 2022 [[Paper](https://arxiv.org/abs/2207.05221)] #### Hallucination Detection - **DRIFT: Detecting Representational Inconsistencies for Factual Truthfulness** UMD, arXiv, 2026 [[Paper](https://arxiv",
+              "version": null,
+              "rules": {}
+            },
+            "2601.14210": {
+              "section": "Hallucination Detection",
+              "path": "README.md",
+              "context": "05221)] #### Hallucination Detection - **DRIFT: Detecting Representational Inconsistencies for Factual Truthfulness** UMD, arXiv, 2026 [[Paper](https://arxiv.org/abs/2601.14210)] - **Investigating Factuality in Long-Form Text Generation: The Roles of Self-Known and Self-Unknown** Salesforce, arXiv, 2024 [[Paper](https://arxiv.o",
+              "version": null,
+              "rules": {}
+            },
+            "2411.15993": {
+              "section": "Hallucination Detection",
+              "path": "README.md",
+              "context": "1.14210)] - **Investigating Factuality in Long-Form Text Generation: The Roles of Self-Known and Self-Unknown** Salesforce, arXiv, 2024 [[Paper](https://arxiv.org/abs/2411.15993)] - **Prompt-Guided Internal States for Hallucination Detection of Large Language Models** Nankai, arXiv, 2024 [[Paper](https://arxiv.org/abs/2411.04847",
+              "version": null,
+              "rules": {}
+            },
+            "2411.04847": {
+              "section": "Hallucination Detection",
+              "path": "README.md",
+              "context": "arxiv.org/abs/2411.15993)] - **Prompt-Guided Internal States for Hallucination Detection of Large Language Models** Nankai, arXiv, 2024 [[Paper](https://arxiv.org/abs/2411.04847)] [[Code](https://github.com/fujie-math/PRISM)] - **Detecting hallucinations in large language models using semantic entropy** Oxford, Nature, 2024 [[",
+              "version": null,
+              "rules": {}
+            },
+            "2407.03282": {
+              "section": "Hallucination Detection",
+              "path": "README.md",
+              "context": "(https://openreview.net/forum?id=Zj12nzlQbz)] - **LLM Internal States Reveal Hallucination Risk Faced With a Query** HKUST, arXiv, 2024 [[Paper](https://arxiv.org/abs/2407.03282)] - **Teaching Large Language Models to Express Knowledge Boundary from Their Own Signals** Fudan, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.10881",
+              "version": null,
+              "rules": {}
+            },
+            "2406.10881": {
+              "section": "Hallucination Detection",
+              "path": "README.md",
+              "context": "arxiv.org/abs/2407.03282)] - **Teaching Large Language Models to Express Knowledge Boundary from Their Own Signals** Fudan, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.10881)] - **Knowing What LLMs DO NOT Know: A Simple Yet Effective Self-Detection Method** SDU, NAACL, 2024 [[Paper](https://arxiv.org/abs/2310.17918)] [[Cod",
+              "version": null,
+              "rules": {}
+            },
+            "2310.17918": {
+              "section": "Hallucination Detection",
+              "path": "README.md",
+              "context": "](https://arxiv.org/abs/2406.10881)] - **Knowing What LLMs DO NOT Know: A Simple Yet Effective Self-Detection Method** SDU, NAACL, 2024 [[Paper](https://arxiv.org/abs/2310.17918)] [[Code](https://github.com/yukunZhao/Self-DETECTION)] - **LM vs LM: Detecting Factual Errors via Cross Examination** TAU, EMNLP, 2023 [[Paper](https",
+              "version": null,
+              "rules": {}
+            },
+            "2412.02904": {
+              "section": "Uncertainty Estimation",
+              "path": "README.md",
+              "context": "gpt)] #### Uncertainty Estimation - **Enhancing Trust in Large Language Models with Uncertainty-Aware Fine-Tuning** Intel, arXiv, 2024 [[Paper](https://arxiv.org/abs/2412.02904)] - **Semantic Density: Uncertainty Quantification for Large Language Models through Confidence Measurement in Semantic Space** Cognizant, NeuIPS, 2024",
+              "version": null,
+              "rules": {}
+            },
+            "2405.13845": {
+              "section": "Uncertainty Estimation",
+              "path": "README.md",
+              "context": "Density: Uncertainty Quantification for Large Language Models through Confidence Measurement in Semantic Space** Cognizant, NeuIPS, 2024 [[Paper](https://arxiv.org/abs/2405.13845)] [[Code](https://github.com/cognizant-ai-labs/semantic-density-paper)] - **Generating with Confidence: Uncertainty Quantification for Black-box Large Langu",
+              "version": null,
+              "rules": {}
+            },
+            "2407.08662": {
+              "section": "Uncertainty Estimation",
+              "path": "README.md",
+              "context": "(https://github.com/zlin7/UQ-NLG)] - **Uncertainty Estimation of Large Language Models in Medical Question Answering** HKU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2407.08662)] - **To Believe or Not to Believe Your LLM** Google, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.02543)] - **Shifting Attention to Relevance: Towa",
+              "version": null,
+              "rules": {}
+            },
+            "2406.02543": {
+              "section": "Uncertainty Estimation",
+              "path": "README.md",
+              "context": "ng** HKU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2407.08662)] - **To Believe or Not to Believe Your LLM** Google, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.02543)] - **Shifting Attention to Relevance: Towards the Uncertainty Estimation of Large Language Models** DU, ACL, 2024 [[Paper](https://arxiv.org/abs/2307.0",
+              "version": null,
+              "rules": {}
+            },
+            "2307.01379": {
+              "section": "Uncertainty Estimation",
+              "path": "README.md",
+              "context": "v.org/abs/2406.02543)] - **Shifting Attention to Relevance: Towards the Uncertainty Estimation of Large Language Models** DU, ACL, 2024 [[Paper](https://arxiv.org/abs/2307.01379)] [[Code](https://github.com/jinhaoduan/SAR)] - **Active Prompting with Chain-of-Thought for Large Language Models** HUST, arXiv, 2023 [[Paper](https:",
+              "version": null,
+              "rules": {}
+            },
+            "2302.12246": {
+              "section": "Uncertainty Estimation",
+              "path": "README.md",
+              "context": "[[Code](https://github.com/jinhaoduan/SAR)] - **Active Prompting with Chain-of-Thought for Large Language Models** HUST, arXiv, 2023 [[Paper](https://arxiv.org/abs/2302.12246)] [[Code](https://github.com/shizhediao/active-prompt)] - **Uncertainty Estimation in Autoregressive Structured Prediction** Yandex, ICLR, 2021 [[Pape",
+              "version": null,
+              "rules": {}
+            },
+            "2407.00215": {
+              "section": "Verbal Critiquing",
+              "path": "README.md",
+              "context": "Paper](https://aclanthology.org/2021.eacl-main.236/)] #### Verbal Critiquing - **LLM Critics Help Catch LLM Bugs** OpenAI, arXiv, 2024 [[Paper](https://arxiv.org/abs/2407.00215)] - **Reasons to Reject? Aligning Language Models with Judgments** Tencent, ACL, 2024 [[Paper](https://arxiv.org/abs/2312.14591)] [[Code](https://gith",
+              "version": null,
+              "rules": {}
+            },
+            "2312.14591": {
+              "section": "Verbal Critiquing",
+              "path": "README.md",
+              "context": "2024 [[Paper](https://arxiv.org/abs/2407.00215)] - **Reasons to Reject? Aligning Language Models with Judgments** Tencent, ACL, 2024 [[Paper](https://arxiv.org/abs/2312.14591)] [[Code](https://github.com/wwxu21/CUT)] - **Self-critiquing models for assisting human evaluators** OpenAI, arXiv, 2022 [[Paper](https://arxiv.org/a",
+              "version": null,
+              "rules": {}
+            },
+            "2206.05802": {
+              "section": "Verbal Critiquing",
+              "path": "README.md",
+              "context": "/2312.14591)] [[Code](https://github.com/wwxu21/CUT)] - **Self-critiquing models for assisting human evaluators** OpenAI, arXiv, 2022 [[Paper](https://arxiv.org/abs/2206.05802)] #### Faithfulness Measurement - **Are self-explanations from Large Language Models faithful?** Mila, ACL, 2024 [[Paper](https://arxiv.org/abs/2401.07",
+              "version": null,
+              "rules": {}
+            },
+            "2401.07927": {
+              "section": "Faithfulness Measurement",
+              "path": "README.md",
+              "context": "iv.org/abs/2206.05802)] #### Faithfulness Measurement - **Are self-explanations from Large Language Models faithful?** Mila, ACL, 2024 [[Paper](https://arxiv.org/abs/2401.07927)] - **On Measuring Faithfulness or Self-consistency of Natural Language Explanations** UAH, ACL, 2024 [[Paper](https://arxiv.org/abs/2311.07466)] [[Co",
+              "version": null,
+              "rules": {}
+            },
+            "2311.07466": {
+              "section": "Faithfulness Measurement",
+              "path": "README.md",
+              "context": "(https://arxiv.org/abs/2401.07927)] - **On Measuring Faithfulness or Self-consistency of Natural Language Explanations** UAH, ACL, 2024 [[Paper](https://arxiv.org/abs/2311.07466)] [[Code](https://github.com/Heidelberg-NLP/CC-SHAP)] #### Consistency Estimation - **Semantic Consistency for Assuring Reliability of Large Language Model",
+              "version": null,
+              "rules": {}
+            },
+            "2308.09138": {
+              "section": "Consistency Estimation",
+              "path": "README.md",
+              "context": "LP/CC-SHAP)] #### Consistency Estimation - **Semantic Consistency for Assuring Reliability of Large Language Models** DTU, arXiv, 2023 [[Paper](https://arxiv.org/abs/2308.09138)] ### Section V: Reasoning Elevation Enhancing reasoning ability by improving LLM performance on QA tasks through Self-Feedback strategies. #### Reasoning T",
+              "version": null,
+              "rules": {}
+            },
+            "2411.11053": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "ning Topologically - **SRA-MCTS: Self-driven Reasoning Augmentation with Monte Carlo Tree Search for Code Generation** BIT, arXiv, 2024 [[Paper](https://arxiv.org/abs/2411.11053)] [[Code](https://github.com/DIRECT-BIT/SRA-MCTS)] - **Marco-o1: Towards Open Reasoning Models for Open-Ended Solutions** Alibaba, arXiv, 2024 [[Paper",
+              "version": null,
+              "rules": {}
+            },
+            "2411.14405": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "e](https://github.com/DIRECT-BIT/SRA-MCTS)] - **Marco-o1: Towards Open Reasoning Models for Open-Ended Solutions** Alibaba, arXiv, 2024 [[Paper](https://arxiv.org/abs/2411.14405)] [[Code](https://github.com/AIDC-AI/Marco-o1)] - **Dynamic Self-Consistency: Leveraging Reasoning Paths for Efficient LLM Sampling** Virginia, arXiv, 2",
+              "version": null,
+              "rules": {}
+            },
+            "2408.17017": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "thub.com/AIDC-AI/Marco-o1)] - **Dynamic Self-Consistency: Leveraging Reasoning Paths for Efficient LLM Sampling** Virginia, arXiv, 2024 [[Paper](https://arxiv.org/abs/2408.17017)] - **Decoding on Graphs: Faithful and Sound Reasoning on Knowledge Graphs through Generation of Well-Formed Chains** CUHK, arXiv, 2024 [[Paper](https:/",
+              "version": null,
+              "rules": {}
+            },
+            "2410.18415": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "] - **Decoding on Graphs: Faithful and Sound Reasoning on Knowledge Graphs through Generation of Well-Formed Chains** CUHK, arXiv, 2024 [[Paper](https://arxiv.org/abs/2410.18415)] - **DSPy: Compiling Declarative Language Model Calls into State-of-the-Art Pipelines** Stanford, ICLR, 2024 [[Paper](https://openreview.net/forum?id=s",
+              "version": null,
+              "rules": {}
+            },
+            "2407.02056": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "s)] - **Integrate the Essence and Eliminate the Dross: Fine-Grained Self-Consistency for Free-Form Language Generation** BIT, ACL, 2024 [[Paper](https://arxiv.org/abs/2407.02056)] [[Code](https://github.com/WangXinglin/FSC)] - **Buffer of Thoughts: Thought-Augmented Reasoning with Large Language Models** PKU, arXiv, 2024 [[Pap",
+              "version": null,
+              "rules": {}
+            },
+            "2406.04271": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "(https://github.com/WangXinglin/FSC)] - **Buffer of Thoughts: Thought-Augmented Reasoning with Large Language Models** PKU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.04271)] [[Code](https://github.com/YangLing0818/buffer-of-thought-llm)] - **RATT: A Thought Structure for Coherent and Correct LLM Reasoning** PSU, arXiv, 202",
+              "version": null,
+              "rules": {}
+            },
+            "2406.02746": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "github.com/YangLing0818/buffer-of-thought-llm)] - **RATT: A Thought Structure for Coherent and Correct LLM Reasoning** PSU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.02746)] [[Code](https://github.com/jinghanzhang1998/RATT)] - **Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking** Stanford, arXiv, 20",
+              "version": null,
+              "rules": {}
+            },
+            "2403.09629": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "ithub.com/jinghanzhang1998/RATT)] - **Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking** Stanford, arXiv, 2024 [[Paper](https://arxiv.org/abs/2403.09629)] [[Code](https://github.com/ezelikman/quiet-star)] - **Chain-of-Thought Reasoning Without Prompting** Google, arXiv, 2024 [[Paper](https://arxiv.org/",
+              "version": null,
+              "rules": {}
+            },
+            "2402.10200": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "2403.09629)] [[Code](https://github.com/ezelikman/quiet-star)] - **Chain-of-Thought Reasoning Without Prompting** Google, arXiv, 2024 [[Paper](https://arxiv.org/abs/2402.10200)] - **Self-Contrast: Better Reflection Through Inconsistent Solving Perspectives** ZJU, ACL, 2024 [[Paper](https://arxiv.org/abs/2401.02009)] - **Train",
+              "version": null,
+              "rules": {}
+            },
+            "2401.02009": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "per](https://arxiv.org/abs/2402.10200)] - **Self-Contrast: Better Reflection Through Inconsistent Solving Perspectives** ZJU, ACL, 2024 [[Paper](https://arxiv.org/abs/2401.02009)] - **Training Language Models to Self-Correct via Reinforcement Learning** Google, arXiv, 2024 [[Paper](https://arxiv.org/abs/2409.12917)] - **LLMs ca",
+              "version": null,
+              "rules": {}
+            },
+            "2409.12917": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "Paper](https://arxiv.org/abs/2401.02009)] - **Training Language Models to Self-Correct via Reinforcement Learning** Google, arXiv, 2024 [[Paper](https://arxiv.org/abs/2409.12917)] - **LLMs cannot find reasoning errors, but can correct them given the error location** Cambridge, ACL, 2024 [[Paper](https://arxiv.org/abs/2311.08516)",
+              "version": null,
+              "rules": {}
+            },
+            "2311.08516": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "/arxiv.org/abs/2409.12917)] - **LLMs cannot find reasoning errors, but can correct them given the error location** Cambridge, ACL, 2024 [[Paper](https://arxiv.org/abs/2311.08516)] - **Forward-Backward Reasoning in Large Language Models for Mathematical Verification** SUSTech, ACL, 2024 [[Paper](https://arxiv.org/abs/2308.07758)]",
+              "version": null,
+              "rules": {}
+            },
+            "2308.07758": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "//arxiv.org/abs/2311.08516)] - **Forward-Backward Reasoning in Large Language Models for Mathematical Verification** SUSTech, ACL, 2024 [[Paper](https://arxiv.org/abs/2308.07758)] [[Code](https://github.com/ws-jiang/fobar-public)] - **LeanReasoner: Boosting Complex Logical Reasoning with Lean** JHU, NAACL, 2024 [[Paper](https:",
+              "version": null,
+              "rules": {}
+            },
+            "2312.13382": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "forum?id=1PL1NIMMrw)] - **DSPy Assertions: Computational Constraints for Self-Refining Language Model Pipelines** Stanford, arXiv, 2023 [[Paper](https://arxiv.org/abs/2312.13382)] [[Code](https://github.com/stanfordnlp/dspy)] - **Universal Self-Consistency for Large Language Model Generation** Google, arXiv, 2023 [[Paper](http",
+              "version": null,
+              "rules": {}
+            },
+            "2311.17311": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "[[Code](https://github.com/stanfordnlp/dspy)] - **Universal Self-Consistency for Large Language Model Generation** Google, arXiv, 2023 [[Paper](https://arxiv.org/abs/2311.17311)] - **Enhancing Large Language Models in Coding Through Multi-Perspective Self-Consistency** PKU, ACL, 2023 [[Paper](https://arxiv.org/abs/2309.17272)]",
+              "version": null,
+              "rules": {}
+            },
+            "2309.17272": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "://arxiv.org/abs/2311.17311)] - **Enhancing Large Language Models in Coding Through Multi-Perspective Self-Consistency** PKU, ACL, 2023 [[Paper](https://arxiv.org/abs/2309.17272)] [[Code](https://github.com/skpig/MPSC)] - **Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution** Google, arXiv, 2023 [[Paper](htt",
+              "version": null,
+              "rules": {}
+            },
+            "2309.16797": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "[[Code](https://github.com/skpig/MPSC)] - **Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution** Google, arXiv, 2023 [[Paper](https://arxiv.org/abs/2309.16797)] - **Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP** Stanford, arXiv, 2023 [[Paper](https://arxiv.org",
+              "version": null,
+              "rules": {}
+            },
+            "2212.14024": {
+              "section": "Reasoning Topologically",
+              "path": "README.md",
+              "context": "309.16797)] - **Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP** Stanford, arXiv, 2023 [[Paper](https://arxiv.org/abs/2212.14024)] [[Code](https://github.com/stanfordnlp/dspy)] - **Making Language Models Better Reasoners with Step-Aware Verifier** PKU, ACL, 2023 [[Paper](https:/",
+              "version": null,
+              "rules": {}
+            },
+            "2411.16579": {
+              "section": "Refining with Responses",
+              "path": "README.md",
+              "context": "fining with Responses - **Enhancing LLM Reasoning via Critique Models with Test-Time and Training-Time Supervision** Fudan, arXiv, 2024 [[Paper](https://arxiv.org/abs/2411.16579)] [[Code](https://github.com/WooooDyy/MathCritique)] - **SaySelf: Teaching LLMs to Express Confidence with Self-Reflective Rationales** Purdue, EMNLP, 2",
+              "version": null,
+              "rules": {}
+            },
+            "2405.20974": {
+              "section": "Refining with Responses",
+              "path": "README.md",
+              "context": "thub.com/WooooDyy/MathCritique)] - **SaySelf: Teaching LLMs to Express Confidence with Self-Reflective Rationales** Purdue, EMNLP, 2024 [[Paper](https://arxiv.org/abs/2405.20974)] [[Code](https://github.com/xu1868/SaySelf)] - **Small Language Models Need Strong Verifiers to Self-Correct Reasoning** UMich, ACL, 2024 [[Paper](ht",
+              "version": null,
+              "rules": {}
+            },
+            "2404.17140": {
+              "section": "Refining with Responses",
+              "path": "README.md",
+              "context": "[Code](https://github.com/xu1868/SaySelf)] - **Small Language Models Need Strong Verifiers to Self-Correct Reasoning** UMich, ACL, 2024 [[Paper](https://arxiv.org/pdf/2404.17140)] [[Code](https://github.com/yunx-z/SCORE)] - **Fine-Tuning with Divergent Chains of Thought Boosts Reasoning Through Self-Correction in Language Models**",
+              "version": null,
+              "rules": {}
+            },
+            "2407.03181": {
+              "section": "Refining with Responses",
+              "path": "README.md",
+              "context": "CORE)] - **Fine-Tuning with Divergent Chains of Thought Boosts Reasoning Through Self-Correction in Language Models** TUDa, arXiv, 2024 [[Paper](https://arxiv.org/abs/2407.03181)] [[Code](https://github.com/UKPLab/arxiv2024-divergent-cot)] - **Accessing GPT-4 level Mathematical Olympiad Solutions via Monte Carlo Tree Self-refine wit",
+              "version": null,
+              "rules": {}
+            },
+            "2406.07394": {
+              "section": "Refining with Responses",
+              "path": "README.md",
+              "context": "t-cot)] - **Accessing GPT-4 level Mathematical Olympiad Solutions via Monte Carlo Tree Self-refine with LLaMa-3 8B** Fudan, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.07394)] [[Code](https://github.com/trotsky1997/MathBlackBox)] - **Teaching Language Models to Self-Improve by Learning from Language Feedback** NEU, ACL, 2024",
+              "version": null,
+              "rules": {}
+            },
+            "2406.07168": {
+              "section": "Refining with Responses",
+              "path": "README.md",
+              "context": "/github.com/trotsky1997/MathBlackBox)] - **Teaching Language Models to Self-Improve by Learning from Language Feedback** NEU, ACL, 2024 [[Paper](https://arxiv.org/abs/2406.07168)] - **Large Language Models Can Self-Improve At Web Agent Tasks** UPenn, arXiv, 2024 [[Paper](https://arxiv.org/abs/2405.20309)] - **Toward Self-Improv",
+              "version": null,
+              "rules": {}
+            },
+            "2405.20309": {
+              "section": "Refining with Responses",
+              "path": "README.md",
+              "context": ", 2024 [[Paper](https://arxiv.org/abs/2406.07168)] - **Large Language Models Can Self-Improve At Web Agent Tasks** UPenn, arXiv, 2024 [[Paper](https://arxiv.org/abs/2405.20309)] - **Toward Self-Improvement of LLMs via Imagination, Searching, and Criticizing** Tencent, arXiv, 2024 [[Paper](https://arxiv.org/abs/2404.12253)] -",
+              "version": null,
+              "rules": {}
+            },
+            "2404.12253": {
+              "section": "Refining with Responses",
+              "path": "README.md",
+              "context": "tps://arxiv.org/abs/2405.20309)] - **Toward Self-Improvement of LLMs via Imagination, Searching, and Criticizing** Tencent, arXiv, 2024 [[Paper](https://arxiv.org/abs/2404.12253)] - **Can LLMs Learn from Previous Mistakes? Investigating LLMs’ Errors to Boost for Reasoning** UCSD, ACL, 2024 [[Paper](https://arxiv.org/abs/2403.200",
+              "version": null,
+              "rules": {}
+            },
+            "2403.20046": {
+              "section": "Refining with Responses",
+              "path": "README.md",
+              "context": "xiv.org/abs/2404.12253)] - **Can LLMs Learn from Previous Mistakes? Investigating LLMs’ Errors to Boost for Reasoning** UCSD, ACL, 2024 [[Paper](https://arxiv.org/abs/2403.20046)] [[Code](https://github.com/YookiTong/Learn-from-Mistakes-CotErrorSet)] - **Fine-Grained Self-Endorsement Improves Factuality and Reasoning** XMU, ACL,",
+              "version": null,
+              "rules": {}
+            },
+            "2402.15631": {
+              "section": "Refining with Responses",
+              "path": "README.md",
+              "context": "ub.com/YookiTong/Learn-from-Mistakes-CotErrorSet)] - **Fine-Grained Self-Endorsement Improves Factuality and Reasoning** XMU, ACL, 2024 [[Paper](https://arxiv.org/abs/2402.15631)] - **Mirror: A Multiple-perspective Self-Reflection Method for Knowledge-rich Reasoning** KCL, ACL, 2024 [[Paper](https://arxiv.org/abs/2402.14963)]",
+              "version": null,
+              "rules": {}
+            },
+            "2402.14963": {
+              "section": "Refining with Responses",
+              "path": "README.md",
+              "context": "ps://arxiv.org/abs/2402.15631)] - **Mirror: A Multiple-perspective Self-Reflection Method for Knowledge-rich Reasoning** KCL, ACL, 2024 [[Paper](https://arxiv.org/abs/2402.14963)] [[Code](https://github.com/hanqi-qi/Mirror)] - **Self-Alignment for Factuality: Mitigating Hallucinations in LLMs via Self-Evaluation** CUHK, ACL, 202",
+              "version": null,
+              "rules": {}
+            },
+            "2402.09267": {
+              "section": "Refining with Responses",
+              "path": "README.md",
+              "context": "github.com/hanqi-qi/Mirror)] - **Self-Alignment for Factuality: Mitigating Hallucinations in LLMs via Self-Evaluation** CUHK, ACL, 2024 [[Paper](https://arxiv.org/abs/2402.09267)] [[Code](https://github.com/zhangxy-2019/Self-Alignment-for-Factuality)] - **Self-Rewarding Language Models** Meta, arXiv, 2024 [[Paper](https://arxi",
+              "version": null,
+              "rules": {}
+            },
+            "2401.10020": {
+              "section": "Refining with Responses",
+              "path": "README.md",
+              "context": "9267)] [[Code](https://github.com/zhangxy-2019/Self-Alignment-for-Factuality)] - **Self-Rewarding Language Models** Meta, arXiv, 2024 [[Paper](https://arxiv.org/abs/2401.10020)] - **Learning From Mistakes Makes LLM Better Reasoner** Microsoft, arXiv, 2024 [[Paper](https://arxiv.org/abs/2310.20689)] [[Code](https://github.com",
+              "version": null,
+              "rules": {}
+            },
+            "2310.20689": {
+              "section": "Refining with Responses",
+              "path": "README.md",
+              "context": "arXiv, 2024 [[Paper](https://arxiv.org/abs/2401.10020)] - **Learning From Mistakes Makes LLM Better Reasoner** Microsoft, arXiv, 2024 [[Paper](https://arxiv.org/abs/2310.20689)] [[Code](https://github.com/microsoft/LEMA)] - **Principle-Driven Self-Alignment of Language Models from Scratch with Minimal Human Supervision** CMU,",
+              "version": null,
+              "rules": {}
+            },
+            "2605.16757": {
+              "section": "Multi-Agent Collaboration",
+              "path": "README.md",
+              "context": "## Multi-Agent Collaboration - **NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning** UGA, STAI-X, 2026 [[Paper](https://arxiv.org/abs/2605.16757)] [[Code](https://github.com/haoranlustat/NeuroMAS)] - **The Consensus Game: Language Model Generation via Equilibrium Search** MIT, ICLR, 2024 [[Pape",
+              "version": null,
+              "rules": {}
+            },
+            "2406.07155": {
+              "section": "Multi-Agent Collaboration",
+              "path": "README.md",
+              "context": "ithub.com/composable-models/llm_multiagent_debate)] - **Scaling Large-Language-Model-based Multi-Agent Collaboration** THU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.07155)] [[Code](https://github.com/OpenBMB/ChatDev)] - **AutoAct: Automatic Agent Learning from Scratch for QA via Self-Planning** ZJU, ACL, 2024 [[Paper](h",
+              "version": null,
+              "rules": {}
+            },
+            "2401.05268": {
+              "section": "Multi-Agent Collaboration",
+              "path": "README.md",
+              "context": "Code](https://github.com/OpenBMB/ChatDev)] - **AutoAct: Automatic Agent Learning from Scratch for QA via Self-Planning** ZJU, ACL, 2024 [[Paper](https://arxiv.org/abs/2401.05268)] [[Code](https://github.com/zjunlp/AutoAct)] - **ReConcile: Round-Table Conference Improves Reasoning via Consensus among Diverse LLMs** UNC, ACL, 2024",
+              "version": null,
+              "rules": {}
+            },
+            "2309.13007": {
+              "section": "Multi-Agent Collaboration",
+              "path": "README.md",
+              "context": "/github.com/zjunlp/AutoAct)] - **ReConcile: Round-Table Conference Improves Reasoning via Consensus among Diverse LLMs** UNC, ACL, 2024 [[Paper](https://arxiv.org/abs/2309.13007)] [[Code](https://github.com/dinobby/ReConcile)] - **REFINER: Reasoning Feedback on Intermediate Representations** EPFL, EACL, 2024 [[Paper](https://a",
+              "version": null,
+              "rules": {}
+            },
+            "2308.11914": {
+              "section": "Multi-Agent Collaboration",
+              "path": "README.md",
+              "context": "*Towards CausalGPT: A Multi-Agent Approach for Faithful Knowledge Reasoning via Promoting Causal Consistency in LLMs** SYSU, arXiv, 2023 [[Paper](https://arxiv.org/abs/2308.11914)] ### Section VI: Hallucination Alleviation Improving factual accuracy in open-ended generation and reducing hallucinations through Self-Feedback strategies.",
+              "version": null,
+              "rules": {}
+            },
+            "2407.09417": {
+              "section": "Mitigating Hallucination while Generating",
+              "path": "README.md",
+              "context": "[[Code](https://github.com/eth-sri/ChatProtect)] - **Mitigating Entity-Level Hallucination in Large Language Models** THU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2407.09417)] [[Code](https://github.com/oneal2000/EntityHallucination)] - **Know the Unknown: An Uncertainty-Sensitive Method for LLM Instruction Tuning** HKUST, a",
+              "version": null,
+              "rules": {}
+            },
+            "2406.10099": {
+              "section": "Mitigating Hallucination while Generating",
+              "path": "README.md",
+              "context": "m/oneal2000/EntityHallucination)] - **Know the Unknown: An Uncertainty-Sensitive Method for LLM Instruction Tuning** HKUST, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.10099)] [[Code](https://github.com/JiaqiLi404/TrustworthyRAG)] - **Fine-grained Hallucination Detection and Editing for Language Models** UoW, arXiv, 2024 [",
+              "version": null,
+              "rules": {}
+            },
+            "2401.06855": {
+              "section": "Mitigating Hallucination while Generating",
+              "path": "README.md",
+              "context": "ps://github.com/JiaqiLi404/TrustworthyRAG)] - **Fine-grained Hallucination Detection and Editing for Language Models** UoW, arXiv, 2024 [[Paper](https://arxiv.org/abs/2401.06855)] [[Code](https://github.com/abhika-m/FAVA)] - **EVER: Mitigating Hallucination in Large Language Models through Real-Time Verification and Rectification**",
+              "version": null,
+              "rules": {}
+            },
+            "2311.09114": {
+              "section": "Mitigating Hallucination while Generating",
+              "path": "README.md",
+              "context": "/FAVA)] - **EVER: Mitigating Hallucination in Large Language Models through Real-Time Verification and Rectification** UNC, arXiv, 2023 [[Paper](https://arxiv.org/abs/2311.09114)] - **Chain-of-Verification Reduces Hallucination in Large Language Models** Meta, arXiv, 2023 [[Paper](https://arxiv.org/abs/2309.11495)] - **PURR: Ef",
+              "version": null,
+              "rules": {}
+            },
+            "2309.11495": {
+              "section": "Mitigating Hallucination while Generating",
+              "path": "README.md",
+              "context": "[Paper](https://arxiv.org/abs/2311.09114)] - **Chain-of-Verification Reduces Hallucination in Large Language Models** Meta, arXiv, 2023 [[Paper](https://arxiv.org/abs/2309.11495)] - **PURR: Efficiently Editing Language Model Hallucinations by Denoising Language Model Corruptions** UCI, arXiv, 2023 [[Paper](https://arxiv.org/abs/",
+              "version": null,
+              "rules": {}
+            },
+            "2305.14908": {
+              "section": "Mitigating Hallucination while Generating",
+              "path": "README.md",
+              "context": "abs/2309.11495)] - **PURR: Efficiently Editing Language Model Hallucinations by Denoising Language Model Corruptions** UCI, arXiv, 2023 [[Paper](https://arxiv.org/abs/2305.14908)] - **RARR: Researching and Revising What Language Models Say, Using Language Models** CMU, ACL, 2023 [[Paper](https://aclanthology.org/2023.acl-long.91",
+              "version": null,
+              "rules": {}
+            },
+            "2412.02790": {
+              "section": "Refining the Response Iteratively",
+              "path": "README.md",
+              "context": "he Response Iteratively - **An Evolutionary Large Language Model for Hallucination Mitigation** Salah Boubnider University, arXiv, 2024 [[Paper](https://arxiv.org/abs/2412.02790)] - **From Code to Correctness: Closing the Last Mile of Code Generation with Hierarchical Debugging** SJTU, arXiv, 2024 [[Paper](https://arxiv.org/pdf/",
+              "version": null,
+              "rules": {}
+            },
+            "2410.01215": {
+              "section": "Refining the Response Iteratively",
+              "path": "README.md",
+              "context": "abs/2412.02790)] - **From Code to Correctness: Closing the Last Mile of Code Generation with Hierarchical Debugging** SJTU, arXiv, 2024 [[Paper](https://arxiv.org/pdf/2410.01215)] [[Code](https://github.com/YerbaPage/MGDebugger)] - **Teaching Large Language Models to Self-Debug** Google, ICLR, 2024 [[Paper](https://openreview.",
+              "version": null,
+              "rules": {}
+            },
+            "2405.13022": {
+              "section": "Refining the Response Iteratively",
+              "path": "README.md",
+              "context": "ps://openreview.net/forum?id=KuPixIqPiq)] - **LLMs can learn self-restraint through iterative self-reflection** ServiceNow, arXiv, 2024 [[Paper](https://arxiv.org/abs/2405.13022)] - **Reflexion: Language Agents with Verbal Reinforcement Learning** Northeastern, NeuIPS, 2023 [[Paper](https://proceedings.neurips.cc/paper_files/pap",
+              "version": null,
+              "rules": {}
+            },
+            "2407.10153": {
+              "section": "Activating Truthfulness",
+              "path": "README.md",
+              "context": "iew/30087)] [[Code](https://github.com/jongjyh/TrFr)] - **Look Within, Why LLMs Hallucinate: A Causal Perspective** NUDT, arXiv, 2024 [[Paper](https://arxiv.org/abs/2407.10153)] - **Retrieval Head Mechanistically Explains Long-Context Factuality** PKU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2404.15574)] [[Code](https://g",
+              "version": null,
+              "rules": {}
+            },
+            "2404.15574": {
+              "section": "Activating Truthfulness",
+              "path": "README.md",
+              "context": "24 [[Paper](https://arxiv.org/abs/2407.10153)] - **Retrieval Head Mechanistically Explains Long-Context Factuality** PKU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2404.15574)] [[Code](https://github.com/nightdessert/Retrieval_Head)] - **TruthX: Alleviating Hallucinations by Editing Large Language Models in Truthful Space** I",
+              "version": null,
+              "rules": {}
+            },
+            "2402.17811": {
+              "section": "Activating Truthfulness",
+              "path": "README.md",
+              "context": "ightdessert/Retrieval_Head)] - **TruthX: Alleviating Hallucinations by Editing Large Language Models in Truthful Space** ICT, ACL, 2024 [[Paper](https://arxiv.org/abs/2402.17811)] [[Code](https://github.com/ictnlp/TruthX)] - **Inference-Time Intervention: Eliciting Truthful Answers from a Language Model** Harvard, NeuIPS, 2023",
+              "version": null,
+              "rules": {}
+            },
+            "2311.08401": {
+              "section": "Activating Truthfulness",
+              "path": "README.md",
+              "context": "LuYpn83y)] [[Code](https://github.com/likenneth/honest_llama)] - **Fine-tuning Language Models for Factuality** Stanford, arXiv, 2023 [[Paper](https://arxiv.org/abs/2311.08401)] #### Decoding Truthfully - **Critical Tokens Matter: Token-Level Contrastive Estimation Enhances LLM's Reasoning Capability** THU, arXiv, 2024 [[Pape",
+              "version": null,
+              "rules": {}
+            },
+            "2411.19943": {
+              "section": "Decoding Truthfully",
+              "path": "README.md",
+              "context": "coding Truthfully - **Critical Tokens Matter: Token-Level Contrastive Estimation Enhances LLM's Reasoning Capability** THU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2411.19943)] - **Diver: Large Language Model Decoding with Span-Level Mutual Information Verification** IA, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.02120)]",
+              "version": null,
+              "rules": {}
+            },
+            "2406.02120": {
+              "section": "Decoding Truthfully",
+              "path": "README.md",
+              "context": "//arxiv.org/abs/2411.19943)] - **Diver: Large Language Model Decoding with Span-Level Mutual Information Verification** IA, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.02120)] - **SED: Self-Evaluation Decoding Enhances Large Language Models for Better Generation** FDU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2405.16552)]",
+              "version": null,
+              "rules": {}
+            },
+            "2405.16552": {
+              "section": "Decoding Truthfully",
+              "path": "README.md",
+              "context": "://arxiv.org/abs/2406.02120)] - **SED: Self-Evaluation Decoding Enhances Large Language Models for Better Generation** FDU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2405.16552)] - **Enhancing Contextual Understanding in Large Language Models through Contrastive Decoding** Edin, arXiv, 2024 [[Paper](https://arxiv.org/abs/2405.0",
+              "version": null,
+              "rules": {}
+            },
+            "2405.02750": {
+              "section": "Decoding Truthfully",
+              "path": "README.md",
+              "context": "v.org/abs/2405.16552)] - **Enhancing Contextual Understanding in Large Language Models through Contrastive Decoding** Edin, arXiv, 2024 [[Paper](https://arxiv.org/abs/2405.02750)] [[Code](https://github.com/amazon-science/ContextualUnderstanding-ContrastiveDecoding)] - **DoLa: Decoding by Contrasting Layers Improves Factuality in La",
+              "version": null,
+              "rules": {}
+            },
+            "2309.03883": {
+              "section": "Decoding Truthfully",
+              "path": "README.md",
+              "context": "rstanding-ContrastiveDecoding)] - **DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models** MIT, ICLR, 2024 [[Paper](https://arxiv.org/abs/2309.03883)] [[Code](https://github.com/voidism/DoLa)] - **Trusting Your Evidence: Hallucinate Less with Context-aware Decoding** UoW, arXiv, 2023 [[Paper](https",
+              "version": null,
+              "rules": {}
+            },
+            "2305.14739": {
+              "section": "Decoding Truthfully",
+              "path": "README.md",
+              "context": "[[Code](https://github.com/voidism/DoLa)] - **Trusting Your Evidence: Hallucinate Less with Context-aware Decoding** UoW, arXiv, 2023 [[Paper](https://arxiv.org/abs/2305.14739)] - **Contrastive Decoding: Open-ended Text Generation as Optimization** Stanford, ACL, 2023 [[Paper](https://aclanthology.org/2023.acl-long.687/)] [[",
+              "version": null,
+              "rules": {}
+            },
+            "2410.08964": {
+              "section": "Preference Learning",
+              "path": "README.md",
+              "context": "dback strategies. #### Preference Learning - **Language Imbalance Driven Rewarding for Multilingual Self-improving** UCAS, arXiv, 2024 [[Paper](https://arxiv.org/abs/2410.08964)] [[Code](https://github.com/ZNLP/Language-Imbalance-Driven-Rewarding)] - **Aligning Large Language Models via Self-Steering Optimization** ISCAS, arXiv",
+              "version": null,
+              "rules": {}
+            },
+            "2410.17131": {
+              "section": "Preference Learning",
+              "path": "README.md",
+              "context": "b.com/ZNLP/Language-Imbalance-Driven-Rewarding)] - **Aligning Large Language Models via Self-Steering Optimization** ISCAS, arXiv, 2024 [[Paper](https://arxiv.org/abs/2410.17131)] [[Code](https://github.com/icip-cas/SSO)] - **Meta-Rewarding Language Models: Self-Improving Alignment with LLM-as-a-Meta-Judge** Meta FAIR, arXiv, 20",
+              "version": null,
+              "rules": {}
+            },
+            "2407.19594": {
+              "section": "Preference Learning",
+              "path": "README.md",
+              "context": "ithub.com/icip-cas/SSO)] - **Meta-Rewarding Language Models: Self-Improving Alignment with LLM-as-a-Meta-Judge** Meta FAIR, arXiv, 2024 [[Paper](https://arxiv.org/abs/2407.19594)] - **Aligning Large Language Models from Self-Reference AI Feedback with one General Principle** FDU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.1",
+              "version": null,
+              "rules": {}
+            },
+            "2406.11190": {
+              "section": "Preference Learning",
+              "path": "README.md",
+              "context": "v.org/abs/2407.19594)] - **Aligning Large Language Models from Self-Reference AI Feedback with one General Principle** FDU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.11190)] [[Code](https://github.com/rbao2018/self_ref_feedback)] - **Aligning Large Language Models with Self-generated Preference Data** KAIST, arXiv, 2024",
+              "version": null,
+              "rules": {}
+            },
+            "2406.04412": {
+              "section": "Preference Learning",
+              "path": "README.md",
+              "context": "s://github.com/rbao2018/self_ref_feedback)] - **Aligning Large Language Models with Self-generated Preference Data** KAIST, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.04412)] - **Self-Alignment of Large Language Models via Monopolylogue-based Social Scene Simulation** SJTU, PMLR, 2024 [[Paper](https://proceedings.mlr.press/",
+              "version": null,
+              "rules": {}
+            },
+            "2406.01660": {
+              "section": "Preference Learning",
+              "path": "README.md",
+              "context": "ang24a.html)] [[Code](https://github.com/ShuoTang123/MATRIX)] - **Self-Improving Robust Preference Optimization** Cohere, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.01660)] - **Self-Play Fine-Tuning Converts Weak Language Models to Strong Language Models** UCLA, PMLR, 2024 [[Paper](https://proceedings.mlr.press/v235/chen2",
+              "version": null,
+              "rules": {}
+            },
+            "2405.00675": {
+              "section": "Preference Learning",
+              "path": "README.md",
+              "context": "tml)] [[Code](https://github.com/uclaml/SPIN)] - **Self-Play Preference Optimization for Language Model Alignment** UCLA, arXiv, 2024 [[Paper](https://arxiv.org/abs/2405.00675)] [[Code](https://github.com/uclaml/SPPO)] - **ChatGLM-Math: Improving Math Problem-Solving in Large Language Models with a Self-Critique Pipeline** Zhi",
+              "version": null,
+              "rules": {}
+            },
+            "2404.02893": {
+              "section": "Preference Learning",
+              "path": "README.md",
+              "context": "aml/SPPO)] - **ChatGLM-Math: Improving Math Problem-Solving in Large Language Models with a Self-Critique Pipeline** Zhipu, arXiv, 2024 [[Paper](https://arxiv.org/abs/2404.02893)] [[Code](https://github.com/THUDM/ChatGLM-Math)] - **SALMON: Self-Alignment with Instructable Reward Models** IBM, ICLR, 2024 [[Paper](https://arxiv.",
+              "version": null,
+              "rules": {}
+            },
+            "2310.05910": {
+              "section": "Preference Learning",
+              "path": "README.md",
+              "context": ".02893)] [[Code](https://github.com/THUDM/ChatGLM-Math)] - **SALMON: Self-Alignment with Instructable Reward Models** IBM, ICLR, 2024 [[Paper](https://arxiv.org/abs/2310.05910)] [[Code](https://github.com/IBM/SALMON)] - **Self-Specialization: Uncovering Latent Expertise within Large Language Models** GT, ACL, 2024 [[Paper](h",
+              "version": null,
+              "rules": {}
+            },
+            "2310.12773": {
+              "section": "Preference Learning",
+              "path": "README.md",
+              "context": "Code](https://sites.google.com/view/pku-beavertails)] - **Safe RLHF: Safe Reinforcement Learning from Human Feedback** PKU, arXiv, 2023 [[Paper](https://arxiv.org/pdf/2310.12773)] [[Code](https://github.com/PKU-Alignment/safe-rlhf)] - **Aligning Large Language Models through Synthetic Feedback** NAVER, arXiv, 2023 [[Paper](htt",
+              "version": null,
+              "rules": {}
+            },
+            "2305.13735": {
+              "section": "Preference Learning",
+              "path": "README.md",
+              "context": "[[Code](https://github.com/PKU-Alignment/safe-rlhf)] - **Aligning Large Language Models through Synthetic Feedback** NAVER, arXiv, 2023 [[Paper](https://arxiv.org/abs/2305.13735)] [[Code](https://github.com/naver-ai/almost)] - **OpenAssistant Conversations -- Democratizing Large Language Model Alignment** Unaffiliated, arXiv, 20",
+              "version": null,
+              "rules": {}
+            },
+            "2304.07327": {
+              "section": "Preference Learning",
+              "path": "README.md",
+              "context": "ithub.com/naver-ai/almost)] - **OpenAssistant Conversations -- Democratizing Large Language Model Alignment** Unaffiliated, arXiv, 2023 [[Paper](https://arxiv.org/abs/2304.07327)] [[Code](https://github.com/LAION-AI/Open-Assistant)] - **The Capacity for Moral Self-Correction in Large Language Models** Anthropic, arXiv, 2023 [[",
+              "version": null,
+              "rules": {}
+            },
+            "2302.07459": {
+              "section": "Preference Learning",
+              "path": "README.md",
+              "context": "tps://github.com/LAION-AI/Open-Assistant)] - **The Capacity for Moral Self-Correction in Large Language Models** Anthropic, arXiv, 2023 [[Paper](https://arxiv.org/abs/2302.07459)] - **Constitutional AI: Harmlessness from AI Feedback** Anthropic, arXiv, 2022 [[Paper](https://arxiv.org/abs/2212.08073)] [[Code](https://github.com",
+              "version": null,
+              "rules": {}
+            },
+            "2212.08073": {
+              "section": "Preference Learning",
+              "path": "README.md",
+              "context": "arXiv, 2023 [[Paper](https://arxiv.org/abs/2302.07459)] - **Constitutional AI: Harmlessness from AI Feedback** Anthropic, arXiv, 2022 [[Paper](https://arxiv.org/abs/2212.08073)] [[Code](https://github.com/anthropics/ConstitutionalHarmlessnessPaper)] - **Training a Helpful and Harmless Assistant with Reinforcement Learning from Hum",
+              "version": null,
+              "rules": {}
+            },
+            "2204.05862": {
+              "section": "Preference Learning",
+              "path": "README.md",
+              "context": "mlessnessPaper)] - **Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback** Anthropic, arXiv, 2022 [[Paper](https://arxiv.org/abs/2204.05862)] [[Code](https://github.com/anthropics/hh-rlhf)] #### Knowledge Distillation - **Beyond Imitation: Leveraging Fine-grained Quality Signals for Alignment**",
+              "version": null,
+              "rules": {}
+            },
+            "2405.00402": {
+              "section": "Knowledge Distillation",
+              "path": "README.md",
+              "context": "/openreview.net/forum?id=3zKtaqxLhW)] - **Self-Refine Instruction-Tuning for Aligning Reasoning in Language Models** Idiap, arXiv, 2024 [[Paper](https://arxiv.org/abs/2405.00402)] - **Personalized Distillation: Empowering Open-Sourced LLMs with Adaptive Learning for Code Generation** NTU, EMNLP, 2023 [[Paper](https://openreview.",
+              "version": null,
+              "rules": {}
+            },
+            "2308.08998": {
+              "section": "Knowledge Distillation",
+              "path": "README.md",
+              "context": "og, 2023 [[Paper](https://lklab.kaist.ac.kr/SelFee/)] - **Reinforced Self-Training (ReST) for Language Modeling** Google, arXiv, 2023 [[Paper](https://arxiv.org/abs/2308.08998)] - **Impossible Distillation: from Low-Quality Model to High-Quality Dataset & Model for Summarization and Paraphrasing** Washington, arXiv, 2023 [[Pap",
+              "version": null,
+              "rules": {}
+            },
+            "2305.16635": {
+              "section": "Knowledge Distillation",
+              "path": "README.md",
+              "context": "ssible Distillation: from Low-Quality Model to High-Quality Dataset & Model for Summarization and Paraphrasing** Washington, arXiv, 2023 [[Paper](https://arxiv.org/abs/2305.16635)] - **Self-Knowledge Distillation with Progressive Refinement of Targets** LG, ICCV, 2021 [[Paper](https://openaccess.thecvf.com/content/ICCV2021/html/K",
+              "version": null,
+              "rules": {}
+            },
+            "2406.06326": {
+              "section": "Continuous Learning",
+              "path": "README.md",
+              "context": "## Continuous Learning - **Self-Tuning: Instructing LLMs to Effectively Acquire New Knowledge through Self-Teaching** CUHK, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.06326)] - **Self-Evolving GPT: A Lifelong Autonomous Experiential Learner** HIT, ACL, 2024 [[Paper](https://aclanthology.org/2024.acl-long.346/)] [[Code](ht",
+              "version": null,
+              "rules": {}
+            },
+            "2408.02666": {
+              "section": "Data Synthesis",
+              "path": "README.md",
+              "context": "24.acl-long.346/)] [[Code](https://github.com/ArrogantL/se_gpt)] #### Data Synthesis - **Self-Taught Evaluators** Meta, arXiv, 2024 [[Paper](https://arxiv.org/abs/2408.02666)] - **Self-Instruct: Aligning Language Models with Self-Generated Instructions** Washington, ACL, 2023 [[Paper](https://aclanthology.org/2023.acl-long.7",
+              "version": null,
+              "rules": {}
+            },
+            "2010.02194": {
+              "section": "Data Synthesis",
+              "path": "README.md",
+              "context": "/github.com/yizhongw/self-instruct)] - **Self-training Improves Pre-training for Natural Language Understanding** Facebook, arXiv, 2020 [[Paper](https://arxiv.org/abs/2010.02194)] #### Consistency Optimization - **Improving the Robustness of Large Language Models via Consistency Alignment** SDU, LREC-COLING, 2024 [[Paper](https",
+              "version": null,
+              "rules": {}
+            },
+            "2403.05632": {
+              "section": "Decision Making",
+              "path": "README.md",
+              "context": "782/)] #### Decision Making - **Can Large Language Models Play Games? A Case Study of A Self-Play Approach** Northwestern, arXiv, 2024 [[Paper](https://arxiv.org/abs/2403.05632)] #### Event Argument Extraction - **ULTRA: Unleash LLMs' Potential for Event Argument Extraction through Hierarchical Modeling and Pair-wise Refinement**",
+              "version": null,
+              "rules": {}
+            },
+            "2305.10142": {
+              "section": "Negotiation Optimization",
+              "path": "README.md",
+              "context": "ation Optimization - **Improving Language Model Negotiation with Self-Play and In-Context Learning from AI Feedback** Edin, arXiv, 2023 [[Paper](https://arxiv.org/abs/2305.10142)] [[Code](https://github.com/FranxYao/GPT-Bargaining)] #### Retrieval Augmented Generation - **Improving Retrieval Augmented Language Model with Self-Reaso",
+              "version": null,
+              "rules": {}
+            },
+            "2407.19813": {
+              "section": "Retrieval Augmented Generation",
+              "path": "README.md",
+              "context": "aining)] #### Retrieval Augmented Generation - **Improving Retrieval Augmented Language Model with Self-Reasoning** Baidu, arXiv, 2024 [[Paper](https://arxiv.org/abs/2407.19813)] #### Text Classification - **Text Classification Using Label Names Only: A Language Model Self-Training Approach** Illinois, EMNLP, 2020 [[Paper](htt",
+              "version": null,
+              "rules": {}
+            },
+            "2410.15440": {
+              "section": "Consistency Evaluation",
+              "path": "README.md",
+              "context": "ncy Evaluation - **Evaluating Consistencies in LLM responses through a Semantic Clustering of Question Answering** Dongguk, IJCAI, 2024 [[Paper](https://arxiv.org/abs/2410.15440)] - **Can Large Language Models Always Solve Easy Problems if They Can Solve Harder Ones?** PKU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.12809)]",
+              "version": null,
+              "rules": {}
+            },
+            "2406.12809": {
+              "section": "Consistency Evaluation",
+              "path": "README.md",
+              "context": "//arxiv.org/abs/2410.15440)] - **Can Large Language Models Always Solve Easy Problems if They Can Solve Harder Ones?** PKU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.12809)] [[Code](https://github.com/QwenLM/ConsisEval)] - **Cross-Lingual Consistency of Factual Knowledge in Multilingual Language Models** RUG, EMNLP, 2023",
+              "version": null,
+              "rules": {}
+            },
+            "2406.06140": {
+              "section": "Self-Knowledge Evaluation",
+              "path": "README.md",
+              "context": "### Self-Knowledge Evaluation - **Can I understand what I create? Self-Knowledge Evaluation of Large Language Models** THU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.06140)] - **Can AI Assistants Know What They Don't Know?** Fudan, arXiv, 2024 [[Paper](https://arxiv.org/abs/2401.13275)] [[Code](https://github.com/OpenMOS",
+              "version": null,
+              "rules": {}
+            },
+            "2401.13275": {
+              "section": "Self-Knowledge Evaluation",
+              "path": "README.md",
+              "context": "THU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.06140)] - **Can AI Assistants Know What They Don't Know?** Fudan, arXiv, 2024 [[Paper](https://arxiv.org/abs/2401.13275)] [[Code](https://github.com/OpenMOSS/Say-I-Dont-Know)] - **Do Large Language Models Know What They Don’t Know?** Fudan, ACL, 2023 [[Paper](https://ac",
+              "version": null,
+              "rules": {}
+            },
+            "2406.12784": {
+              "section": "Uncertainty Evaluation",
+              "path": "README.md",
+              "context": "certainty Evaluation - **UBENCH: Benchmarking Uncertainty in Large Language Models with Multiple Choice Questions** Nankai, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.12784)] [[Code](https://github.com/Cyno2232/UBENCH)] - **Benchmarking LLMs via Uncertainty Quantification** Tencent, arXiv, 2024 [[Paper](https://arxiv.org/",
+              "version": null,
+              "rules": {}
+            },
+            "2401.12794": {
+              "section": "Uncertainty Evaluation",
+              "path": "README.md",
+              "context": "2406.12784)] [[Code](https://github.com/Cyno2232/UBENCH)] - **Benchmarking LLMs via Uncertainty Quantification** Tencent, arXiv, 2024 [[Paper](https://arxiv.org/abs/2401.12794)] [[Code](https://github.com/smartyfh/LLM-Uncertainty-Bench)] #### Feedback Ability Evaluation - **CriticBench: Benchmarking LLMs for Critique-Correct Reas",
+              "version": null,
+              "rules": {}
+            },
+            "2402.14809": {
+              "section": "Feedback Ability Evaluation",
+              "path": "README.md",
+              "context": "ncertainty-Bench)] #### Feedback Ability Evaluation - **CriticBench: Benchmarking LLMs for Critique-Correct Reasoning** THU, ACL, 2024 [[Paper](https://arxiv.org/abs/2402.14809)] [[Code](https://github.com/CriticBench/CriticBench)] #### Reflection Ability Evaluation - **Reflection-Bench: probing AI intelligence with reflection**",
+              "version": null,
+              "rules": {}
+            },
+            "2406.03194": {
+              "section": "Reflection Ability Evaluation",
+              "path": "README.md",
+              "context": "ch/CriticBench)] #### Reflection Ability Evaluation - **Reflection-Bench: probing AI intelligence with reflection** SHLab, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.03194)] [[Code](https://github.com/YabYum/ReflectionBench)] ### Theoretical Perspectives Some theoretical research on Internal Consistency and Self-Feedback stra",
+              "version": null,
+              "rules": {}
+            },
+            "2412.01113": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "Feedback strategies. - **Think-to-Talk or Talk-to-Think? When LLMs Come Up with an Answer in Multi-Step Reasoning** Tohoku, arXiv, 2024 [[Paper](https://arxiv.org/abs/2412.01113)] - **AI models collapse when trained on recursively generated data** Oxford, Nature, 2024 [[Paper](https://www.nature.com/articles/s41586-024-07566-y)]",
+              "version": null,
+              "rules": {}
+            },
+            "2410.02707": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "/forum?id=IkmD3fKBPQ)] - **LLMs Know More Than They Show: On the Intrinsic Representation of LLM Hallucinations** Technion, arXiv, 2024 [[Paper](https://arxiv.org/pdf/2410.02707)] [[Code](https://github.com/technion-cs-nlp/LLMsKnow)] - **When Can Transformers Count to n?** NYU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2407.1",
+              "version": null,
+              "rules": {}
+            },
+            "2407.15160": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "v.org/pdf/2410.02707)] [[Code](https://github.com/technion-cs-nlp/LLMsKnow)] - **When Can Transformers Count to n?** NYU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2407.15160)] - **Large Language Models as Reliable Knowledge Bases?** UoE, arXiv, 2024 [[Paper](https://arxiv.org/abs/2407.13578)] - **States Hidden in Hidden Sta",
+              "version": null,
+              "rules": {}
+            },
+            "2407.13578": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "YU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2407.15160)] - **Large Language Models as Reliable Knowledge Bases?** UoE, arXiv, 2024 [[Paper](https://arxiv.org/abs/2407.13578)] - **States Hidden in Hidden States: LLMs Emerge Discrete State Representations Implicitly** THU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2407.11421",
+              "version": null,
+              "rules": {}
+            },
+            "2407.11421": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "arxiv.org/abs/2407.13578)] - **States Hidden in Hidden States: LLMs Emerge Discrete State Representations Implicitly** THU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2407.11421v1)] - **Large Language Models have Intrinsic Self-Correction Ability** UB, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.15673)] - **What Did I Do Wron",
+              "version": "v1",
+              "rules": {}
+            },
+            "2406.15673": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "2024 [[Paper](https://arxiv.org/abs/2407.11421v1)] - **Large Language Models have Intrinsic Self-Correction Ability** UB, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.15673)] - **What Did I Do Wrong? Quantifying LLMs' Sensitivity and Consistency to Prompt Engineering** NECLab, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406",
+              "version": null,
+              "rules": {}
+            },
+            "2406.12334": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "org/abs/2406.15673)] - **What Did I Do Wrong? Quantifying LLMs' Sensitivity and Consistency to Prompt Engineering** NECLab, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.12334v1)] [[Code](https://github.com/nec-research/sensitivity-consistency-LLM)] - **Large Language Models Must Be Taught to Know What They Don't Know** NYU, arX",
+              "version": "v1",
+              "rules": {}
+            },
+            "2406.08391": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "com/nec-research/sensitivity-consistency-LLM)] - **Large Language Models Must Be Taught to Know What They Don't Know** NYU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.08391)] [[Code](https://github.com/activatedgeek/calibration-tuning)] - **Are LLMs classical or nonmonotonic reasoners? Lessons from generics** UvA, ACL, 2024",
+              "version": null,
+              "rules": {}
+            },
+            "2406.06590": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "/github.com/activatedgeek/calibration-tuning)] - **Are LLMs classical or nonmonotonic reasoners? Lessons from generics** UvA, ACL, 2024 [[Paper](https://arxiv.org/abs/2406.06590)] [[Code](https://github.com/aleidinger/nonmonotonic_reasoning_generics)] - **On the Intrinsic Self-Correction Capability of LLMs: Uncertainty and Latent Co",
+              "version": null,
+              "rules": {}
+            },
+            "2406.02378": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "notonic_reasoning_generics)] - **On the Intrinsic Self-Correction Capability of LLMs: Uncertainty and Latent Concept** MSU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2406.02378)] - **Calibrating Reasoning in Language Models with Internal Consistency** SJTU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2405.18711)] - **Can Large",
+              "version": null,
+              "rules": {}
+            },
+            "2405.18711": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "[[Paper](https://arxiv.org/abs/2406.02378)] - **Calibrating Reasoning in Language Models with Internal Consistency** SJTU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2405.18711)] - **Can Large Language Models Faithfully Express Their Intrinsic Uncertainty in Words?** TAU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2405.16908)]",
+              "version": null,
+              "rules": {}
+            },
+            "2405.16908": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "://arxiv.org/abs/2405.18711)] - **Can Large Language Models Faithfully Express Their Intrinsic Uncertainty in Words?** TAU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2405.16908)] - **Grokked Transformers are Implicit Reasoners: A Mechanistic Journey to the Edge of Generalization** OSU, arXiv, 2024 [[Paper](https://arxiv.org/abs",
+              "version": null,
+              "rules": {}
+            },
+            "2405.15071": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "bs/2405.16908)] - **Grokked Transformers are Implicit Reasoners: A Mechanistic Journey to the Edge of Generalization** OSU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2405.15071)] [[Code](https://github.com/OSU-NLP-Group/GrokkedTransformer)] - **SELF-[IN]CORRECT: LLMs Struggle with Refining Self-Generated Responses** JHU, arXiv,",
+              "version": null,
+              "rules": {}
+            },
+            "2404.04298": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "ub.com/OSU-NLP-Group/GrokkedTransformer)] - **SELF-[IN]CORRECT: LLMs Struggle with Refining Self-Generated Responses** JHU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2404.04298)] - **Masked Thought: Simply Masking Partial Reasoning Steps Can Improve Mathematical Reasoning Learning of Language Models** RUC, ACL, 2024 [[Paper](ht",
+              "version": null,
+              "rules": {}
+            },
+            "2403.02178": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "**Masked Thought: Simply Masking Partial Reasoning Steps Can Improve Mathematical Reasoning Learning of Language Models** RUC, ACL, 2024 [[Paper](https://arxiv.org/abs/2403.02178)] [[Code](https://github.com/ChangyuChen347/MaskedThought)] - **Do Large Language Models Latently Perform Multi-Hop Reasoning?** TAU, arXiv, 2024 [[Pa",
+              "version": null,
+              "rules": {}
+            },
+            "2402.16837": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "https://github.com/ChangyuChen347/MaskedThought)] - **Do Large Language Models Latently Perform Multi-Hop Reasoning?** TAU, arXiv, 2024 [[Paper](https://arxiv.org/abs/2402.16837)] - **Pride and Prejudice: LLM Amplifies Self-Bias in Self-Refinement** UCSB, ACL, 2024 [[Paper](https://arxiv.org/abs/2402.11436)] [[Code](https://gi",
+              "version": null,
+              "rules": {}
+            },
+            "2402.11436": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "024 [[Paper](https://arxiv.org/abs/2402.16837)] - **Pride and Prejudice: LLM Amplifies Self-Bias in Self-Refinement** UCSB, ACL, 2024 [[Paper](https://arxiv.org/abs/2402.11436)] [[Code](https://github.com/xu1998hz/llm_self_bias)] - **The Impact of Reasoning Step Length on Large Language Models** Rutgers, ACL, 2024 [[Paper](h",
+              "version": null,
+              "rules": {}
+            },
+            "2401.04925": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "Code](https://github.com/xu1998hz/llm_self_bias)] - **The Impact of Reasoning Step Length on Large Language Models** Rutgers, ACL, 2024 [[Paper](https://arxiv.org/abs/2401.04925)] [[Code](https://github.com/MingyuJ666/The-Impact-of-Reasoning-Step-Length-on-Large-Language-Models)] - **Can Large Language Models Really Improve by Self-",
+              "version": null,
+              "rules": {}
+            },
+            "2307.03172": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "aper](https://openreview.net/forum?id=PMtZjDYB68)] - **Lost in the Middle: How Language Models Use Long Contexts** Stanford, TACL, 2023 [[Paper](https://arxiv.org/abs/2307.03172)] - **How Language Model Hallucinations Can Snowball** NYU, arXiv, 2023 [[Paper](https://arxiv.org/abs/2305.13534)] [[Code](https://github.com/Nanami1",
+              "version": null,
+              "rules": {}
+            },
+            "2305.13534": {
+              "section": "Theoretical Perspectives",
+              "path": "README.md",
+              "context": "tanford, TACL, 2023 [[Paper](https://arxiv.org/abs/2307.03172)] - **How Language Model Hallucinations Can Snowball** NYU, arXiv, 2023 [[Paper](https://arxiv.org/abs/2305.13534)] [[Code](https://github.com/Nanami18/Snowballed_Hallucination)] - **On the Principles of Parsimony and Self-Consistency for the Emergence of Intelligence**",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": [
+            "SihengLi99/LLM-Honesty-Survey",
+            "atfortes/Awesome-LLM-Reasoning",
+            "hijkzzz/Awesome-LLM-Strawberry",
+            "AlibabaResearch/DAMO-ConvAI",
+            "teacherpeterpan/self-correction-llm-papers"
+          ]
+        },
+        "CITATION.bib": {
+          "sha": "c03018c2b9eb6b7f136ae5b60d1444cf35843f72",
+          "evidence": {
+            "2407.14507": {
+              "section": "",
+              "path": "CITATION.bib",
+              "context": "fan and Wang, Hanyu and Yu, Qingchen and Li, Xunkai and Li, Rong-Hua and Wang, Yi and Wang, Zhonghao and Xiong, Feiyu and Li, Zhiyu}, journal={arXiv preprint arXiv:2407.14507}, year={2024} }",
+              "version": null,
+              "rules": {
+                "structured": 15
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "338d590b1f22e52a34e9abb1f1afbc7f7345094f",
+      "first": "2026-12-31",
+      "papers": [
+        "2010.02194",
+        "2204.05862",
+        "2206.05802",
+        "2207.05221",
+        "2212.08073",
+        "2212.14024",
+        "2302.07459",
+        "2302.12246",
+        "2304.07327",
+        "2305.10142",
+        "2305.13534",
+        "2305.13735",
+        "2305.14739",
+        "2305.14908",
+        "2305.16635",
+        "2306.04459",
+        "2307.01379",
+        "2307.03172",
+        "2308.07758",
+        "2308.08998",
+        "2308.09138",
+        "2308.11914",
+        "2308.16175",
+        "2309.03883",
+        "2309.11495",
+        "2309.13007",
+        "2309.16797",
+        "2309.17272",
+        "2310.05910",
+        "2310.12773",
+        "2310.17918",
+        "2310.20689",
+        "2311.07466",
+        "2311.08401",
+        "2311.08516",
+        "2311.09114",
+        "2311.17311",
+        "2312.13382",
+        "2312.14591",
+        "2401.02009",
+        "2401.04925",
+        "2401.05268",
+        "2401.06855",
+        "2401.07927",
+        "2401.10020",
+        "2401.12794",
+        "2401.13275",
+        "2401.14295",
+        "2402.09267",
+        "2402.10200",
+        "2402.11436",
+        "2402.12545",
+        "2402.14809",
+        "2402.14963",
+        "2402.15631",
+        "2402.16837",
+        "2402.17811",
+        "2403.02178",
+        "2403.05632",
+        "2403.09629",
+        "2403.20046",
+        "2404.02893",
+        "2404.04298",
+        "2404.12253",
+        "2404.14387",
+        "2404.15574",
+        "2404.17140",
+        "2405.00402",
+        "2405.00675",
+        "2405.02750",
+        "2405.13022",
+        "2405.13845",
+        "2405.15071",
+        "2405.16552",
+        "2405.16908",
+        "2405.18711",
+        "2405.20309",
+        "2405.20974",
+        "2406.01297",
+        "2406.01660",
+        "2406.02120",
+        "2406.02378",
+        "2406.02543",
+        "2406.02746",
+        "2406.03194",
+        "2406.03441",
+        "2406.04271",
+        "2406.04412",
+        "2406.06140",
+        "2406.06326",
+        "2406.06590",
+        "2406.07155",
+        "2406.07168",
+        "2406.07394",
+        "2406.08391",
+        "2406.10099",
+        "2406.10881",
+        "2406.11190",
+        "2406.12053",
+        "2406.12334",
+        "2406.12784",
+        "2406.12809",
+        "2406.15673",
+        "2407.00215",
+        "2407.02056",
+        "2407.03181",
+        "2407.03282",
+        "2407.08662",
+        "2407.09417",
+        "2407.10153",
+        "2407.11421",
+        "2407.13578",
+        "2407.14507",
+        "2407.15160",
+        "2407.19594",
+        "2407.19813",
+        "2408.02666",
+        "2408.17017",
+        "2409.12917",
+        "2409.18786",
+        "2410.01215",
+        "2410.02707",
+        "2410.08964",
+        "2410.15440",
+        "2410.17131",
+        "2410.18415",
+        "2411.04847",
+        "2411.11053",
+        "2411.14405",
+        "2411.15993",
+        "2411.16579",
+        "2411.19943",
+        "2412.01113",
+        "2412.02790",
+        "2412.02904",
+        "2601.14210",
+        "2605.16757"
+      ],
+      "remaining": 0
+    },
+    "1468373092": {
+      "name": "mbzuai-oryx/LoopedWSP",
+      "created": "2026-11-23T06:25:04Z",
+      "branch": "main",
+      "push": "2026-12-26T21:45:53Z",
+      "checked": "2026-12-31",
+      "stars": 259,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "6ff3c2855f5871197b55b31ae5243f742a577458",
+          "evidence": {
+            "2612.41432": {
+              "section": "",
+              "path": "README.md",
+              "context": "s/mbzuai_logo.svg\" alt=\"MBZUAI, Mohamed bin Zayed University of Artificial Intelligence\" height=\"48\"></picture></a> </p> <p align=\"center\"> <a href=\"https://arxiv.org/abs/2612.41432\"><img src=\"https://img.shields.io/badge/arXiv-2612.41432-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white\" alt=\"arXiv paper 2612.41432\"></a> <a href=\"ht",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "2506.21734": {
+              "section": "Credits",
+              "path": "README.md",
+              "context": "at.github.io/blog/weight-space-programming/) (Takehi, Teoh, Zhang and Khattab, MIT CSAIL, 2026). Maze-Hard and Sudoku-Extreme come from the [HRM paper](https://arxiv.org/abs/2506.21734) (Wang et al.), BIG-Bench Hard from Suzgun et al. and BIG-Bench Extra Hard from Kazemi et al. The Tower of Hanoi and Checker Jumping puzzles follow [The Illusi",
+              "version": null,
+              "rules": {}
+            },
+            "2506.06941": {
+              "section": "Credits",
+              "path": "README.md",
+              "context": "ch Hard from Suzgun et al. and BIG-Bench Extra Hard from Kazemi et al. The Tower of Hanoi and Checker Jumping puzzles follow [The Illusion of Thinking](https://arxiv.org/abs/2506.06941) (Shojaee et al., 2025). The blog post lists all related work. ## Citation If you use this work, please cite the [paper](https://arxiv.org/abs/2612.41432).",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        },
+        "CITATION.cff": {
+          "sha": "82b07989bc99db7581f96d042e7d2e4fe36895df",
+          "evidence": {
+            "2612.41432": {
+              "section": "",
+              "path": "CITATION.cff",
+              "context": "Khan given-names: Fahad affiliation: MBZUAI - family-names: Khan given-names: Salman affiliation: MBZUAI journal: \"arXiv preprint arXiv:2612.41432\" year: 2026 month: 12 doi: \"10.48550/arXiv.2612.41432\" url: \"https://arxiv.org/abs/2612.41432\"",
+              "version": null,
+              "rules": {
+                "structured": 15
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "faa5fa4f7fc5c0d82a7a47895ad7521d9cbc40dd",
+      "first": "2026-12-31",
+      "papers": [
+        "2506.06941",
+        "2506.21734",
+        "2612.41432"
+      ],
+      "remaining": 0
+    },
+    "1395116154": {
+      "name": "StartLuxLabs/StartLux-Decision",
+      "created": "2026-09-29T11:53:37Z",
+      "branch": "main",
+      "push": "2026-12-24T09:12:25Z",
+      "checked": "2026-12-31",
+      "stars": 1844,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 100,
+      "cache": {
+        "README.md": {
+          "sha": "ece45057426b3219b3e27f59981cb6dbca3c6b8d",
+          "evidence": {
+            "2610.17309": {
+              "section": "Citation",
+              "path": "README.md",
+              "context": "ive Decisions}, author = {Zhuang, Xialie and Su, Zunhai and Pan, Jia and Wong, Ngai and Chen, Guanhua and Kuo, Chuan-Wei}, year = {2026}, eprint = {2610.17309}, archivePrefix = {arXiv}, primaryClass = {cs.CL}, url = {https://arxiv.org/abs/2610.17309} } ``` ## License The code in this repository is",
+              "version": null,
+              "rules": {
+                "structured": 15
+              }
+            }
+          },
+          "links": []
+        },
+        "CITATION.cff": {
+          "sha": "6d8d6182ae227538df2dd3a0a91abf63f6052c71",
+          "evidence": {
+            "2610.17309": {
+              "section": "",
+              "path": "CITATION.cff",
+              "context": "e: article title: \"StartLux-Decision: AutoThink Decision Models with Reinforcement Learning for Calibrated Deliberative Decisions\" journal: \"arXiv preprint arXiv:2610.17309\" url: \"https://arxiv.org/abs/2610.17309\" year: 2026 authors: - given-names: Xialie family-names: Zhuang - given-names: Zunhai family-",
+              "version": null,
+              "rules": {
+                "structured": 15
+              }
+            }
+          },
+          "links": []
+        },
+        "docs/README.md": {
+          "sha": "5ea0e8028fbb92baa36fcd7fc401118e13451e94",
+          "evidence": {},
+          "links": []
+        },
+        "docs/api.md": {
+          "sha": "a7047deac1ec76ea64623d919f426cf863c7fd7d",
+          "evidence": {},
+          "links": []
+        },
+        "docs/benchmarks.md": {
+          "sha": "149830c38bd7cbb6a128f4f8bb236d9f95b4d804",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "7d0de4515de46a1e095b484e6737b8c0b6d98a71",
+      "first": "2026-12-31",
+      "papers": [
+        "2610.17309"
+      ],
+      "remaining": 6
+    },
+    "720608869": {
+      "name": "meta-prompting/meta-prompting",
+      "created": "2023-11-19T02:13:24Z",
+      "branch": "main",
+      "push": "2026-08-02T17:03:32Z",
+      "checked": "2026-12-31",
+      "stars": 336,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "513be4431b1d5bb76d08b5717be53dce76ad50a1",
+          "evidence": {
+            "2311.11482": {
+              "section": "Meta Prompting for AI Systems",
+              "path": "README.md",
+              "context": "# Meta Prompting for AI Systems [![arXiv](https://img.shields.io/badge/arXiv-2311.11482-b31b1b.svg)](https://arxiv.org/abs/2311.11482) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) ![Python 3.9+](https://img.shields.io/badge/python",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "dc406edd3855b378c1bb8604ca00397e01ea2513",
+      "first": "2026-12-31",
+      "papers": [
+        "2311.11482"
+      ],
+      "remaining": 0
+    },
+    "930488698": {
+      "name": "LLM360/Reasoning360",
+      "created": "2025-02-10T18:00:53Z",
+      "branch": "main",
+      "push": "2026-07-03T10:41:03Z",
+      "checked": "2026-12-31",
+      "stars": 155,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": true,
+      "maturity": 100,
+      "cache": {
+        "README.md": {
+          "sha": "dfedce429ecb06e4d6c8ff10bb317a07e26cbafa",
+          "evidence": {
+            "2506.14965": {
+              "section": "Reasoning360",
+              "path": "README.md",
+              "context": "# Reasoning360 <p align=\"center\"> <a href=\"https://arxiv.org/abs/2506.14965\"> <img alt=\"Paper\" src=\"https://img.shields.io/badge/Paper-arXiv%3A2506.14965-b31b1b?style=flat&logo=arxiv\"> </a> <a href=\"https://huggingface.co/datas",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        },
+        "docs/README.md": {
+          "sha": "8c5db04874138435ef986342a7b8be668b81d0b0",
+          "evidence": {},
+          "links": []
+        },
+        "docs/README_vllm0.7.md": {
+          "sha": "e84feddd7537b0cadb1157993a3819bfc5e52042",
+          "evidence": {},
+          "links": []
+        },
+        "docs/README_vllm0.8.md": {
+          "sha": "d4f509f19f780a4e8b3edec6bb256d2aa964639a",
+          "evidence": {},
+          "links": []
+        },
+        "docs/advance/checkpoint.rst": {
+          "sha": "56bec4a75c3192802e553faca8cb2246ad14f35d",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "13158341d2a0dfe5f3bb80e7126ff21de0d16676",
+      "first": "2026-12-31",
+      "papers": [
+        "2506.14965"
+      ],
+      "remaining": 54
+    },
+    "1066471156": {
+      "name": "RUC-NLPIR/DeepAgent",
+      "created": "2025-09-29T14:26:58Z",
+      "branch": "main",
+      "push": "2026-04-13T07:24:32Z",
+      "checked": "2026-12-31",
+      "stars": 1149,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "9f1e4bfd05eea8db2f54497e06c2fb27edd18a58",
+          "evidence": {
+            "2510.21618": {
+              "section": "📄 Citation",
+              "path": "README.md",
+              "context": "d Jiarui Jin and Guanting Dong and Jiajie Jin and Yinuo Wang and Hao Wang and Yutao Zhu and Ji-Rong Wen and Yuan Lu and Zhicheng Dou}, year={2025}, eprint={2510.21618}, archivePrefix={arXiv}, primaryClass={cs.AI}, url={https://arxiv.org/abs/2510.21618}, } ``` ## 📄 License This project is released under t",
+              "version": null,
+              "rules": {
+                "structured": 15
+              }
+            },
+            "2307.16789": {
+              "section": "Install requirements",
+              "path": "README.md",
+              "context": "ary><h3>📊 Benchmarks</h3></summary> The benchmarks we utilize are categorized into several types: - **General Tool Use Benchmarks:** - [ToolBench](https://arxiv.org/abs/2307.16789): Features 16,000+ real-world RapidAPIs requiring multi-step, multi-tool reasoning. - [API-Bank](https://arxiv.org/abs/2304.08244): Evaluates planning, ret",
+              "version": null,
+              "rules": {}
+            },
+            "2304.08244": {
+              "section": "Install requirements",
+              "path": "README.md",
+              "context": "- [ToolBench](https://arxiv.org/abs/2307.16789): Features 16,000+ real-world RapidAPIs requiring multi-step, multi-tool reasoning. - [API-Bank](https://arxiv.org/abs/2304.08244): Evaluates planning, retrieval, and calling with 73 APIs across 314 human-annotated dialogues. - [RestBench](https://arxiv.org/abs/2306.06624): Simulates",
+              "version": null,
+              "rules": {}
+            },
+            "2306.06624": {
+              "section": "Install requirements",
+              "path": "README.md",
+              "context": "ank](https://arxiv.org/abs/2304.08244): Evaluates planning, retrieval, and calling with 73 APIs across 314 human-annotated dialogues. - [RestBench](https://arxiv.org/abs/2306.06624): Simulates REST API applications with TMDB (54 tools) and Spotify (40 tools) scenarios. - [ToolHop](https://arxiv.org/abs/2501.02506): Tests multi-hop rea",
+              "version": null,
+              "rules": {}
+            },
+            "2501.02506": {
+              "section": "Install requirements",
+              "path": "README.md",
+              "context": "- [RestBench](https://arxiv.org/abs/2306.06624): Simulates REST API applications with TMDB (54 tools) and Spotify (40 tools) scenarios. - [ToolHop](https://arxiv.org/abs/2501.02506): Tests multi-hop reasoning across 3,912 locally executable tools requiring 3-7 sequential calls. - **Embodied Agent Benchmarks:** - [ALFWorld](https://arx",
+              "version": null,
+              "rules": {}
+            },
+            "2010.03768": {
+              "section": "Install requirements",
+              "path": "README.md",
+              "context": "506): Tests multi-hop reasoning across 3,912 locally executable tools requiring 3-7 sequential calls. - **Embodied Agent Benchmarks:** - [ALFWorld](https://arxiv.org/abs/2010.03768): Text-based embodied AI environment where agents complete household tasks using 9 basic actions. - **Web Navigation Benchmarks:** - [WebShop](https://arxi",
+              "version": null,
+              "rules": {}
+            },
+            "2207.01206": {
+              "section": "Install requirements",
+              "path": "README.md",
+              "context": "3768): Text-based embodied AI environment where agents complete household tasks using 9 basic actions. - **Web Navigation Benchmarks:** - [WebShop](https://arxiv.org/abs/2207.01206): Online shopping simulation requiring agents to search and navigate products to fulfill user requirements. - **Deep Research Benchmarks:** - [GAIA](https",
+              "version": null,
+              "rules": {}
+            },
+            "2311.12983": {
+              "section": "Install requirements",
+              "path": "README.md",
+              "context": "Online shopping simulation requiring agents to search and navigate products to fulfill user requirements. - **Deep Research Benchmarks:** - [GAIA](https://arxiv.org/abs/2311.12983): Complex information-seeking tasks requiring web search, browsing, VQA, code execution, and file processing. - [Humanity's Last Exam (HLE)](https://arxiv.",
+              "version": null,
+              "rules": {}
+            },
+            "2501.14249": {
+              "section": "Install requirements",
+              "path": "README.md",
+              "context": ".12983): Complex information-seeking tasks requiring web search, browsing, VQA, code execution, and file processing. - [Humanity's Last Exam (HLE)](https://arxiv.org/abs/2501.14249): Extremely challenging reasoning problems testing advanced capabilities with code, search, and VQA tools. For efficient testing, we sampled 500 questions from",
+              "version": null,
+              "rules": {}
+            },
+            "2510.14545": {
+              "section": "🔥 Deep Research Agent Family",
+              "path": "README.md",
+              "context": "Fstatus%2F1982649697467859438)](https://x.com/XiaoxiLi0111/status/1982649697467859438) > [**Agentic Entropy-Balanced Policy Optimization (WWW 2026)**](https://arxiv.org/abs/2510.14545) <br> > **TLDR:** An agentic RL algorithm designed to balance entropy in both the rollout and policy update phases. <br> [![github](https://img.shields.io/badg",
+              "version": null,
+              "rules": {}
+            },
+            "2507.19849": {
+              "section": "🔥 Deep Research Agent Family",
+              "path": "README.md",
+              "context": "io/twitter/url?url=https%3A%2F%2Fx.com%2FKevin_GuoweiXu%2Fstatus%2F1858338565463421244)]() > [**Agentic Reinforced Policy Optimization (ICLR 2026)**](https://arxiv.org/abs/2507.19849) <br> > **TLDR:** An agentic RL algorithm encourage the policy model to adaptively branch sampling during high-entropy tool-call rounds, <br> [![github](https:",
+              "version": null,
+              "rules": {}
+            },
+            "2507.02652": {
+              "section": "🔥 Deep Research Agent Family",
+              "path": "README.md",
+              "context": "1244)](https://x.com/_akhaliq/status/1950172418250547478) > [**Decoupled Planning and Execution: A Hierarchical Reasoning Framework for Deep Search**](https://arxiv.org/abs/2507.02652) <br> > **TLDR:** This framework hierarchically decouples deep search into strategic planning and domain-specific execution by specialized agents. <br> [![gith",
+              "version": null,
+              "rules": {}
+            },
+            "2505.16410": {
+              "section": "🔥 Deep Research Agent Family",
+              "path": "README.md",
+              "context": "89301)](https://x.com/dongxi_nlp/status/1941223631033389301) > [**Tool-Star: Empowering LLM-Brained Multi-Tool Reasoner via Reinforcement Learning**](https://arxiv.org/abs/2505.16410) <br> > **TLDR:** An end-to-end TIR post-training framework that empowers LLMs to autonomously interact with multi-tool environments through Self-Critic RL des",
+              "version": null,
+              "rules": {}
+            },
+            "2504.21776": {
+              "section": "🔥 Deep Research Agent Family",
+              "path": "README.md",
+              "context": "https://x.com/_akhaliq/status/1925924431676821698) > [**WebThinker: Empowering Large Reasoning Models with Deep Research Capability (NeurIPS 2025)**](https://arxiv.org/abs/2504.21776) <br> > **TLDR:** A deep research agent that empowers large reasoning models with autonomous search, web browsing, and research report drafting capabilities. <",
+              "version": null,
+              "rules": {}
+            },
+            "2501.05366": {
+              "section": "🔥 Deep Research Agent Family",
+              "path": "README.md",
+              "context": "768235069628823)](https://x.com/kakakbibibi/status/1917768235069628823) > [**Search-o1: Agentic Search-Enhanced Large Reasoning Models (EMNLP 2025)**](https://arxiv.org/abs/2501.05366) <br> > **TLDR:** An agentic search-enhanced framework that integrates autonomous knowledge retrieval with large reasoning models through Agentic RAG and reaso",
+              "version": null,
+              "rules": {}
+            }
+          },
+          "links": []
+        },
+        "docs/multi_tool_agent_failure_modes.md": {
+          "sha": "0b0e2697898d0eab836ce323e65307edd4aa976e",
+          "evidence": {},
+          "links": []
+        }
+      },
+      "revision": "2e25aba3326295fff41fe1216792af353bb98558",
+      "first": "2026-12-31",
+      "papers": [
+        "2010.03768",
+        "2207.01206",
+        "2304.08244",
+        "2306.06624",
+        "2307.16789",
+        "2311.12983",
+        "2501.02506",
+        "2501.05366",
+        "2501.14249",
+        "2504.21776",
+        "2505.16410",
+        "2507.02652",
+        "2507.19849",
+        "2510.14545",
+        "2510.21618"
+      ],
+      "remaining": 0
+    },
+    "676875275": {
+      "name": "iiis-ai/cumulative-reasoning",
+      "created": "2023-08-10T08:03:11Z",
+      "branch": "main",
+      "push": "2025-08-02T14:42:55Z",
+      "checked": "2026-12-31",
+      "stars": 311,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "e901145e8bfac45a96f2004b42c2620757d5f5fb",
+          "evidence": {
+            "2308.04371": {
+              "section": "Cumulative Reasoning with Large Language Models",
+              "path": "README.md",
+              "context": "# Cumulative Reasoning with Large Language Models <div align=\"center\"> [![TMLR](https://img.shields.io/badge/TMLR-Published-blue)](https://arxiv.org/pdf/2308.04371) [![arXiv](https://img.shields.io/badge/arXiv-2308.04371-b31b1b.svg)](https://arxiv.org/abs/2308.04371) [![Python 3.10+](https://img.shields.io/badge/python-3.",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": [
+            "microsoft/guidance",
+            "princeton-nlp/tree-of-thought-llm",
+            "microsoft/ToRA"
+          ]
+        }
+      },
+      "revision": "09de07ce982d24f3618ea795b7718becab79541d",
+      "first": "2026-12-31",
+      "papers": [
+        "2308.04371"
+      ],
+      "remaining": 0
+    },
+    "177295490": {
+      "name": "leduckhai/Sentiment-Reasoning",
+      "created": "2019-03-23T13:58:24Z",
+      "branch": "master",
+      "push": "2026-01-05T00:27:18Z",
+      "checked": "2026-12-31",
+      "stars": 165,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "5bbdbe88e538243a201c4a5c6f4dba7e2c82a74b",
+          "evidence": {
+            "2407.21054": {
+              "section": "Sentiment Reasoning for Healthcare",
+              "path": "README.md",
+              "context": "g for Healthcare}, author={Khai-Nguyen Nguyen and Khai Le-Duc and Bach Phan Tat and Duy Le and Long Vo-Dang and Truong-Son Hy}, year={2024}, eprint={2407.21054}, url={https://arxiv.org/abs/2407.21054}, } ``` This repository contains scripts for automatic speech recognition (ASR) and sentiment reasoning using c",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "structured": 15
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "d409d780287f2a36c360aaed5c81e892c5b4d7ed",
+      "first": "2026-12-31",
+      "papers": [
+        "2407.21054"
+      ],
+      "remaining": 0
+    },
+    "937837971": {
+      "name": "turningpoint-ai/VisualThinker-R1-Zero",
+      "created": "2025-02-24T01:37:04Z",
+      "branch": "main",
+      "push": "2025-03-18T21:34:27Z",
+      "checked": "2026-12-31",
+      "stars": 623,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "f40f6dcc709e60ce548d19087b7c523ec91258dd",
+          "evidence": {
+            "2501.12948": {
+              "section": "VisualThinker-R1-Zero: First ever R1-Zero's Aha Moment on just a 2B non-SFT Model",
+              "path": "README.md",
+              "context": "en2--VL--2B-green) ![Aha-Moment](https://img.shields.io/badge/Analysis-Aha--moment-blue) VisualThinker-R1-Zero is a replication of [DeepSeek-R1-Zero](https://arxiv.org/abs/2501.12948) in visual reasoning. We are **the first** to successfully observe **the emergent “aha moment”** and **increased response length** in **visual reasoning** on j",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            },
+            "2412.07755": {
+              "section": "📖 Acknowledgements",
+              "path": "README.md",
+              "context": "com/QwenLM/Qwen2.5-VL), [Open-R1-Multimodal](https://github.com/EvolvingLMMs-Lab/open-r1-multimodal), [R1-V](https://github.com/Deep-Agent/R1-V), [SAT](https://arxiv.org/abs/2412.07755), and [CV-Bench](https://cambrian-mllm.github.io/) for providing open source resources that laid the foundation of our project. ## 🤝 Contributors Here are t",
+              "version": null,
+              "rules": {}
+            },
+            "2503.05132": {
+              "section": ":white_check_mark: Cite",
+              "path": "README.md",
+              "context": "a 2B Non-SFT Model}, author={Hengguang Zhou and Xirui Li and Ruochen Wang and Minhao Cheng and Tianyi Zhou and Cho-Jui Hsieh}, year={2025}, eprint={2503.05132}, archivePrefix={arXiv}, primaryClass={cs.AI}, url={https://arxiv.org/abs/2503.05132}, } ```",
+              "version": null,
+              "rules": {
+                "structured": 15
+              }
+            }
+          },
+          "links": [
+            "deepseek-ai/DeepSeek-R1",
+            "huggingface/open-r1",
+            "QwenLM/Qwen2.5-VL",
+            "EvolvingLMMs-Lab/open-r1-multimodal",
+            "Deep-Agent/R1-V"
+          ]
+        }
+      },
+      "revision": "cd71978473449833120f0daff3ff265309716ae1",
+      "first": "2026-12-31",
+      "papers": [
+        "2412.07755",
+        "2501.12948",
+        "2503.05132"
+      ],
+      "remaining": 0
+    },
+    "958321496": {
+      "name": "UCSC-VLAA/MedReason",
+      "created": "2025-04-01T02:19:38Z",
+      "branch": "main",
+      "push": "2026-11-20T19:09:17Z",
+      "checked": "2026-12-31",
+      "stars": 285,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "9a36972eb1876ff608aea93aa3edd418d0325dff",
+          "evidence": {
+            "2504.00993": {
+              "section": "📖 Citation",
+              "path": "README.md",
+              "context": "eng and Ziyang Xu and Yi Liu and Hyunjin Cho and Chang-In Choi and Yihan Cao and Hui Ren and Xiang Li and Xiaoxiao Li and Yuyin Zhou}, year={2025}, eprint={2504.00993}, archivePrefix={arXiv}, primaryClass={cs.CL}, url={https://arxiv.org/abs/2504.00993}, } ```",
+              "version": null,
+              "rules": {
+                "structured": 15
+              }
+            }
+          },
+          "links": [
+            "FreedomIntelligence/HuatuoGPT-o1",
+            "bespokelabsai/curator",
+            "huggingface/trl",
+            "sgl-project/sglang"
+          ]
+        }
+      },
+      "revision": "a67f7856a4c0c06138e337ec9b3962d9fd91492f",
+      "first": "2026-12-31",
+      "papers": [
+        "2504.00993"
+      ],
+      "remaining": 0
+    },
+    "991919898": {
+      "name": "PRIME-RL/Entropy-Mechanism-of-RL",
+      "created": "2025-05-28T10:50:14Z",
+      "branch": "main",
+      "push": "2025-07-11T06:47:36Z",
+      "checked": "2026-12-31",
+      "stars": 456,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "a65fb52a70f5f45f73b3ed88e0e247fb6ee4c9a3",
+          "evidence": {
+            "2505.22617": {
+              "section": "The Entropy Mechanism of Reinforcement Learning for Large Language Model Reasoning",
+              "path": "README.md",
+              "context": "ement Learning for Large Language Model Reasoning [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2505.22617) [![Github](https://img.shields.io/badge/PRIME-000000?style=for-the-badge&logo=github&logoColor=000&logoColor=white)](https://github.com/PRIME-RL/Entropy-Mech",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": [
+            "volcengine/verl",
+            "vllm-project/vllm",
+            "QwenLM/Qwen2.5"
+          ]
+        }
+      },
+      "revision": "ce17e8ddcf9952480d11a55e0f591e878a2d22d0",
+      "first": "2026-12-31",
+      "papers": [
+        "2505.22617"
+      ],
+      "remaining": 0
+    },
+    "1064849471": {
+      "name": "NVlabs/RLP",
+      "created": "2025-09-26T16:41:24Z",
+      "branch": "main",
+      "push": "2026-01-26T17:12:00Z",
+      "checked": "2026-12-31",
+      "stars": 259,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": false,
+      "tests": false,
+      "maturity": 25,
+      "cache": {
+        "README.md": {
+          "sha": "055b11af31b6e7da4603ee66bcc229c245835dd1",
+          "evidence": {
+            "2510.01265": {
+              "section": "RLP: Reinforcement as a Pretraining Objective ",
+              "path": "README.md",
+              "context": "ars/NVlabs/RLP.svg?style=social)](https://github.com/NVlabs/RLP/stargazers) Official repository of [**RLP: Reinforcement as a Pretraining Objective**](https://arxiv.org/abs/2510.01265). _A verifier‑free, information‑gain objective that teaches models to “think before predicting” during pre‑training._ [![Paper](https://img.shields.io/badg",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "41243c3046017bc14d6b2354e97ababaec217dde",
+      "first": "2026-12-31",
+      "papers": [
+        "2510.01265"
+      ],
+      "remaining": 0
+    },
+    "996392031": {
+      "name": "zhenyi4/codi",
+      "created": "2025-06-04T22:15:39Z",
+      "branch": "main",
+      "push": "2025-12-15T14:48:57Z",
+      "checked": "2026-12-31",
+      "stars": 113,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "f4c604b987f62286f4e9ee4326e4ca4f57a37690",
+          "evidence": {
+            "2502.21074": {
+              "section": "CODI",
+              "path": "README.md",
+              "context": "# CODI This is the official implementation of the paper: [CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation](https://arxiv.org/abs/2502.21074). Accepted by EMNLP 2025 🎉 ![codi](imgs/codi_method_v4.png) ## Setup **Clone the Repository**: ``` git clone git@github.com:zhenyi4/CODI.git cd CODI ``` *",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "official": 35,
+                "implementation": 25
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "2c2314662c63e9f482ebc46614ffe9af17a241e5",
+      "first": "2026-12-31",
+      "papers": [
+        "2502.21074"
+      ],
+      "remaining": 0
     }
   },
   "links": {
-    "facebookresearch/segment-anything": [
-      1,
-      "microsoft/SoM"
-    ],
-    "microsoft/UniRec": [
-      1,
-      "microsoft/RecAI"
-    ],
-    "microsoft/TaskMatrix": [
-      1,
-      "microsoft/RecAI"
-    ],
-    "langchain-ai/langchain": [
-      1,
-      "microsoft/RecAI"
-    ],
-    "microsoft/guidance": [
-      1,
-      "microsoft/RecAI"
-    ],
-    "FlagOpen/FlagEmbedding": [
-      1,
-      "microsoft/RecAI"
-    ],
     "microsoft/CLAP": [
       1,
       "microsoft/fadtk"
@@ -52823,129 +55777,89 @@
     "hustvl/MapTR": [
       1,
       "hustvl/AlphaDrive"
+    ],
+    "microsoft/DeepSpeed": [
+      1,
+      "sail-sg/oat"
+    ],
+    "mosecorg/mosec": [
+      1,
+      "sail-sg/oat"
+    ],
+    "google-deepmind/launchpad": [
+      1,
+      "sail-sg/oat"
+    ],
+    "OpenRLHF/OpenRLHF": [
+      1,
+      "sail-sg/oat"
+    ],
+    "moojink/openvla-oft": [
+      1,
+      "PRIME-RL/SimpleVLA-RL"
+    ],
+    "RoboTwin-Platform/RoboTwin.git": [
+      1,
+      "PRIME-RL/SimpleVLA-RL"
+    ],
+    "hkust-nlp/simpleRL-reason": [
+      1,
+      "GAIR-NLP/OctoThinker"
+    ],
+    "SihengLi99/LLM-Honesty-Survey": [
+      1,
+      "IAAR-Shanghai/ICSFSurvey"
+    ],
+    "atfortes/Awesome-LLM-Reasoning": [
+      1,
+      "IAAR-Shanghai/ICSFSurvey"
+    ],
+    "hijkzzz/Awesome-LLM-Strawberry": [
+      1,
+      "IAAR-Shanghai/ICSFSurvey"
+    ],
+    "AlibabaResearch/DAMO-ConvAI": [
+      1,
+      "IAAR-Shanghai/ICSFSurvey"
+    ],
+    "teacherpeterpan/self-correction-llm-papers": [
+      1,
+      "IAAR-Shanghai/ICSFSurvey"
+    ],
+    "microsoft/guidance": [
+      1,
+      "iiis-ai/cumulative-reasoning"
+    ],
+    "princeton-nlp/tree-of-thought-llm": [
+      1,
+      "iiis-ai/cumulative-reasoning"
+    ],
+    "microsoft/ToRA": [
+      1,
+      "iiis-ai/cumulative-reasoning"
+    ],
+    "deepseek-ai/DeepSeek-R1": [
+      1,
+      "turningpoint-ai/VisualThinker-R1-Zero"
+    ],
+    "EvolvingLMMs-Lab/open-r1-multimodal": [
+      1,
+      "turningpoint-ai/VisualThinker-R1-Zero"
+    ],
+    "FreedomIntelligence/HuatuoGPT-o1": [
+      1,
+      "UCSC-VLAA/MedReason"
+    ],
+    "bespokelabsai/curator": [
+      1,
+      "UCSC-VLAA/MedReason"
+    ],
+    "huggingface/trl": [
+      1,
+      "UCSC-VLAA/MedReason"
     ]
   },
   "pending": {
-    "702183597": [
-      "SuperBruceJia/Awesome-LLM-Self-Consistency",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "872813089": [
-      "sail-sg/oat",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "891746957": [
-      "balrog-ai/BALROG",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "939771962": [
-      "Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "989893422": [
-      "PRIME-RL/SimpleVLA-RL",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "161720525": [
-      "rowanz/r2c",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "1099546176": [
-      "NVlabs/alpamayo",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "967908227": [
-      "GAIR-NLP/OctoThinker",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "857617034": [
-      "pseudotensor/open-strawberry",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "886164888": [
-      "clement-bonnet/lpn",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "1003770391": [
-      "UMass-Embodied-AGI/Mirage",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "808947743": [
-      "IAAR-Shanghai/ICSFSurvey",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "1468373092": [
-      "mbzuai-oryx/LoopedWSP",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "1395116154": [
-      "StartLuxLabs/StartLux-Decision",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "720608869": [
-      "meta-prompting/meta-prompting",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "930488698": [
-      "LLM360/Reasoning360",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "1066471156": [
-      "RUC-NLPIR/DeepAgent",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "676875275": [
-      "iiis-ai/cumulative-reasoning",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "177295490": [
-      "leduckhai/Sentiment-Reasoning",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "937837971": [
-      "turningpoint-ai/VisualThinker-R1-Zero",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "958321496": [
-      "UCSC-VLAA/MedReason",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "991919898": [
-      "PRIME-RL/Entropy-Mechanism-of-RL",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "1064849471": [
-      "NVlabs/RLP",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "996392031": [
-      "zhenyi4/codi",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
     "698799276": [
       "allenai/lumos",
       "arxiv in:readme topic:reasoning",
@@ -56121,6 +59035,378 @@
       "UX-Decoder/Semantic-SAM",
       "microsoft/SoM",
       1
+    ],
+    "618058471": [
+      "facebookresearch/segment-anything",
+      "microsoft/SoM",
+      1
+    ],
+    "691414292": [
+      "microsoft/UniRec",
+      "microsoft/RecAI",
+      1
+    ],
+    "608555244": [
+      "chenfei-wu/TaskMatrix",
+      "microsoft/RecAI",
+      1
+    ],
+    "552661142": [
+      "langchain-ai/langchain",
+      "microsoft/RecAI",
+      1
+    ],
+    "564443255": [
+      "guidance-ai/guidance",
+      "microsoft/RecAI",
+      1
+    ],
+    "673596675": [
+      "FlagOpen/FlagEmbedding",
+      "microsoft/RecAI",
+      1
+    ],
+    "13838096": [
+      "allenai/nlpstack",
+      "allenai",
+      0,
+      false
+    ],
+    "27358961": [
+      "allenai/pdffigures",
+      "allenai",
+      0,
+      false
+    ],
+    "41012501": [
+      "allenai/science-parse",
+      "allenai",
+      0,
+      false
+    ],
+    "52249404": [
+      "allenai/dqa-net",
+      "allenai",
+      0,
+      false
+    ],
+    "58412647": [
+      "allenai/pdffigures2",
+      "allenai",
+      0,
+      false
+    ],
+    "59848411": [
+      "allenai/openie-standalone",
+      "allenai",
+      0,
+      false
+    ],
+    "61758076": [
+      "allenai/bi-att-flow",
+      "allenai",
+      0,
+      false
+    ],
+    "64435927": [
+      "allenai/XNOR-Net",
+      "allenai",
+      0,
+      false
+    ],
+    "67056968": [
+      "allenai/newtonian",
+      "allenai",
+      0,
+      false
+    ],
+    "67057134": [
+      "allenai/forces",
+      "allenai",
+      0,
+      false
+    ],
+    "70000240": [
+      "allenai/figureseer",
+      "allenai",
+      0,
+      false
+    ],
+    "71180510": [
+      "allenai/aristo-mini",
+      "allenai",
+      0,
+      false
+    ],
+    "72033164": [
+      "allenai/pnp",
+      "allenai",
+      0,
+      false
+    ],
+    "83077200": [
+      "allenai/alexafsm",
+      "allenai",
+      0,
+      false
+    ],
+    "90894494": [
+      "allenai/citeomatic",
+      "allenai",
+      0,
+      false
+    ],
+    "93787869": [
+      "allenai/essential-terms",
+      "allenai",
+      0,
+      false
+    ],
+    "94383073": [
+      "allenai/spv2",
+      "allenai",
+      0,
+      false
+    ],
+    "99970076": [
+      "allenai/document-qa",
+      "allenai",
+      0,
+      false
+    ],
+    "105298145": [
+      "allenai/bilm-tf",
+      "allenai",
+      0,
+      false
+    ],
+    "107305157": [
+      "allenai/ai2thor",
+      "allenai",
+      0,
+      false
+    ],
+    "108581328": [
+      "allenai/ontoemma",
+      "allenai",
+      0,
+      false
+    ],
+    "111721099": [
+      "allenai/scitail",
+      "allenai",
+      0,
+      false
+    ],
+    "116291458": [
+      "allenai/ARC-Solvers",
+      "allenai",
+      0,
+      false
+    ],
+    "121447308": [
+      "allenai/PeerRead",
+      "allenai",
+      0,
+      false
+    ],
+    "123380305": [
+      "allenai/amti",
+      "allenai",
+      0,
+      false
+    ],
+    "123499673": [
+      "allenai/propara",
+      "allenai",
+      0,
+      false
+    ],
+    "123642104": [
+      "allenai/acl2018-semantic-parsing-tutorial",
+      "allenai",
+      0,
+      false
+    ],
+    "123744855": [
+      "allenai/twentyquestions",
+      "allenai",
+      0,
+      false
+    ],
+    "128428442": [
+      "allenai/deepfigures-open",
+      "allenai",
+      0,
+      false
+    ],
+    "139078248": [
+      "allenai/semeval-2019-task-10",
+      "allenai",
+      0,
+      false
+    ],
+    "1516782793": [
+      "tuannx/paper-implementations",
+      "2612.45380 in:readme",
+      0,
+      false
+    ],
+    "380383919": [
+      "edumorgado1/informe-3",
+      "2612.45380 in:readme",
+      0,
+      false
+    ],
+    "1016965571": [
+      "getquoteonline/777Connect.com-Complete-NSN-IT-Hardware-Aircraft-Parts-Portal",
+      "2612.45380 in:readme",
+      0,
+      false
+    ],
+    "1016967024": [
+      "getquoteonline/SkyhighParts.com-Authorized-NSN-Avionics-Product-Distributors",
+      "2612.45380 in:readme",
+      0,
+      false
+    ],
+    "1016981259": [
+      "getquoteonline/NSNPartLookup.com-Find-NSN-OEM-Parts-for-Aircraft-and-Navy",
+      "2612.45380 in:readme",
+      0,
+      false
+    ],
+    "1016983501": [
+      "getquoteonline/PartsQuote.org-Global-Distributor-for-NSN-Avionic-Parts",
+      "2612.45380 in:readme",
+      0,
+      false
+    ],
+    "1016979265": [
+      "getquoteonline/777Connect.com-Aircraft-Parts-NSN-Lookup-Instant-Quotes",
+      "2612.45380 in:readme",
+      0,
+      false
+    ],
+    "794601526": [
+      "BaiShuanghao/my_arXiv_daily",
+      "2612.45377 in:readme",
+      0,
+      false
+    ],
+    "1516400286": [
+      "LyLyTM/poderua-lab",
+      "2612.45377 in:readme",
+      0,
+      false
+    ],
+    "1029313821": [
+      "chironmind/PyTechnicalIndicators-Benchmarks",
+      "2612.45377 in:readme",
+      0,
+      false
+    ],
+    "832721479": [
+      "titut07/pitek",
+      "2612.45377 in:readme",
+      0,
+      false
+    ],
+    "1016264848": [
+      "getquoteonline/Verified-Aviation-Electronic-Suppliers-at-Nsnpartlookup.com",
+      "2612.45377 in:readme",
+      0,
+      false
+    ],
+    "1015557570": [
+      "getquoteonline/K825-Best-Top-Trusted-NSN-Electronic-Aviation-Parts-Distributor-Supplier-USA",
+      "2612.45377 in:readme",
+      0,
+      false
+    ],
+    "189300463": [
+      "ModelDBRepository/184342",
+      "2612.45377 in:readme",
+      0,
+      false
+    ],
+    "189297656": [
+      "ModelDBRepository/184172",
+      "2612.45377 in:readme",
+      0,
+      false
+    ],
+    "189300958": [
+      "ModelDBRepository/184304",
+      "2612.45377 in:readme",
+      0,
+      false
+    ],
+    "1015542837": [
+      "getquoteonline/Skyhighparts-Reputated-NSN-Aviation-Electronic-Parts-Distributor-Supplier-United-State-Near-Me-",
+      "2612.45377 in:readme",
+      0,
+      false
+    ],
+    "1016974440": [
+      "getquoteonline/NSNPartLookup.com-Search-Military-Parts-by-NIIN-CAGE-FSC",
+      "2612.45377 in:readme",
+      0,
+      false
+    ],
+    "1016970895": [
+      "getquoteonline/K825.store-Smart-NSN-Lookup-and-Procurement-Gateway",
+      "2612.45377 in:readme",
+      0,
+      false
+    ],
+    "1017509861": [
+      "getquoteonline/K825.store-NSN-Aviation-Electronic-Parts-Supplier-Distributor-in-Denver-Colorado-USA",
+      "2612.45377 in:readme",
+      0,
+      false
+    ],
+    "1516378502": [
+      "LyLyTM/rlunscramble-lab",
+      "2612.45376 in:readme",
+      0,
+      false
+    ],
+    "127773060": [
+      "nathanawmk/ethereum-setup-on-ubuntu",
+      "2612.45376 in:readme",
+      0,
+      false
+    ],
+    "1016286481": [
+      "getquoteonline/Search-Quote-Electronic-Parts-in-Seconds-Getaquote.store",
+      "2612.45376 in:readme",
+      0,
+      false
+    ],
+    "189300455": [
+      "ModelDBRepository/184345",
+      "2612.45376 in:readme",
+      0,
+      false
+    ],
+    "1016970434": [
+      "getquoteonline/GetaQuote.store-B2B-NSN-Marketplace-for-Global-Buyers",
+      "2612.45376 in:readme",
+      0,
+      false
+    ],
+    "1017544780": [
+      "getquoteonline/DirectoryComet.com-NSN-Aviation-Electronic-Parts-Supplier-Distributor-in-Minneapolis-Minnesota-USA",
+      "2612.45376 in:readme",
+      0,
+      false
+    ],
+    "811638645": [
+      "HCPLab-SYSU/Embodied_AI_Paper_List",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
     ]
   },
   "cursors": {
@@ -57494,6 +60780,46 @@
       },
       "queued": 615,
       "matches": 210
+    },
+    {
+      "day": "2026-12-31",
+      "mode": "daily",
+      "requests": 96,
+      "scanned": 326,
+      "areas": {
+        "Retrieval": 7,
+        "Coding": 6,
+        "Scientific discovery": 9,
+        "Agents": 43,
+        "Education": 1,
+        "Graph learning": 11,
+        "Language models": 24,
+        "Multimedia": 2,
+        "Spatiotemporal models": 7,
+        "Recommendation": 23,
+        "Reinforcement learning": 25,
+        "Clustering": 1,
+        "Optimization": 2,
+        "Image generation": 3,
+        "Evaluation": 36,
+        "Computer vision": 29,
+        "Programming languages": 1,
+        "Model efficiency": 39,
+        "Scientific computing": 18,
+        "Robotics": 8,
+        "Causal inference": 1,
+        "Video compression": 7,
+        "Image compression": 4,
+        "Privacy": 4,
+        "Reasoning": 2,
+        "Visualization": 2,
+        "Video generation": 6,
+        "Multimodal models": 14,
+        "Machine learning": 11,
+        "Speech": 5
+      },
+      "queued": 654,
+      "matches": 234
     }
   ],
   "blocked": [],

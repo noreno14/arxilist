@@ -37,7 +37,7 @@ Programming languages [................] 1/351
 
 ## Discovery
 
-3368 pending pairs · 615 repos awaiting inspection · 0 unresolved search windows
+3629 pending pairs · 654 repos awaiting inspection · 0 unresolved search windows
 
 | Source | Inspected | Pairs | Approved | Rejected |
 |---|---:|---:|---:|---:|
@@ -53,7 +53,7 @@ Programming languages [................] 1/351
 | allenai | 30 | 10 | 0 | 0 |
 | arxiv in:readme org:NVIDIA | 35 | 94 | 80 | 14 |
 | arxiv in:readme org:microsoft | 100 | 241 | 168 | 73 |
-| arxiv in:readme topic:reasoning | 25 | 1744 | 0 | 0 |
+| arxiv in:readme topic:reasoning | 49 | 2005 | 0 | 0 |
 | arxiv:2311.16716 | 1 | 1 | 1 | 0 |
 | arxiv:2406.11781 | 1 | 1 | 1 | 0 |
 | arxiv:2612.45329 | 1 | 0 | 0 | 0 |
@@ -76,6 +76,7 @@ Programming languages [................] 1/351
 | 2026-12-30 | papers | 77 | 254 | 184 | 543 |
 | 2026-12-30 | discover | 74 | 278 | 188 | 633 |
 | 2026-12-31 | discover | 81 | 302 | 210 | 615 |
+| 2026-12-31 | daily | 96 | 326 | 234 | 654 |
 
 ## Papers with multiple projects
 
@@ -87,7 +88,7 @@ Programming languages [................] 1/351
 
 ## Cross-source quality
 
-- GitHub calls per active approval: 3.5 (1038/296)
+- GitHub calls per active approval: 3.8 (1134/296)
 - Rejected among reviewed pairs: 97/393
 - Median repository creation relative to publication: 6 days (33 pairs)
 - Archived or unavailable repositories: 22
