@@ -25,4 +25,4 @@ No pending matches in this snapshot.
 | 2026-12-29T20:42:36+00:00 | 93 | 62 | 0 | 0 |
 | 2026-12-29T20:39:26+00:00 | 93 | 62 | 57 | 0 |
 
-[Cross-source queue (4407 pairs)](DISCOVERY.md)
+[Cross-source queue (4862 pairs)](DISCOVERY.md)

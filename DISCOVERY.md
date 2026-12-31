@@ -4,6 +4,8 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 
 | Score | Evidence | Paper | Action | Maturity | Activity | Age | Signals |
 |---:|---|---|---|---:|---:|---:|---|
+| 100 | [debjitpaul/refiner](https://github.com/debjitpaul/refiner/blob/main/README.md) | [2304.01904](https://arxiv.org/abs/2304.01904) | review | 50 | 16 | 0 | prominent, official, implementation, paper_badge |
+| 100 | [CJReinforce/PURE](https://github.com/CJReinforce/PURE/blob/verl/README.md) | [2504.15275](https://arxiv.org/abs/2504.15275) | review | 100 | 0 | 0 | prominent, implementation, test_or_benchmark, implementation_with_code, project_paper |
 | 95 | [lucidrains/tiny-recursive-model](https://github.com/lucidrains/tiny-recursive-model/blob/main/README.md) | [2510.04871](https://arxiv.org/abs/2510.04871) | review | 100 | 7 | 0 | prominent, implementation, test_or_benchmark, implementation_with_code |
 | 95 | [lucidrains/coconut-pytorch](https://github.com/lucidrains/coconut-pytorch/blob/main/README.md) | [2412.06769](https://arxiv.org/abs/2412.06769) | review | 100 | 0 | 0 | prominent, implementation, test_or_benchmark, implementation_with_code |
 | 95 | [lucidrains/HRM](https://github.com/lucidrains/HRM/blob/main/README.md) | [2506.21734](https://arxiv.org/abs/2506.21734) | review | 100 | 0 | 0 | prominent, structured, test_or_benchmark, single_project_citation |
@@ -11,16 +13,21 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 85 | [tuannx/paper-implementations](https://github.com/tuannx/paper-implementations/blob/main/README.md) | [2612.45380](https://arxiv.org/abs/2612.45380) | review | 50 | 100 | 1 | prominent, implementation, implementation_with_code |
 | 85 | [sunrainyg/RandOpt](https://github.com/sunrainyg/RandOpt/blob/main/README.md) | [2603.12228](https://arxiv.org/abs/2603.12228) | review | 50 | 91 | 0 | prominent, structured, single_project_citation |
 | 85 | [sail-sg/oat](https://github.com/sail-sg/oat/blob/main/README.md) | [2411.01493](https://arxiv.org/abs/2411.01493) | review | 100 | 16 | 0 | prominent, test_or_benchmark, paper_badge |
+| 85 | [liziniu/GEM](https://github.com/liziniu/GEM/blob/master/README.md) | [2408.16673](https://arxiv.org/abs/2408.16673) | review | 75 | 0 | 0 | implementation, test_or_benchmark, implementation_with_code |
 | 85 | [leduckhai/Sentiment-Reasoning](https://github.com/leduckhai/Sentiment-Reasoning/blob/master/README.md) | [2407.21054](https://arxiv.org/abs/2407.21054) | review | 50 | 10 | 0 | prominent, structured, single_project_citation |
 | 85 | [lasgroup/SDPO](https://github.com/lasgroup/SDPO/blob/main/README.md) | [2601.20802](https://arxiv.org/abs/2601.20802) | review | 100 | 55 | 0 | implementation, test_or_benchmark, implementation_with_code |
 | 85 | [eqimp/hogwild_llm](https://github.com/eqimp/hogwild_llm/blob/main/README.md) | [2504.06261](https://arxiv.org/abs/2504.06261) | review | 50 | 0 | 0 | prominent, structured, single_project_citation |
 | 85 | [clement-bonnet/lpn](https://github.com/clement-bonnet/lpn/blob/main/README.md) | [2411.08706](https://arxiv.org/abs/2411.08706) | review | 75 | 0 | 0 | prominent, structured, single_project_citation |
+| 85 | [anchen1011/FireAct](https://github.com/anchen1011/FireAct/blob/main/README.md) | [2310.05915](https://arxiv.org/abs/2310.05915) | review | 50 | 0 | 0 | prominent, implementation, implementation_with_code |
 | 85 | [TIGER-AI-Lab/StructLM](https://github.com/TIGER-AI-Lab/StructLM/blob/main/README.md) | [2402.16671](https://arxiv.org/abs/2402.16671) | review | 50 | 0 | 0 | prominent, implementation, implementation_with_code |
 | 85 | [StartLuxLabs/StartLux-Decision](https://github.com/StartLuxLabs/StartLux-Decision/blob/main/README.md) | [2610.17309](https://arxiv.org/abs/2610.17309) | review | 100 | 99 | 0 | structured, test_or_benchmark, single_project_citation |
 | 85 | [NVlabs/alpamayo](https://github.com/NVlabs/alpamayo/blob/main/README.md) | [2511.00088](https://arxiv.org/abs/2511.00088) | review | 100 | 72 | 0 | prominent, test_or_benchmark, paper_badge |
+| 85 | [BaohaoLiao/RSD](https://github.com/BaohaoLiao/RSD/blob/main/README.md) | [2501.19324](https://arxiv.org/abs/2501.19324) | review | 50 | 0 | 0 | prominent, structured, single_project_citation |
 | 75 | [zjunlp/LightThinker](https://github.com/zjunlp/LightThinker/blob/main/README.md) | [2502.15589](https://arxiv.org/abs/2502.15589) | review | 50 | 52 | 0 | prominent, paper_badge |
 | 75 | [zhenyi4/codi](https://github.com/zhenyi4/codi/blob/main/README.md) | [2502.21074](https://arxiv.org/abs/2502.21074) | review | 50 | 5 | 0 | prominent, official, implementation |
+| 75 | [zai-org/GLM-V](https://github.com/zai-org/GLM-V/blob/main/README.md) | [2507.01006](https://arxiv.org/abs/2507.01006) | review | 50 | 87 | 0 | implementation, implementation_with_code |
 | 75 | [yifanzhang-pro/AutoMathText](https://github.com/yifanzhang-pro/AutoMathText/blob/master/README.md) | [2402.07625](https://arxiv.org/abs/2402.07625) | review | 50 | 0 | 0 | prominent, official, implementation |
+| 75 | [uclaml/Rephrase-and-Respond](https://github.com/uclaml/Rephrase-and-Respond/blob/main/README.md) | [2311.04205](https://arxiv.org/abs/2311.04205) | review | 50 | 0 | 0 | implementation, implementation_with_code |
 | 75 | [turningpoint-ai/VisualThinker-R1-Zero](https://github.com/turningpoint-ai/VisualThinker-R1-Zero/blob/main/README.md) | [2501.12948](https://arxiv.org/abs/2501.12948) | review | 50 | 0 | 0 | prominent, paper_badge |
 | 75 | [tuannx/paper-implementations](https://github.com/tuannx/paper-implementations/blob/main/papers/2612.45373-cascade-router-sim/README.md) | [2612.45373](https://arxiv.org/abs/2612.45373) | review | 50 | 100 | 1 | official, implementation |
 | 75 | [stepfun-ai/Step1X-Edit](https://github.com/stepfun-ai/Step1X-Edit/blob/main/README.md) | [2511.22625](https://arxiv.org/abs/2511.22625) | review | 50 | 39 | 0 | prominent, paper_badge |
@@ -29,6 +36,7 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 75 | [sapientinc/HRM](https://github.com/sapientinc/HRM/blob/main/README.md) | [2506.21734](https://arxiv.org/abs/2506.21734) | review | 50 | 32 | 0 | structured, single_project_citation |
 | 75 | [meta-prompting/meta-prompting](https://github.com/meta-prompting/meta-prompting/blob/main/README.md) | [2311.11482](https://arxiv.org/abs/2311.11482) | review | 50 | 63 | 0 | prominent, paper_badge |
 | 75 | [mbzuai-oryx/Awesome-LLM-Post-training](https://github.com/mbzuai-oryx/Awesome-LLM-Post-training/blob/main/README.md) | [2501.01904](https://arxiv.org/abs/2501.01904) | review | 50 | 71 | 0 | implementation, implementation_with_code |
+| 75 | [madaan/self-refine](https://github.com/madaan/self-refine/blob/main/README.md) | [2303.17651](https://arxiv.org/abs/2303.17651) | review | 50 | 0 | 0 | structured, single_project_citation |
 | 75 | [iiis-ai/cumulative-reasoning](https://github.com/iiis-ai/cumulative-reasoning/blob/main/README.md) | [2308.04371](https://arxiv.org/abs/2308.04371) | review | 50 | 0 | 0 | prominent, paper_badge |
 | 75 | [hustvl/AlphaDrive](https://github.com/hustvl/AlphaDrive/blob/main/README.md) | [2503.07608](https://arxiv.org/abs/2503.07608) | review | 50 | 0 | 0 | structured, single_project_citation |
 | 75 | [bowang-lab/BioReason](https://github.com/bowang-lab/BioReason/blob/main/README.md) | [2505.23579](https://arxiv.org/abs/2505.23579) | review | 75 | 94 | 0 | structured, single_project_citation |
@@ -37,12 +45,24 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 75 | [allenai/document-qa](https://github.com/allenai/document-qa/blob/master/README.md) | [1710.10723](https://arxiv.org/abs/1710.10723) | review | 50 | 0 | 1 | prominent, project_paper |
 | 75 | [allenai/ai2thor](https://github.com/allenai/ai2thor/blob/main/README.md) | [1712.05474](https://arxiv.org/abs/1712.05474) | review | 75 | 0 | 1 | prominent, paper_badge |
 | 75 | [alexiglad/EBT](https://github.com/alexiglad/EBT/blob/main/README.md) | [2507.02092](https://arxiv.org/abs/2507.02092) | review | 50 | 37 | 0 | structured, single_project_citation |
+| 75 | [WooooDyy/LLM-Reverse-Curriculum-RL](https://github.com/WooooDyy/LLM-Reverse-Curriculum-RL/blob/master/README.md) | [2402.05808](https://arxiv.org/abs/2402.05808) | review | 50 | 0 | 0 | structured, single_project_citation |
 | 75 | [UCSC-VLAA/MedReason](https://github.com/UCSC-VLAA/MedReason/blob/main/README.md) | [2504.00993](https://arxiv.org/abs/2504.00993) | review | 50 | 90 | 0 | structured, single_project_citation |
+| 75 | [TIGER-AI-Lab/MAmmoTH](https://github.com/TIGER-AI-Lab/MAmmoTH/blob/main/README.md) | [2309.05653](https://arxiv.org/abs/2309.05653) | review | 50 | 0 | 0 | prominent, project_paper |
 | 75 | [RUC-NLPIR/Search-o1](https://github.com/RUC-NLPIR/Search-o1/blob/main/README.md) | [2504.21776](https://arxiv.org/abs/2504.21776) | review | 50 | 0 | 0 | prominent, paper_badge |
+| 75 | [RManLuo/ChatRule](https://github.com/RManLuo/ChatRule/blob/master/README.md) | [2309.01538](https://arxiv.org/abs/2309.01538) | review | 50 | 0 | 0 | prominent, official, implementation |
 | 75 | [PRIME-RL/TTRL](https://github.com/PRIME-RL/TTRL/blob/main/README.md) | [2504.16084](https://arxiv.org/abs/2504.16084) | review | 50 | 35 | 0 | prominent, paper_badge |
 | 75 | [PRIME-RL/SimpleVLA-RL](https://github.com/PRIME-RL/SimpleVLA-RL/blob/main/README.md) | [2509.09674](https://arxiv.org/abs/2509.09674) | review | 50 | 11 | 0 | prominent, paper_badge |
 | 75 | [PRIME-RL/PRIME](https://github.com/PRIME-RL/PRIME/blob/main/README.md) | [2502.01456](https://arxiv.org/abs/2502.01456) | review | 50 | 0 | 0 | prominent, paper_badge |
 | 75 | [PRIME-RL/Entropy-Mechanism-of-RL](https://github.com/PRIME-RL/Entropy-Mechanism-of-RL/blob/main/README.md) | [2505.22617](https://arxiv.org/abs/2505.22617) | review | 50 | 0 | 0 | prominent, paper_badge |
+| 75 | [NVlabs/qerl](https://github.com/NVlabs/qerl/blob/main/README.md) | [2510.11696](https://arxiv.org/abs/2510.11696) | review | 75 | 89 | 0 | prominent, paper_badge |
+| 75 | [NVlabs/alpamayo1.5](https://github.com/NVlabs/alpamayo1.5/blob/main/README.md) | [2511.00088](https://arxiv.org/abs/2511.00088) | review | 100 | 72 | 0 | test_or_benchmark, project_paper |
+| 75 | [NVlabs/NFT](https://github.com/NVlabs/NFT/blob/main/README.md) | [2505.18116](https://arxiv.org/abs/2505.18116) | review | 50 | 0 | 0 | prominent, paper_badge |
+| 75 | [NVlabs/GDPO](https://github.com/NVlabs/GDPO/blob/main/README.md) | [2601.05242](https://arxiv.org/abs/2601.05242) | review | 50 | 44 | 0 | structured, single_project_citation |
+| 75 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.26220](https://arxiv.org/abs/2612.26220) | review | 75 | 100 | 0 | implementation, implementation_with_code |
+| 75 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.40535](https://arxiv.org/abs/2611.40535) | review | 75 | 100 | 0 | implementation, implementation_with_code |
+| 75 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.34276](https://arxiv.org/abs/2611.34276) | review | 75 | 100 | 0 | implementation, implementation_with_code |
+| 75 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2607.13491](https://arxiv.org/abs/2607.13491) | review | 75 | 100 | 0 | implementation, implementation_with_code |
+| 75 | [HKUNLP/diffusion-vs-ar](https://github.com/HKUNLP/diffusion-vs-ar/blob/main/README.md) | [2410.14157](https://arxiv.org/abs/2410.14157) | review | 50 | 0 | 0 | implementation, implementation_with_code |
 | 75 | [GAIR-NLP/OctoThinker](https://github.com/GAIR-NLP/OctoThinker/blob/main/README.md) | [2506.20512](https://arxiv.org/abs/2506.20512) | review | 50 | 0 | 0 | prominent, paper_badge |
 | 75 | [DataArcTech/SQL-R1](https://github.com/DataArcTech/SQL-R1/blob/main/README.md) | [2504.08600](https://arxiv.org/abs/2504.08600) | review | 75 | 0 | 0 | prominent, paper_badge |
 | 75 | [BaiShuanghao/my_arXiv_daily](https://github.com/BaiShuanghao/my_arXiv_daily/blob/main/README.md) | [2612.39846](https://arxiv.org/abs/2612.39846) | review | 50 | 100 | 1 | implementation, implementation_with_code |
@@ -54,6 +74,7 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 65 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2409.18786](https://arxiv.org/abs/2409.18786) | review | 50 | 98 | 0 | project_paper |
 | 35 | [DavidZWZ/Awesome-RAG-Reasoning](https://github.com/DavidZWZ/Awesome-RAG-Reasoning/blob/main/README.md) | [2507.09477](https://arxiv.org/abs/2507.09477) | verify code | 25 | 60 | 0 | prominent, implementation |
 | 25 | [zchoi/Awesome-Post-Training-for-MLLMs](https://github.com/zchoi/Awesome-Post-Training-for-MLLMs/blob/main/README.md) | [2612.41437](https://arxiv.org/abs/2612.41437) | verify code | 25 | 100 | 0 | implementation |
+| 25 | [tmlr-group/AlphaApollo](https://github.com/tmlr-group/AlphaApollo/blob/main/CITATION.cff) | [2510.06261](https://arxiv.org/abs/2510.06261) | review | 100 | 95 | 0 | structured, test_or_benchmark |
 | 25 | [shure-dev/Awesome-LLM-Papers-Comprehensive-Topics](https://github.com/shure-dev/Awesome-LLM-Papers-Comprehensive-Topics/blob/main/README.md) | [2305.19352](https://arxiv.org/abs/2305.19352) | verify code | 25 | 0 | 0 | implementation |
 | 25 | [reasoning-survey/Awesome-Reasoning-Foundation-Models](https://github.com/reasoning-survey/Awesome-Reasoning-Foundation-Models/blob/main/README.md) | [2411.12498](https://arxiv.org/abs/2411.12498) | verify code | 25 | 71 | 0 | implementation |
 | 25 | [reasoning-survey/Awesome-Reasoning-Foundation-Models](https://github.com/reasoning-survey/Awesome-Reasoning-Foundation-Models/blob/main/README.md) | [2308.07336](https://arxiv.org/abs/2308.07336) | verify code | 25 | 71 | 0 | implementation |
@@ -85,7 +106,10 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 15 | [RUC-NLPIR/WebThinker](https://github.com/RUC-NLPIR/WebThinker/blob/main/README.md) | [2504.21776](https://arxiv.org/abs/2504.21776) | review | 50 | 3 | 0 | structured |
 | 15 | [RUC-NLPIR/Search-o1](https://github.com/RUC-NLPIR/Search-o1/blob/main/README.md) | [2501.05366](https://arxiv.org/abs/2501.05366) | review | 50 | 0 | 0 | structured |
 | 15 | [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent/blob/main/README.md) | [2510.21618](https://arxiv.org/abs/2510.21618) | review | 50 | 35 | 0 | structured |
+| 15 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.21644](https://arxiv.org/abs/2612.21644) | review | 75 | 100 | 0 | structured |
 | 15 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/CITATION.bib) | [2407.14507](https://arxiv.org/abs/2407.14507) | review | 50 | 98 | 0 | structured |
+| 10 | [zou-group/sirius](https://github.com/zou-group/sirius/blob/main/README.md) | [2502.04780](https://arxiv.org/abs/2502.04780) | review | 50 | 2 | 0 | prominent |
+| 10 | [zjunlp/KnowAgent](https://github.com/zjunlp/KnowAgent/blob/main/README.md) | [2403.03101](https://arxiv.org/abs/2403.03101) | review | 50 | 0 | 0 | prominent |
 | 10 | [zjunlp/EasyInstruct](https://github.com/zjunlp/EasyInstruct/blob/main/README.md) | [2402.03049](https://arxiv.org/abs/2402.03049) | review | 75 | 0 | 0 | prominent |
 | 10 | [zjunlp/EasyInstruct](https://github.com/zjunlp/EasyInstruct/blob/main/README.md) | [2308.15452](https://arxiv.org/abs/2308.15452) | review | 75 | 0 | 0 | prominent |
 | 10 | [ysymyth/ReAct](https://github.com/ysymyth/ReAct/blob/master/README.md) | [2210.03629](https://arxiv.org/abs/2210.03629) | review | 50 | 0 | 0 | prominent |
@@ -94,6 +118,7 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 10 | [tyler-romero/microR1](https://github.com/tyler-romero/microR1/blob/main/README.md) | [2402.03300](https://arxiv.org/abs/2402.03300) | review | 75 | 63 | 0 | test_or_benchmark |
 | 10 | [tyler-romero/microR1](https://github.com/tyler-romero/microR1/blob/main/README.md) | [1909.08593](https://arxiv.org/abs/1909.08593) | review | 75 | 63 | 0 | test_or_benchmark |
 | 10 | [tyler-romero/microR1](https://github.com/tyler-romero/microR1/blob/main/README.md) | [1707.06347](https://arxiv.org/abs/1707.06347) | review | 75 | 63 | 0 | test_or_benchmark |
+| 10 | [sileod/reasoning-core](https://github.com/sileod/reasoning-core/blob/main/README.md) | [2608.05148](https://arxiv.org/abs/2608.05148) | review | 100 | 99 | 0 | test_or_benchmark |
 | 10 | [shure-dev/Awesome-LLM-Papers-Comprehensive-Topics](https://github.com/shure-dev/Awesome-LLM-Papers-Comprehensive-Topics/blob/main/README.md) | [2404.07973](https://arxiv.org/abs/2404.07973) | verify code | 25 | 0 | 0 | prominent |
 | 10 | [shure-dev/Awesome-LLM-Papers-Comprehensive-Topics](https://github.com/shure-dev/Awesome-LLM-Papers-Comprehensive-Topics/blob/main/README.md) | [2402.03570](https://arxiv.org/abs/2402.03570) | verify code | 25 | 0 | 0 | prominent |
 | 10 | [shure-dev/Awesome-LLM-Papers-Comprehensive-Topics](https://github.com/shure-dev/Awesome-LLM-Papers-Comprehensive-Topics/blob/main/README.md) | [2312.00784](https://arxiv.org/abs/2312.00784) | verify code | 25 | 0 | 0 | prominent |
@@ -114,6 +139,7 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 10 | [ekonwang/GeoVista](https://github.com/ekonwang/GeoVista/blob/master/README.md) | [2011.12172](https://arxiv.org/abs/2011.12172) | review | 100 | 88 | 0 | test_or_benchmark |
 | 10 | [ekonwang/GeoVista](https://github.com/ekonwang/GeoVista/blob/master/README.md) | [2004.01804](https://arxiv.org/abs/2004.01804) | review | 100 | 88 | 0 | test_or_benchmark |
 | 10 | [ekonwang/GeoVista](https://github.com/ekonwang/GeoVista/blob/master/README.md) | [1705.04838](https://arxiv.org/abs/1705.04838) | review | 100 | 88 | 0 | test_or_benchmark |
+| 10 | [diagram-of-thought/diagram-of-thought](https://github.com/diagram-of-thought/diagram-of-thought/blob/main/README.md) | [2409.10038](https://arxiv.org/abs/2409.10038) | verify code | 25 | 43 | 0 | prominent |
 | 10 | [ccclyu/awesome-deeplogic](https://github.com/ccclyu/awesome-deeplogic/blob/master/README.md) | [2309.13339](https://arxiv.org/abs/2309.13339) | verify code | 25 | 0 | 0 | prominent |
 | 10 | [ccclyu/awesome-deeplogic](https://github.com/ccclyu/awesome-deeplogic/blob/master/README.md) | [2012.08790](https://arxiv.org/abs/2012.08790) | verify code | 25 | 0 | 0 | prominent |
 | 10 | [ccclyu/awesome-deeplogic](https://github.com/ccclyu/awesome-deeplogic/blob/master/README.md) | [2010.06727](https://arxiv.org/abs/2010.06727) | verify code | 25 | 0 | 0 | prominent |
@@ -135,6 +161,7 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 10 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2403.14624](https://arxiv.org/abs/2403.14624) | verify code | 25 | 0 | 0 | prominent |
 | 10 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2402.14804](https://arxiv.org/abs/2402.14804) | verify code | 25 | 0 | 0 | prominent |
 | 10 | [Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks](https://github.com/Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks/blob/main/README.md) | [2310.02255](https://arxiv.org/abs/2310.02255) | verify code | 25 | 0 | 0 | prominent |
+| 10 | [TianHongZXY/CoRe](https://github.com/TianHongZXY/CoRe/blob/main/README.md) | [2210.16257](https://arxiv.org/abs/2210.16257) | review | 50 | 0 | 0 | prominent |
 | 10 | [PRIME-RL/TTRL](https://github.com/PRIME-RL/TTRL/blob/main/README.md) | [2603.08660](https://arxiv.org/abs/2603.08660) | review | 50 | 35 | 0 | prominent |
 | 10 | [OpenBioLink/ThoughtSource](https://github.com/OpenBioLink/ThoughtSource/blob/main/README.md) | [2305.02897](https://arxiv.org/abs/2305.02897) | review | 50 | 0 | 0 | prominent |
 | 10 | [OpenBioLink/ThoughtSource](https://github.com/OpenBioLink/ThoughtSource/blob/main/README.md) | [2301.11596](https://arxiv.org/abs/2301.11596) | review | 50 | 0 | 0 | prominent |
@@ -143,6 +170,14 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 10 | [OpenBioLink/ThoughtSource](https://github.com/OpenBioLink/ThoughtSource/blob/main/README.md) | [1811.00937](https://arxiv.org/abs/1811.00937) | review | 50 | 0 | 0 | prominent |
 | 10 | [NVlabs/alpamayo-coc-autolabeler](https://github.com/NVlabs/alpamayo-coc-autolabeler/blob/main/README.md) | [2511.00088](https://arxiv.org/abs/2511.00088) | review | 100 | 94 | 0 | test_or_benchmark |
 | 10 | [NVlabs/RLP](https://github.com/NVlabs/RLP/blob/main/README.md) | [2510.01265](https://arxiv.org/abs/2510.01265) | verify code | 25 | 16 | 0 | prominent |
+| 10 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.13385](https://arxiv.org/abs/2612.13385) | review | 75 | 100 | 0 | prominent |
+| 10 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2510.25741](https://arxiv.org/abs/2510.25741) | review | 75 | 100 | 0 | prominent |
+| 10 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2510.24824](https://arxiv.org/abs/2510.24824) | review | 75 | 100 | 0 | prominent |
+| 10 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2510.04871](https://arxiv.org/abs/2510.04871) | review | 75 | 100 | 0 | prominent |
+| 10 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2506.21734](https://arxiv.org/abs/2506.21734) | review | 75 | 100 | 0 | prominent |
+| 10 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2502.05171](https://arxiv.org/abs/2502.05171) | review | 75 | 100 | 0 | prominent |
+| 10 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2412.06769](https://arxiv.org/abs/2412.06769) | review | 75 | 100 | 0 | prominent |
+| 10 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [1807.03819](https://arxiv.org/abs/1807.03819) | review | 75 | 100 | 0 | prominent |
 | 10 | [Hoar012/Awesome-Multimodal-Embodied-AI](https://github.com/Hoar012/Awesome-Multimodal-Embodied-AI/blob/main/README.md) | [2608.24042](https://arxiv.org/abs/2608.24042) | verify code | 25 | 99 | 0 | prominent |
 | 10 | [Hoar012/Awesome-Multimodal-Embodied-AI](https://github.com/Hoar012/Awesome-Multimodal-Embodied-AI/blob/main/README.md) | [2607.01111](https://arxiv.org/abs/2607.01111) | verify code | 25 | 99 | 0 | prominent |
 | 10 | [Hoar012/Awesome-Multimodal-Embodied-AI](https://github.com/Hoar012/Awesome-Multimodal-Embodied-AI/blob/main/README.md) | [2606.09303](https://arxiv.org/abs/2606.09303) | verify code | 25 | 99 | 0 | prominent |
@@ -1461,6 +1496,9 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 0 | [mbzuai-oryx/Awesome-LLM-Post-training](https://github.com/mbzuai-oryx/Awesome-LLM-Post-training/blob/main/README.md) | [2207.14000](https://arxiv.org/abs/2207.14000) | review | 50 | 71 | 0 |  |
 | 0 | [mbzuai-oryx/Awesome-LLM-Post-training](https://github.com/mbzuai-oryx/Awesome-LLM-Post-training/blob/main/README.md) | [2206.02336](https://arxiv.org/abs/2206.02336) | review | 50 | 71 | 0 |  |
 | 0 | [mbzuai-oryx/Awesome-LLM-Post-training](https://github.com/mbzuai-oryx/Awesome-LLM-Post-training/blob/main/README.md) | [2203.02155](https://arxiv.org/abs/2203.02155) | review | 50 | 71 | 0 |  |
+| 0 | [debjitpaul/refiner](https://github.com/debjitpaul/refiner/blob/main/README.md) | [2210.01241](https://arxiv.org/abs/2210.01241) | review | 50 | 16 | 0 |  |
+| 0 | [debjitpaul/refiner](https://github.com/debjitpaul/refiner/blob/main/README.md) | [2106.09685](https://arxiv.org/abs/2106.09685) | review | 50 | 16 | 0 |  |
+| 0 | [debjitpaul/refiner](https://github.com/debjitpaul/refiner/blob/main/README.md) | [2103.07191](https://arxiv.org/abs/2103.07191) | review | 50 | 16 | 0 |  |
 | 0 | [ccclyu/awesome-deeplogic](https://github.com/ccclyu/awesome-deeplogic/blob/master/README.md) | [2210.02671](https://arxiv.org/abs/2210.02671) | verify code | 25 | 0 | 0 |  |
 | 0 | [ccclyu/awesome-deeplogic](https://github.com/ccclyu/awesome-deeplogic/blob/master/README.md) | [2203.04857](https://arxiv.org/abs/2203.04857) | verify code | 25 | 0 | 0 |  |
 | 0 | [ccclyu/awesome-deeplogic](https://github.com/ccclyu/awesome-deeplogic/blob/master/README.md) | [2006.13155](https://arxiv.org/abs/2006.13155) | verify code | 25 | 0 | 0 |  |
@@ -1800,6 +1838,423 @@ Scores prioritize inspection. Confirm visible attribution and usable software be
 | 0 | [NJUAgent/Awesome-LLM-Reasoning-with-NeSy](https://github.com/NJUAgent/Awesome-LLM-Reasoning-with-NeSy/blob/main/README.md) | [1808.07980](https://arxiv.org/abs/1808.07980) | verify code | 25 | 0 | 0 |  |
 | 0 | [NJUAgent/Awesome-LLM-Reasoning-with-NeSy](https://github.com/NJUAgent/Awesome-LLM-Reasoning-with-NeSy/blob/main/README.md) | [1805.10872](https://arxiv.org/abs/1805.10872) | verify code | 25 | 0 | 0 |  |
 | 0 | [NJUAgent/Awesome-LLM-Reasoning-with-NeSy](https://github.com/NJUAgent/Awesome-LLM-Reasoning-with-NeSy/blob/main/README.md) | [1711.04574](https://arxiv.org/abs/1711.04574) | verify code | 25 | 0 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.44685](https://arxiv.org/abs/2612.44685) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.44595](https://arxiv.org/abs/2612.44595) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.44397](https://arxiv.org/abs/2612.44397) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.44395](https://arxiv.org/abs/2612.44395) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.43807](https://arxiv.org/abs/2612.43807) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.43564](https://arxiv.org/abs/2612.43564) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.43392](https://arxiv.org/abs/2612.43392) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.43344](https://arxiv.org/abs/2612.43344) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.42720](https://arxiv.org/abs/2612.42720) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.42556](https://arxiv.org/abs/2612.42556) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.41996](https://arxiv.org/abs/2612.41996) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.41726](https://arxiv.org/abs/2612.41726) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.41432](https://arxiv.org/abs/2612.41432) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.41143](https://arxiv.org/abs/2612.41143) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.40991](https://arxiv.org/abs/2612.40991) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.40766](https://arxiv.org/abs/2612.40766) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.40640](https://arxiv.org/abs/2612.40640) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.39723](https://arxiv.org/abs/2612.39723) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.39608](https://arxiv.org/abs/2612.39608) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.39586](https://arxiv.org/abs/2612.39586) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.39531](https://arxiv.org/abs/2612.39531) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.39444](https://arxiv.org/abs/2612.39444) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.38614](https://arxiv.org/abs/2612.38614) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.38583](https://arxiv.org/abs/2612.38583) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.38452](https://arxiv.org/abs/2612.38452) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.37755](https://arxiv.org/abs/2612.37755) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.37545](https://arxiv.org/abs/2612.37545) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.37273](https://arxiv.org/abs/2612.37273) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.36998](https://arxiv.org/abs/2612.36998) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.35519](https://arxiv.org/abs/2612.35519) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.35476](https://arxiv.org/abs/2612.35476) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.35102](https://arxiv.org/abs/2612.35102) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.35043](https://arxiv.org/abs/2612.35043) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.34918](https://arxiv.org/abs/2612.34918) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.34239](https://arxiv.org/abs/2612.34239) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.33832](https://arxiv.org/abs/2612.33832) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.33405](https://arxiv.org/abs/2612.33405) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.33353](https://arxiv.org/abs/2612.33353) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.33003](https://arxiv.org/abs/2612.33003) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.32628](https://arxiv.org/abs/2612.32628) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.32448](https://arxiv.org/abs/2612.32448) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.32260](https://arxiv.org/abs/2612.32260) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.32176](https://arxiv.org/abs/2612.32176) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.32117](https://arxiv.org/abs/2612.32117) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.31836](https://arxiv.org/abs/2612.31836) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.30129](https://arxiv.org/abs/2612.30129) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.28420](https://arxiv.org/abs/2612.28420) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.28220](https://arxiv.org/abs/2612.28220) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.28061](https://arxiv.org/abs/2612.28061) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.26922](https://arxiv.org/abs/2612.26922) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.26865](https://arxiv.org/abs/2612.26865) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.26528](https://arxiv.org/abs/2612.26528) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.26350](https://arxiv.org/abs/2612.26350) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.26327](https://arxiv.org/abs/2612.26327) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.26055](https://arxiv.org/abs/2612.26055) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.25599](https://arxiv.org/abs/2612.25599) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.24815](https://arxiv.org/abs/2612.24815) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.24497](https://arxiv.org/abs/2612.24497) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.24410](https://arxiv.org/abs/2612.24410) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.24034](https://arxiv.org/abs/2612.24034) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.23966](https://arxiv.org/abs/2612.23966) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.23876](https://arxiv.org/abs/2612.23876) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.23492](https://arxiv.org/abs/2612.23492) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.22671](https://arxiv.org/abs/2612.22671) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.22025](https://arxiv.org/abs/2612.22025) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.21667](https://arxiv.org/abs/2612.21667) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.21564](https://arxiv.org/abs/2612.21564) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.19518](https://arxiv.org/abs/2612.19518) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.18672](https://arxiv.org/abs/2612.18672) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.15467](https://arxiv.org/abs/2612.15467) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.15131](https://arxiv.org/abs/2612.15131) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.15005](https://arxiv.org/abs/2612.15005) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.14915](https://arxiv.org/abs/2612.14915) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.14712](https://arxiv.org/abs/2612.14712) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.14519](https://arxiv.org/abs/2612.14519) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.12889](https://arxiv.org/abs/2612.12889) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.12575](https://arxiv.org/abs/2612.12575) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.12494](https://arxiv.org/abs/2612.12494) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.12434](https://arxiv.org/abs/2612.12434) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.12433](https://arxiv.org/abs/2612.12433) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.12385](https://arxiv.org/abs/2612.12385) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.12107](https://arxiv.org/abs/2612.12107) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.11715](https://arxiv.org/abs/2612.11715) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.11533](https://arxiv.org/abs/2612.11533) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.11435](https://arxiv.org/abs/2612.11435) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.10918](https://arxiv.org/abs/2612.10918) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.10865](https://arxiv.org/abs/2612.10865) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.10823](https://arxiv.org/abs/2612.10823) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.10513](https://arxiv.org/abs/2612.10513) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.10208](https://arxiv.org/abs/2612.10208) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.10105](https://arxiv.org/abs/2612.10105) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.09976](https://arxiv.org/abs/2612.09976) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.09641](https://arxiv.org/abs/2612.09641) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.09421](https://arxiv.org/abs/2612.09421) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.09152](https://arxiv.org/abs/2612.09152) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.09015](https://arxiv.org/abs/2612.09015) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.08874](https://arxiv.org/abs/2612.08874) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.08401](https://arxiv.org/abs/2612.08401) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.07682](https://arxiv.org/abs/2612.07682) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.07173](https://arxiv.org/abs/2612.07173) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.07005](https://arxiv.org/abs/2612.07005) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.06928](https://arxiv.org/abs/2612.06928) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.06822](https://arxiv.org/abs/2612.06822) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.06444](https://arxiv.org/abs/2612.06444) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.06316](https://arxiv.org/abs/2612.06316) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.06303](https://arxiv.org/abs/2612.06303) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.05083](https://arxiv.org/abs/2612.05083) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.04683](https://arxiv.org/abs/2612.04683) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.03907](https://arxiv.org/abs/2612.03907) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.03418](https://arxiv.org/abs/2612.03418) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.03196](https://arxiv.org/abs/2612.03196) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.03102](https://arxiv.org/abs/2612.03102) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.03067](https://arxiv.org/abs/2612.03067) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.02990](https://arxiv.org/abs/2612.02990) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.02451](https://arxiv.org/abs/2612.02451) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.02425](https://arxiv.org/abs/2612.02425) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.01625](https://arxiv.org/abs/2612.01625) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2612.00989](https://arxiv.org/abs/2612.00989) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.41903](https://arxiv.org/abs/2611.41903) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.41582](https://arxiv.org/abs/2611.41582) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.41178](https://arxiv.org/abs/2611.41178) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.40948](https://arxiv.org/abs/2611.40948) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.40542](https://arxiv.org/abs/2611.40542) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.39694](https://arxiv.org/abs/2611.39694) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.39477](https://arxiv.org/abs/2611.39477) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.39471](https://arxiv.org/abs/2611.39471) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.39287](https://arxiv.org/abs/2611.39287) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.38273](https://arxiv.org/abs/2611.38273) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.38227](https://arxiv.org/abs/2611.38227) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.37814](https://arxiv.org/abs/2611.37814) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.37142](https://arxiv.org/abs/2611.37142) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.36567](https://arxiv.org/abs/2611.36567) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.36219](https://arxiv.org/abs/2611.36219) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.35881](https://arxiv.org/abs/2611.35881) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.35712](https://arxiv.org/abs/2611.35712) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.34492](https://arxiv.org/abs/2611.34492) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.33962](https://arxiv.org/abs/2611.33962) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.33722](https://arxiv.org/abs/2611.33722) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.32452](https://arxiv.org/abs/2611.32452) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.32175](https://arxiv.org/abs/2611.32175) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.31977](https://arxiv.org/abs/2611.31977) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.31939](https://arxiv.org/abs/2611.31939) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.31513](https://arxiv.org/abs/2611.31513) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.31481](https://arxiv.org/abs/2611.31481) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.31154](https://arxiv.org/abs/2611.31154) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.31094](https://arxiv.org/abs/2611.31094) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.31015](https://arxiv.org/abs/2611.31015) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.30581](https://arxiv.org/abs/2611.30581) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.30480](https://arxiv.org/abs/2611.30480) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.30205](https://arxiv.org/abs/2611.30205) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.29704](https://arxiv.org/abs/2611.29704) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.29180](https://arxiv.org/abs/2611.29180) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.29171](https://arxiv.org/abs/2611.29171) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.28971](https://arxiv.org/abs/2611.28971) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.28808](https://arxiv.org/abs/2611.28808) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.28603](https://arxiv.org/abs/2611.28603) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.28575](https://arxiv.org/abs/2611.28575) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.27962](https://arxiv.org/abs/2611.27962) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.27610](https://arxiv.org/abs/2611.27610) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.26752](https://arxiv.org/abs/2611.26752) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.26275](https://arxiv.org/abs/2611.26275) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.25595](https://arxiv.org/abs/2611.25595) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.25369](https://arxiv.org/abs/2611.25369) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.25210](https://arxiv.org/abs/2611.25210) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.24576](https://arxiv.org/abs/2611.24576) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.24301](https://arxiv.org/abs/2611.24301) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.24001](https://arxiv.org/abs/2611.24001) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.22757](https://arxiv.org/abs/2611.22757) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.22737](https://arxiv.org/abs/2611.22737) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.22728](https://arxiv.org/abs/2611.22728) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.22426](https://arxiv.org/abs/2611.22426) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.21921](https://arxiv.org/abs/2611.21921) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.21608](https://arxiv.org/abs/2611.21608) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.20404](https://arxiv.org/abs/2611.20404) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.19827](https://arxiv.org/abs/2611.19827) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.19649](https://arxiv.org/abs/2611.19649) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.19446](https://arxiv.org/abs/2611.19446) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.17495](https://arxiv.org/abs/2611.17495) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.16265](https://arxiv.org/abs/2611.16265) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.14947](https://arxiv.org/abs/2611.14947) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.13378](https://arxiv.org/abs/2611.13378) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.12293](https://arxiv.org/abs/2611.12293) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.10423](https://arxiv.org/abs/2611.10423) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.08977](https://arxiv.org/abs/2611.08977) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.07226](https://arxiv.org/abs/2611.07226) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.05234](https://arxiv.org/abs/2611.05234) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2611.04663](https://arxiv.org/abs/2611.04663) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.35556](https://arxiv.org/abs/2610.35556) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.35544](https://arxiv.org/abs/2610.35544) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.35229](https://arxiv.org/abs/2610.35229) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.34639](https://arxiv.org/abs/2610.34639) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.34563](https://arxiv.org/abs/2610.34563) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.34427](https://arxiv.org/abs/2610.34427) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.34173](https://arxiv.org/abs/2610.34173) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.34157](https://arxiv.org/abs/2610.34157) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.33517](https://arxiv.org/abs/2610.33517) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.33360](https://arxiv.org/abs/2610.33360) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.32492](https://arxiv.org/abs/2610.32492) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.32246](https://arxiv.org/abs/2610.32246) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.31633](https://arxiv.org/abs/2610.31633) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.30824](https://arxiv.org/abs/2610.30824) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.30128](https://arxiv.org/abs/2610.30128) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.30066](https://arxiv.org/abs/2610.30066) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.28871](https://arxiv.org/abs/2610.28871) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.28540](https://arxiv.org/abs/2610.28540) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.28498](https://arxiv.org/abs/2610.28498) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.28489](https://arxiv.org/abs/2610.28489) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.28339](https://arxiv.org/abs/2610.28339) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.27559](https://arxiv.org/abs/2610.27559) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.26747](https://arxiv.org/abs/2610.26747) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.26666](https://arxiv.org/abs/2610.26666) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.26030](https://arxiv.org/abs/2610.26030) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.25998](https://arxiv.org/abs/2610.25998) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.25646](https://arxiv.org/abs/2610.25646) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.25612](https://arxiv.org/abs/2610.25612) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.25086](https://arxiv.org/abs/2610.25086) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.25004](https://arxiv.org/abs/2610.25004) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.24998](https://arxiv.org/abs/2610.24998) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.24135](https://arxiv.org/abs/2610.24135) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.23036](https://arxiv.org/abs/2610.23036) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.22924](https://arxiv.org/abs/2610.22924) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.22796](https://arxiv.org/abs/2610.22796) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.22075](https://arxiv.org/abs/2610.22075) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.21594](https://arxiv.org/abs/2610.21594) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.21182](https://arxiv.org/abs/2610.21182) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.19768](https://arxiv.org/abs/2610.19768) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.18649](https://arxiv.org/abs/2610.18649) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.18174](https://arxiv.org/abs/2610.18174) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.18127](https://arxiv.org/abs/2610.18127) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.17877](https://arxiv.org/abs/2610.17877) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.16368](https://arxiv.org/abs/2610.16368) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.15218](https://arxiv.org/abs/2610.15218) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.14456](https://arxiv.org/abs/2610.14456) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.14252](https://arxiv.org/abs/2610.14252) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.13106](https://arxiv.org/abs/2610.13106) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.13041](https://arxiv.org/abs/2610.13041) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.12582](https://arxiv.org/abs/2610.12582) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.12448](https://arxiv.org/abs/2610.12448) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.11570](https://arxiv.org/abs/2610.11570) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.11472](https://arxiv.org/abs/2610.11472) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.10996](https://arxiv.org/abs/2610.10996) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.10625](https://arxiv.org/abs/2610.10625) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.10623](https://arxiv.org/abs/2610.10623) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.10381](https://arxiv.org/abs/2610.10381) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.09876](https://arxiv.org/abs/2610.09876) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.09013](https://arxiv.org/abs/2610.09013) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.08830](https://arxiv.org/abs/2610.08830) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.07907](https://arxiv.org/abs/2610.07907) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.07591](https://arxiv.org/abs/2610.07591) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.06949](https://arxiv.org/abs/2610.06949) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.06833](https://arxiv.org/abs/2610.06833) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.06666](https://arxiv.org/abs/2610.06666) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.04198](https://arxiv.org/abs/2610.04198) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.02741](https://arxiv.org/abs/2610.02741) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.02383](https://arxiv.org/abs/2610.02383) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.01981](https://arxiv.org/abs/2610.01981) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.01153](https://arxiv.org/abs/2610.01153) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2610.00673](https://arxiv.org/abs/2610.00673) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.40316](https://arxiv.org/abs/2609.40316) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.40305](https://arxiv.org/abs/2609.40305) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.39967](https://arxiv.org/abs/2609.39967) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.39892](https://arxiv.org/abs/2609.39892) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.39740](https://arxiv.org/abs/2609.39740) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.37432](https://arxiv.org/abs/2609.37432) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.37379](https://arxiv.org/abs/2609.37379) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.36653](https://arxiv.org/abs/2609.36653) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.36636](https://arxiv.org/abs/2609.36636) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.36159](https://arxiv.org/abs/2609.36159) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.35751](https://arxiv.org/abs/2609.35751) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.35748](https://arxiv.org/abs/2609.35748) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.35643](https://arxiv.org/abs/2609.35643) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.34794](https://arxiv.org/abs/2609.34794) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.34218](https://arxiv.org/abs/2609.34218) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.33271](https://arxiv.org/abs/2609.33271) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.33144](https://arxiv.org/abs/2609.33144) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.29812](https://arxiv.org/abs/2609.29812) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.29768](https://arxiv.org/abs/2609.29768) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.28809](https://arxiv.org/abs/2609.28809) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.27373](https://arxiv.org/abs/2609.27373) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.26487](https://arxiv.org/abs/2609.26487) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.25778](https://arxiv.org/abs/2609.25778) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.23033](https://arxiv.org/abs/2609.23033) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.21662](https://arxiv.org/abs/2609.21662) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.21605](https://arxiv.org/abs/2609.21605) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.21383](https://arxiv.org/abs/2609.21383) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.19521](https://arxiv.org/abs/2609.19521) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.19107](https://arxiv.org/abs/2609.19107) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.18176](https://arxiv.org/abs/2609.18176) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.17184](https://arxiv.org/abs/2609.17184) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.16665](https://arxiv.org/abs/2609.16665) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.15160](https://arxiv.org/abs/2609.15160) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.07406](https://arxiv.org/abs/2609.07406) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.03379](https://arxiv.org/abs/2609.03379) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.01924](https://arxiv.org/abs/2609.01924) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2609.01343](https://arxiv.org/abs/2609.01343) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2608.26973](https://arxiv.org/abs/2608.26973) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2608.26556](https://arxiv.org/abs/2608.26556) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2608.18230](https://arxiv.org/abs/2608.18230) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2608.18222](https://arxiv.org/abs/2608.18222) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2608.18171](https://arxiv.org/abs/2608.18171) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2608.17981](https://arxiv.org/abs/2608.17981) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2608.15062](https://arxiv.org/abs/2608.15062) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2608.13987](https://arxiv.org/abs/2608.13987) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2608.13141](https://arxiv.org/abs/2608.13141) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2608.09888](https://arxiv.org/abs/2608.09888) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2608.09444](https://arxiv.org/abs/2608.09444) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2608.08113](https://arxiv.org/abs/2608.08113) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2608.06727](https://arxiv.org/abs/2608.06727) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2608.03624](https://arxiv.org/abs/2608.03624) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2607.27656](https://arxiv.org/abs/2607.27656) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2607.25915](https://arxiv.org/abs/2607.25915) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2607.22083](https://arxiv.org/abs/2607.22083) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2607.20594](https://arxiv.org/abs/2607.20594) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2607.20519](https://arxiv.org/abs/2607.20519) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2607.18553](https://arxiv.org/abs/2607.18553) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2607.17843](https://arxiv.org/abs/2607.17843) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2607.16051](https://arxiv.org/abs/2607.16051) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2607.15456](https://arxiv.org/abs/2607.15456) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2607.15178](https://arxiv.org/abs/2607.15178) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2607.14427](https://arxiv.org/abs/2607.14427) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2607.10681](https://arxiv.org/abs/2607.10681) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2607.00774](https://arxiv.org/abs/2607.00774) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2607.00341](https://arxiv.org/abs/2607.00341) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2606.31779](https://arxiv.org/abs/2606.31779) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2606.29983](https://arxiv.org/abs/2606.29983) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2606.24898](https://arxiv.org/abs/2606.24898) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2606.20737](https://arxiv.org/abs/2606.20737) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2606.18524](https://arxiv.org/abs/2606.18524) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2606.18206](https://arxiv.org/abs/2606.18206) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2606.18023](https://arxiv.org/abs/2606.18023) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2606.17524](https://arxiv.org/abs/2606.17524) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2606.13106](https://arxiv.org/abs/2606.13106) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2606.09357](https://arxiv.org/abs/2606.09357) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2606.06574](https://arxiv.org/abs/2606.06574) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2606.04678](https://arxiv.org/abs/2606.04678) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2606.04438](https://arxiv.org/abs/2606.04438) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2606.01495](https://arxiv.org/abs/2606.01495) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2606.00605](https://arxiv.org/abs/2606.00605) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2605.30757](https://arxiv.org/abs/2605.30757) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2605.30215](https://arxiv.org/abs/2605.30215) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2605.30202](https://arxiv.org/abs/2605.30202) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2605.26797](https://arxiv.org/abs/2605.26797) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2605.26733](https://arxiv.org/abs/2605.26733) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2605.23872](https://arxiv.org/abs/2605.23872) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2605.20670](https://arxiv.org/abs/2605.20670) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2605.18797](https://arxiv.org/abs/2605.18797) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2605.16343](https://arxiv.org/abs/2605.16343) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2605.12466](https://arxiv.org/abs/2605.12466) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2605.11262](https://arxiv.org/abs/2605.11262) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2605.11011](https://arxiv.org/abs/2605.11011) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2605.09165](https://arxiv.org/abs/2605.09165) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2605.07721](https://arxiv.org/abs/2605.07721) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2605.00206](https://arxiv.org/abs/2605.00206) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2604.21254](https://arxiv.org/abs/2604.21254) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2604.21106](https://arxiv.org/abs/2604.21106) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2604.18839](https://arxiv.org/abs/2604.18839) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2604.15259](https://arxiv.org/abs/2604.15259) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2604.12946](https://arxiv.org/abs/2604.12946) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2604.11791](https://arxiv.org/abs/2604.11791) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2604.09870](https://arxiv.org/abs/2604.09870) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2604.09168](https://arxiv.org/abs/2604.09168) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2604.02051](https://arxiv.org/abs/2604.02051) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2603.29057](https://arxiv.org/abs/2603.29057) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2603.21676](https://arxiv.org/abs/2603.21676) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2603.19714](https://arxiv.org/abs/2603.19714) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2603.08391](https://arxiv.org/abs/2603.08391) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2603.01914](https://arxiv.org/abs/2603.01914) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2602.11698](https://arxiv.org/abs/2602.11698) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2602.10520](https://arxiv.org/abs/2602.10520) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2602.10097](https://arxiv.org/abs/2602.10097) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2602.09080](https://arxiv.org/abs/2602.09080) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2602.08864](https://arxiv.org/abs/2602.08864) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2602.07845](https://arxiv.org/abs/2602.07845) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2602.02156](https://arxiv.org/abs/2602.02156) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2601.21582](https://arxiv.org/abs/2601.21582) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2601.10242](https://arxiv.org/abs/2601.10242) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2601.09588](https://arxiv.org/abs/2601.09588) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2512.12880](https://arxiv.org/abs/2512.12880) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2511.21882](https://arxiv.org/abs/2511.21882) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2511.21581](https://arxiv.org/abs/2511.21581) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2511.07384](https://arxiv.org/abs/2511.07384) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2510.15522](https://arxiv.org/abs/2510.15522) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2510.10089](https://arxiv.org/abs/2510.10089) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2510.07739](https://arxiv.org/abs/2510.07739) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2509.23314](https://arxiv.org/abs/2509.23314) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2509.20317](https://arxiv.org/abs/2509.20317) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2509.02350](https://arxiv.org/abs/2509.02350) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2508.00574](https://arxiv.org/abs/2508.00574) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2507.10524](https://arxiv.org/abs/2507.10524) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2507.07996](https://arxiv.org/abs/2507.07996) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2507.06203](https://arxiv.org/abs/2507.06203) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2506.18582](https://arxiv.org/abs/2506.18582) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2505.20674](https://arxiv.org/abs/2505.20674) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2505.19245](https://arxiv.org/abs/2505.19245) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2505.18454](https://arxiv.org/abs/2505.18454) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2505.16782](https://arxiv.org/abs/2505.16782) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2505.15778](https://arxiv.org/abs/2505.15778) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2503.16419](https://arxiv.org/abs/2503.16419) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2502.21212](https://arxiv.org/abs/2502.21212) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2502.21074](https://arxiv.org/abs/2502.21074) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2502.08482](https://arxiv.org/abs/2502.08482) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2502.03275](https://arxiv.org/abs/2502.03275) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2501.19201](https://arxiv.org/abs/2501.19201) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2501.10688](https://arxiv.org/abs/2501.10688) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2412.13171](https://arxiv.org/abs/2412.13171) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2411.04282](https://arxiv.org/abs/2411.04282) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2410.21698](https://arxiv.org/abs/2410.21698) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2410.11268](https://arxiv.org/abs/2410.11268) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2410.09375](https://arxiv.org/abs/2410.09375) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2410.08292](https://arxiv.org/abs/2410.08292) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2409.14026](https://arxiv.org/abs/2409.14026) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2405.14838](https://arxiv.org/abs/2405.14838) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2404.15758](https://arxiv.org/abs/2404.15758) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2402.01107](https://arxiv.org/abs/2402.01107) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [2311.01460](https://arxiv.org/abs/2311.01460) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [1909.01377](https://arxiv.org/abs/1909.01377) | review | 75 | 100 | 0 |  |
+| 0 | [Mrkkew/Awesome-Loop-Transformers](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) | [1603.08983](https://arxiv.org/abs/1603.08983) | review | 75 | 100 | 0 |  |
 | 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2605.16757](https://arxiv.org/abs/2605.16757) | review | 50 | 98 | 0 |  |
 | 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2601.14210](https://arxiv.org/abs/2601.14210) | review | 50 | 98 | 0 |  |
 | 0 | [IAAR-Shanghai/ICSFSurvey](https://github.com/IAAR-Shanghai/ICSFSurvey/blob/master/README.md) | [2412.02904](https://arxiv.org/abs/2412.02904) | review | 50 | 98 | 0 |  |
