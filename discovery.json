@@ -895,14 +895,20 @@
     "qwenlm/qwen3-vl": "849239437",
     "xlang-ai/aguvis": "899312790",
     "osu-nlp-group/uground": "837299429",
-    "os-copilot/os-atlas": "880798084"
+    "os-copilot/os-atlas": "880798084",
+    "njucckevin/seeclick": "746548151",
+    "instruction-tuning-with-gpt-4/gpt-4-llm": "624236959",
+    "dao-ailab/sonic-moe": "1116708894",
+    "lightning-ai/litgpt": "636372163",
+    "jzhang38/tinyllama": "686267501",
+    "fla-org/flash-linear-attention": "733802106"
   },
   "repos": {
     "35127847": {
       "name": "facebookresearch/CParser",
       "branch": "main",
       "push": "2022-06-06T20:04:42Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 217,
       "archived": true,
       "source": "facebookresearch",
@@ -926,7 +932,7 @@
       "name": "facebookresearch/pysparnn",
       "branch": "master",
       "push": "2020-10-02T06:01:01Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 915,
       "archived": true,
       "source": "facebookresearch",
@@ -950,7 +956,7 @@
       "name": "facebookresearch/darkforestGo",
       "branch": "master",
       "push": "2019-12-26T09:04:19Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 2092,
       "archived": true,
       "source": "facebookresearch",
@@ -985,7 +991,7 @@
       "name": "facebookresearch/deepmask",
       "branch": "master",
       "push": "2019-01-16T17:21:51Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 3095,
       "archived": true,
       "source": "facebookresearch",
@@ -1031,8 +1037,8 @@
       "name": "facebookresearch/fastText",
       "branch": "main",
       "push": "2024-03-22T21:40:44Z",
-      "checked": "2026-12-29",
-      "stars": 26486,
+      "checked": "2027-01-01",
+      "stars": 26483,
       "archived": true,
       "source": "facebookresearch",
       "depth": 0,
@@ -1112,7 +1118,7 @@
       "name": "facebookresearch/multipathnet",
       "branch": "master",
       "push": "2019-03-22T18:15:44Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 1329,
       "archived": true,
       "source": "facebookresearch",
@@ -1147,7 +1153,7 @@
       "name": "facebookresearch/adaptive-softmax",
       "branch": "master",
       "push": "2019-03-22T18:11:07Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 395,
       "archived": true,
       "source": "facebookresearch",
@@ -1182,7 +1188,7 @@
       "name": "facebookresearch/ResNeXt",
       "branch": "master",
       "push": "2020-01-14T19:58:44Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 1925,
       "archived": true,
       "source": "facebookresearch",
@@ -1234,7 +1240,7 @@
       "name": "facebookresearch/TPRNN",
       "branch": "master",
       "push": "2019-03-22T18:11:20Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 29,
       "archived": true,
       "source": "facebookresearch",
@@ -1270,9 +1276,9 @@
       "name": "facebookresearch/faiss",
       "created": "2017-02-07T16:07:05Z",
       "branch": "main",
-      "push": "2026-12-29T21:04:23Z",
-      "checked": "2026-12-29",
-      "stars": 42193,
+      "push": "2026-12-30T23:13:10Z",
+      "checked": "2027-01-01",
+      "stars": 42202,
       "archived": false,
       "source": "facebookresearch",
       "depth": 0,
@@ -1311,7 +1317,7 @@
           "links": []
         }
       },
-      "revision": "224c67198d5d9b73537946526bd4605b8642fe68",
+      "revision": "c3b73aaa33a779391726ff81d922fd24ce476467",
       "first": "2026-12-29",
       "papers": [
         "1702.08734",
@@ -1324,8 +1330,8 @@
       "name": "facebookresearch/fairseq-lua",
       "branch": "main",
       "push": "2021-09-17T09:21:31Z",
-      "checked": "2026-12-29",
-      "stars": 3721,
+      "checked": "2027-01-01",
+      "stars": 3720,
       "archived": true,
       "source": "facebookresearch",
       "depth": 0,
@@ -1370,7 +1376,7 @@
       "name": "facebookresearch/ParlAI",
       "branch": "main",
       "push": "2026-07-30T21:27:52Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 10617,
       "archived": true,
       "source": "facebookresearch",
@@ -1551,7 +1557,7 @@
       "name": "facebookresearch/clevr-iep",
       "branch": "main",
       "push": "2021-08-30T20:51:30Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 803,
       "archived": true,
       "source": "facebookresearch",
@@ -1586,7 +1592,7 @@
       "name": "facebookresearch/SentEval",
       "branch": "main",
       "push": "2024-03-19T16:54:22Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 2109,
       "archived": true,
       "source": "facebookresearch",
@@ -1668,7 +1674,7 @@
       "name": "facebookresearch/InferSent",
       "branch": "main",
       "push": "2021-08-30T21:16:25Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 2276,
       "archived": true,
       "source": "facebookresearch",
@@ -1759,7 +1765,7 @@
       "name": "facebookresearch/low-shot-shrink-hallucinate",
       "branch": "main",
       "push": "2021-08-30T20:51:44Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 310,
       "archived": true,
       "source": "facebookresearch",
@@ -1803,7 +1809,7 @@
       "name": "facebookresearch/HVVR",
       "branch": "main",
       "push": "2021-11-27T03:27:10Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 114,
       "archived": true,
       "source": "facebookresearch",
@@ -1827,7 +1833,7 @@
       "name": "facebookresearch/ELF",
       "branch": "main",
       "push": "2021-08-30T20:13:52Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 2088,
       "archived": true,
       "source": "facebookresearch",
@@ -1880,7 +1886,7 @@
       "name": "facebookresearch/end-to-end-negotiator",
       "branch": "master",
       "push": "2020-05-04T03:59:17Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 1399,
       "archived": true,
       "source": "facebookresearch",
@@ -1925,7 +1931,7 @@
       "name": "facebookresearch/StarSpace",
       "branch": "main",
       "push": "2022-12-04T04:02:21Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 3948,
       "archived": true,
       "source": "facebookresearch",
@@ -1960,7 +1966,7 @@
       "name": "facebookresearch/clevr-dataset-gen",
       "branch": "main",
       "push": "2021-08-30T20:51:49Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 653,
       "archived": true,
       "source": "facebookresearch",
@@ -67007,33 +67013,128 @@
         "2310.05915"
       ],
       "remaining": 0
+    },
+    "1081581967": {
+      "name": "ZichengXu/Decoding-Tree-Sketching",
+      "created": "2025-10-23T01:41:25Z",
+      "branch": "main",
+      "push": "2026-05-12T06:35:48Z",
+      "checked": "2027-01-01",
+      "stars": 74,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 75,
+      "cache": {
+        "README.md": {
+          "sha": "496fb81bf225b9b5241654d9fa75b58c65cef0cb",
+          "evidence": {
+            "2511.00640": {
+              "section": "🎯 Paper Results",
+              "path": "README.md",
+              "context": "1)** | > **Note:** This table presents a selected subset of our experimental results. For the full comparison, please refer to Table 1 in our [Paper](https://arxiv.org/abs/2511.00640). **Bold** indicates the best performance. ## 🧪 Experiments Our experimental workflow is designed to be configurable and reproducible. #### 1\\. Reproduce O",
+              "version": null,
+              "rules": {
+                "implementation": 25
+              }
+            }
+          },
+          "links": [
+            "xjdr-alt/entropix"
+          ]
+        }
+      },
+      "revision": "f4a7e6e2bf4a2845b6787acdcf5854400ae21475",
+      "first": "2027-01-01",
+      "papers": [
+        "2511.00640"
+      ],
+      "remaining": 0
+    },
+    "961204508": {
+      "name": "fannie1208/W4S",
+      "created": "2025-04-06T01:39:58Z",
+      "branch": "main",
+      "push": "2025-10-06T14:26:24Z",
+      "checked": "2027-01-01",
+      "stars": 57,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 75,
+      "cache": {
+        "README.md": {
+          "sha": "62390dcc2c315f3145c3863829d6ebad09f5a082",
+          "evidence": {
+            "2504.04785": {
+              "section": "📖 Citation",
+              "path": "README.md",
+              "context": "rs}, author={Fan Nie and Lan Feng and Haotian Ye and Weixin Liang and Pan Lu and Huaxiu Yao and Alexandre Alahi and James Zou}, year={2025}, eprint={2504.04785}, archivePrefix={arXiv}, primaryClass={cs.AI}, url={https://arxiv.org/abs/2504.04785}, } ``` ## Acknowledgment We thank ADAS and AFlow for",
+              "version": null,
+              "rules": {
+                "prominent": 10,
+                "structured": 15
+              }
+            }
+          },
+          "links": []
+        }
+      },
+      "revision": "d4b078817b1e745d6d25fc8ac7e16bdfbc50975a",
+      "first": "2027-01-01",
+      "papers": [
+        "2504.04785"
+      ],
+      "remaining": 0
+    },
+    "1151101945": {
+      "name": "fscdc/dVoting",
+      "created": "2026-02-06T03:52:24Z",
+      "branch": "main",
+      "push": "2026-02-13T04:25:46Z",
+      "checked": "2027-01-01",
+      "stars": 30,
+      "archived": false,
+      "source": "arxiv in:readme topic:reasoning",
+      "depth": 0,
+      "software": true,
+      "tests": false,
+      "maturity": 50,
+      "cache": {
+        "README.md": {
+          "sha": "58663a1c3908849d26739a06518afcd00ad91491",
+          "evidence": {
+            "2602.12153": {
+              "section": "",
+              "path": "README.md",
+              "context": "g?color=lightblue) ![](https://img.shields.io/github/last-commit/fscdc/dVoting?color=green) ![](https://img.shields.io/badge/PRs-Welcome-blue) <a href=\"https://arxiv.org/abs/2602.12153\" target=\"_blank\"><img src=\"https://img.shields.io/badge/arXiv-2602.12153-009688.svg\" alt=\"arXiv\"></a> </div> <div align=\"center\"> **[<a href=\"https://huggin",
+              "version": null,
+              "rules": {
+                "prominent": 10
+              }
+            }
+          },
+          "links": [
+            "ML-GSAI/LLaDA",
+            "DreamLM/Dream",
+            "horseee/dkv-cache",
+            "openai/simple-evals"
+          ]
+        }
+      },
+      "revision": "16beb0d3e5f688d89d7a77939bc2e6dfb4c649c5",
+      "first": "2027-01-01",
+      "papers": [
+        "2602.12153"
+      ],
+      "remaining": 0
     }
   },
   "links": {
-    "njucckevin/SeeClick": [
-      1,
-      "microsoft/GUI-Actor"
-    ],
-    "Instruction-Tuning-with-GPT-4/GPT-4-LLM": [
-      1,
-      "microsoft/LLaVA-Med"
-    ],
-    "Dao-AILab/sonic-moe": [
-      1,
-      "microsoft/ArchScale"
-    ],
-    "Lightning-AI/litgpt": [
-      1,
-      "microsoft/ArchScale"
-    ],
-    "jzhang38/TinyLlama": [
-      1,
-      "microsoft/ArchScale"
-    ],
-    "fla-org/flash-linear-attention": [
-      1,
-      "microsoft/ArchScale"
-    ],
     "NVIDIA/TransformerEngine": [
       1,
       "microsoft/ArchScale"
@@ -67593,150 +67694,29 @@
     "IST-DASLab/marlin": [
       1,
       "NVlabs/qerl"
+    ],
+    "xjdr-alt/entropix": [
+      1,
+      "ZichengXu/Decoding-Tree-Sketching"
+    ],
+    "ML-GSAI/LLaDA": [
+      1,
+      "fscdc/dVoting"
+    ],
+    "DreamLM/Dream": [
+      1,
+      "fscdc/dVoting"
+    ],
+    "horseee/dkv-cache": [
+      1,
+      "fscdc/dVoting"
+    ],
+    "openai/simple-evals": [
+      1,
+      "fscdc/dVoting"
     ]
   },
   "pending": {
-    "1081581967": [
-      "ZichengXu/Decoding-Tree-Sketching",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "961204508": [
-      "fannie1208/W4S",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "1151101945": [
-      "fscdc/dVoting",
-      "arxiv in:readme topic:reasoning",
-      0
-    ],
-    "35127847": [
-      "facebookresearch/CParser",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "54922422": [
-      "facebookresearch/pysparnn",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "58291809": [
-      "facebookresearch/darkforestGo",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "61702909": [
-      "facebookresearch/deepmask",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "63484632": [
-      "facebookresearch/fastText",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "66029808": [
-      "facebookresearch/multipathnet",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "69691737": [
-      "facebookresearch/adaptive-softmax",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "78594383": [
-      "facebookresearch/ResNeXt",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "80774092": [
-      "facebookresearch/TPRNN",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "81227005": [
-      "facebookresearch/faiss",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "84739175": [
-      "facebookresearch/fairseq-lua",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "89266735": [
-      "facebookresearch/ParlAI",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "90197765": [
-      "facebookresearch/clevr-iep",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "91736144": [
-      "facebookresearch/SentEval",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "91736182": [
-      "facebookresearch/InferSent",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "92451791": [
-      "facebookresearch/low-shot-shrink-hallucinate",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "92874033": [
-      "facebookresearch/HVVR",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "93457875": [
-      "facebookresearch/ELF",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "94235039": [
-      "facebookresearch/end-to-end-negotiator",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "95696288": [
-      "facebookresearch/StarSpace",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "96341686": [
-      "facebookresearch/clevr-dataset-gen",
-      "facebookresearch",
-      0,
-      false
-    ],
     "96553587": [
       "facebookresearch/SparseConvNet",
       "facebookresearch",
@@ -70963,6 +70943,36 @@
       "OS-Copilot/OS-Atlas",
       "microsoft/GUI-Actor",
       1
+    ],
+    "746548151": [
+      "njucckevin/SeeClick",
+      "microsoft/GUI-Actor",
+      1
+    ],
+    "624236959": [
+      "Instruction-Tuning-with-GPT-4/GPT-4-LLM",
+      "microsoft/LLaVA-Med",
+      1
+    ],
+    "1116708894": [
+      "Dao-AILab/sonic-moe",
+      "microsoft/ArchScale",
+      1
+    ],
+    "636372163": [
+      "Lightning-AI/litgpt",
+      "microsoft/ArchScale",
+      1
+    ],
+    "686267501": [
+      "jzhang38/TinyLlama",
+      "microsoft/ArchScale",
+      1
+    ],
+    "733802106": [
+      "fla-org/flash-linear-attention",
+      "microsoft/ArchScale",
+      1
     ]
   },
   "cursors": {
@@ -72876,6 +72886,46 @@
       },
       "queued": 618,
       "matches": 281
+    },
+    {
+      "day": "2027-01-01",
+      "mode": "discover",
+      "requests": 37,
+      "scanned": 377,
+      "areas": {
+        "Retrieval": 7,
+        "Coding": 6,
+        "Scientific discovery": 9,
+        "Agents": 43,
+        "Education": 1,
+        "Graph learning": 11,
+        "Language models": 24,
+        "Multimedia": 2,
+        "Spatiotemporal models": 7,
+        "Recommendation": 23,
+        "Reinforcement learning": 25,
+        "Clustering": 1,
+        "Optimization": 2,
+        "Image generation": 3,
+        "Evaluation": 36,
+        "Computer vision": 29,
+        "Programming languages": 1,
+        "Model efficiency": 39,
+        "Scientific computing": 18,
+        "Robotics": 8,
+        "Causal inference": 1,
+        "Video compression": 7,
+        "Image compression": 4,
+        "Privacy": 4,
+        "Reasoning": 2,
+        "Visualization": 2,
+        "Video generation": 6,
+        "Multimodal models": 14,
+        "Machine learning": 11,
+        "Speech": 5
+      },
+      "queued": 600,
+      "matches": 284
     }
   ],
   "blocked": [],
