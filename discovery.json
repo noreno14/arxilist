@@ -906,7 +906,13 @@
     "arthur-null/srd": "619082729",
     "haotian-liu/llava": "629102662",
     "osu-nlp-group/mind2web": "631014879",
-    "simpler-env/simplerenv": "776527409"
+    "simpler-env/simplerenv": "776527409",
+    "lifelong-robot-learning/libero": "625323941",
+    "ehoogeboom/multinomial_diffusion": "371737936",
+    "compvis/taming-transformers": "322324704",
+    "openai/improved-diffusion": "337207225",
+    "openai/clip": "321960447",
+    "zhaojingjing713/spatia": "1110373886"
   },
   "repos": {
     "35127847": {
@@ -3689,8 +3695,8 @@
       "created": "2024-09-23T13:23:42Z",
       "branch": "main",
       "push": "2026-12-14T14:24:34Z",
-      "checked": "2026-12-29",
-      "stars": 3334,
+      "checked": "2027-01-01",
+      "stars": 3348,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -3763,7 +3769,7 @@
       "created": "2026-04-10T02:26:57Z",
       "branch": "main",
       "push": "2026-11-07T02:58:16Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 569,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -3859,8 +3865,8 @@
       "name": "microsoft/RPG-ZeroRepo",
       "created": "2025-11-26T07:59:18Z",
       "branch": "main",
-      "push": "2026-12-07T06:25:42Z",
-      "checked": "2026-12-29",
+      "push": "2026-12-30T09:29:44Z",
+      "checked": "2027-01-01",
       "stars": 551,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -3913,7 +3919,7 @@
       "created": "2019-04-15T01:01:24Z",
       "branch": "master",
       "push": "2023-07-22T03:07:55Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 1454,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -3965,7 +3971,7 @@
       "created": "2023-10-16T03:39:26Z",
       "branch": "main",
       "push": "2024-08-19T07:51:11Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 1577,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -4008,8 +4014,8 @@
       "created": "2026-05-08T07:40:38Z",
       "branch": "main",
       "push": "2026-12-02T18:59:13Z",
-      "checked": "2026-12-29",
-      "stars": 280,
+      "checked": "2027-01-01",
+      "stars": 281,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -4079,7 +4085,7 @@
       "created": "2025-09-25T18:04:22Z",
       "branch": "main",
       "push": "2026-12-09T06:28:41Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 209,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -4136,8 +4142,8 @@
       "created": "2023-09-07T08:21:52Z",
       "branch": "main",
       "push": "2026-01-27T03:54:54Z",
-      "checked": "2026-12-29",
-      "stars": 1232,
+      "checked": "2027-01-01",
+      "stars": 1231,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -4188,7 +4194,7 @@
       "created": "2023-12-12T08:00:11Z",
       "branch": "main",
       "push": "2024-06-04T13:26:33Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 5777,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -4233,8 +4239,8 @@
       "created": "2024-11-29T07:43:56Z",
       "branch": "main",
       "push": "2026-12-21T18:50:57Z",
-      "checked": "2026-12-29",
-      "stars": 4965,
+      "checked": "2027-01-01",
+      "stars": 4968,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -4305,7 +4311,7 @@
       "created": "2018-10-11T18:02:42Z",
       "branch": "main",
       "push": "2026-11-17T00:53:53Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 1095,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -4400,8 +4406,8 @@
       "created": "2023-07-31T21:32:35Z",
       "branch": "main",
       "push": "2026-12-22T04:42:38Z",
-      "checked": "2026-12-29",
-      "stars": 744,
+      "checked": "2027-01-01",
+      "stars": 746,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -4435,9 +4441,9 @@
       "name": "microsoft/Huabu",
       "created": "2026-04-30T07:48:33Z",
       "branch": "main",
-      "push": "2026-12-29T20:19:12Z",
-      "checked": "2026-12-29",
-      "stars": 217,
+      "push": "2026-12-31T21:11:11Z",
+      "checked": "2027-01-01",
+      "stars": 218,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -4488,7 +4494,7 @@
           "links": []
         }
       },
-      "revision": "3106699ff90b505ef34fee3f5f514c5e5fa68289",
+      "revision": "182de63d368aa0da94aab84cef6a1a1f809a63c7",
       "first": "2026-12-29",
       "papers": [
         "2610.30893",
@@ -4501,7 +4507,7 @@
       "created": "2021-05-25T19:26:14Z",
       "branch": "main",
       "push": "2023-05-16T08:07:07Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 606,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -4539,7 +4545,7 @@
       "created": "2024-06-14T18:21:58Z",
       "branch": "main",
       "push": "2026-06-17T20:56:34Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 773,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -4645,7 +4651,7 @@
       "created": "2024-06-05T23:18:07Z",
       "branch": "main",
       "push": "2025-11-16T23:57:51Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 985,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -4681,8 +4687,8 @@
       "created": "2025-09-29T07:40:02Z",
       "branch": "main",
       "push": "2026-12-23T12:39:17Z",
-      "checked": "2026-12-29",
-      "stars": 62,
+      "checked": "2027-01-01",
+      "stars": 64,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -4738,8 +4744,8 @@
       "created": "2023-08-18T23:37:51Z",
       "branch": "main",
       "push": "2025-08-22T08:31:34Z",
-      "checked": "2026-12-29",
-      "stars": 268,
+      "checked": "2027-01-01",
+      "stars": 267,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -4809,8 +4815,8 @@
       "name": "microsoft/SWE-bench-Live",
       "created": "2025-03-28T12:29:11Z",
       "branch": "main",
-      "push": "2026-12-23T02:56:21Z",
-      "checked": "2026-12-29",
+      "push": "2026-12-30T04:15:47Z",
+      "checked": "2027-01-01",
       "stars": 274,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -4850,7 +4856,7 @@
           "links": []
         }
       },
-      "revision": "879542a4018d7972cda0f0043b1a55d87d7474f1",
+      "revision": "c162b30735aeac2c87add60a0f03a6885eaa3604",
       "first": "2026-12-29",
       "papers": [
         "2505.23419",
@@ -4864,7 +4870,7 @@
       "created": "2023-04-06T01:42:10Z",
       "branch": "main",
       "push": "2023-11-28T03:05:34Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 384,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -4900,7 +4906,7 @@
       "created": "2024-09-20T05:14:19Z",
       "branch": "main",
       "push": "2026-08-24T15:55:20Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 152,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -4945,7 +4951,7 @@
       "created": "2017-06-13T04:03:54Z",
       "branch": "master",
       "push": "2022-08-30T09:45:52Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 755,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -5017,7 +5023,7 @@
       "created": "2021-06-01T01:04:48Z",
       "branch": "main",
       "push": "2026-09-02T04:17:54Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 126,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -5082,7 +5088,7 @@
       "created": "2022-11-21T18:29:09Z",
       "branch": "main",
       "push": "2026-11-18T16:58:09Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 223,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -67146,30 +67152,6 @@
     }
   },
   "links": {
-    "Lifelong-Robot-Learning/LIBERO": [
-      1,
-      "microsoft/Magma"
-    ],
-    "ehoogeboom/multinomial_diffusion": [
-      1,
-      "microsoft/VQ-Diffusion"
-    ],
-    "CompVis/taming-transformers": [
-      1,
-      "microsoft/VQ-Diffusion"
-    ],
-    "openai/improved-diffusion": [
-      1,
-      "microsoft/VQ-Diffusion"
-    ],
-    "openai/CLIP": [
-      1,
-      "microsoft/VQ-Diffusion"
-    ],
-    "ZhaoJingjing713/Spatia": [
-      1,
-      "microsoft/LatentSpatialMemory"
-    ],
     "Wan-Video/Wan2.2": [
       1,
       "microsoft/LatentSpatialMemory"
@@ -67701,153 +67683,49 @@
     "openai/simple-evals": [
       1,
       "fscdc/dVoting"
+    ],
+    "xzx34/State-Tracking-MLLM": [
+      0,
+      "arxiv:2612.51117"
+    ],
+    "NVlabs/USDCraft": [
+      0,
+      "arxiv:2612.51082"
+    ],
+    "SanthoshAshish/delta-crdt-mobile-sync": [
+      0,
+      "arxiv:2612.51079"
+    ],
+    "Skyress1/ARM-FAT.": [
+      0,
+      "arxiv:2612.51060"
+    ],
+    "Aalto-QuML/Circuit": [
+      0,
+      "arxiv:2612.51048"
+    ],
+    "microsoft/binder.": [
+      0,
+      "arxiv:2208.14565"
+    ],
+    "Microsoft/Graphormer.": [
+      0,
+      "arxiv:2203.04810"
+    ],
+    "microsoft/robustlearn.": [
+      0,
+      "arxiv:2209.07027"
+    ],
+    "microsoft/DCVC.": [
+      0,
+      "arxiv:2207.05894"
+    ],
+    "DeepMC-DCVC/DCVC": [
+      0,
+      "arxiv:2109.15047"
     ]
   },
   "pending": {
-    "861761349": [
-      "microsoft/MoGe",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1206534761": [
-      "microsoft/Orchard-Agentic",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1104435539": [
-      "microsoft/RPG-ZeroRepo",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "181388576": [
-      "microsoft/NeuronBlocks",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "705459649": [
-      "microsoft/SoM",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1232714995": [
-      "microsoft/SkillLens",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1064221999": [
-      "microsoft/multi-agent-marketplace",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "688379529": [
-      "microsoft/RecAI",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "730569410": [
-      "microsoft/promptbase",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "895926919": [
-      "microsoft/poml",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "152634113": [
-      "microsoft/Biodiversity",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "673095495": [
-      "microsoft/OptiGuide",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1225363703": [
-      "microsoft/Huabu",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "370805731": [
-      "microsoft/CvT",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "815271446": [
-      "microsoft/Trace",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "811092760": [
-      "microsoft/Samba",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1066223558": [
-      "microsoft/BC-Bench",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "680334504": [
-      "microsoft/fadtk",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "956539861": [
-      "microsoft/SWE-bench-Live",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "624214018": [
-      "microsoft/ChatGPT-Robot-Manipulation-Prompts",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "860251486": [
-      "microsoft/verus-proof-synthesis",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "94167466": [
-      "microsoft/O-CNN",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "372664885": [
-      "microsoft/TUTA_table_understanding",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "568939312": [
-      "microsoft/syntheseus",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
     "986645923": [
       "microsoft/GUI-Actor",
       "arxiv in:readme org:microsoft",
@@ -71417,6 +71295,36 @@
       "arxiv in:readme topic:reasoning",
       0,
       false
+    ],
+    "625323941": [
+      "Lifelong-Robot-Learning/LIBERO",
+      "microsoft/Magma",
+      1
+    ],
+    "371737936": [
+      "ehoogeboom/multinomial_diffusion",
+      "microsoft/VQ-Diffusion",
+      1
+    ],
+    "322324704": [
+      "CompVis/taming-transformers",
+      "microsoft/VQ-Diffusion",
+      1
+    ],
+    "337207225": [
+      "openai/improved-diffusion",
+      "microsoft/VQ-Diffusion",
+      1
+    ],
+    "321960447": [
+      "openai/CLIP",
+      "microsoft/VQ-Diffusion",
+      1
+    ],
+    "1110373886": [
+      "ZhaoJingjing713/Spatia",
+      "microsoft/LatentSpatialMemory",
+      1
     ]
   },
   "cursors": {
@@ -72750,6 +72658,426 @@
       "2008-01-01",
       "2026-12-31",
       1
+    ],
+    [
+      "2612.51199 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51197 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51192 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51184 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51179 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51173 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51172 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51164 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51150 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51148 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51147 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51139 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51133 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51130 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51123 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51122 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51119 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51117 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51114 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51113 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51111 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51110 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51103 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51096 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51095 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51092 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51084 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51082 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51081 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51079 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51075 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51073 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51072 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51071 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51062 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51061 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51060 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51058 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51054 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2612.51048 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2208.08661 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2209.13603 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2204.09179 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2205.16007 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2205.10350 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2110.06341 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2111.14822 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2104.08415 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2202.02195 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2106.08279 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2202.11214 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2208.10442 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2208.01174 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2203.00555 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2204.14198 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2204.08387 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2203.07540 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2208.14565 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2112.07225 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2203.04810 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2203.14465 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2209.07027 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2212.04356 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2203.02378 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2207.05894 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2206.06629 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2109.07323 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2109.10282 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2109.15047 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
+    ],
+    [
+      "2111.13850 in:readme",
+      "2008-01-01",
+      "2027-01-01",
+      1
     ]
   ],
   "search": [
@@ -73409,6 +73737,46 @@
         "Speech": 5
       },
       "queued": 677,
+      "matches": 284
+    },
+    {
+      "day": "2027-01-01",
+      "mode": "papers",
+      "requests": 33,
+      "scanned": 377,
+      "areas": {
+        "Retrieval": 7,
+        "Coding": 6,
+        "Scientific discovery": 9,
+        "Agents": 43,
+        "Education": 1,
+        "Graph learning": 11,
+        "Language models": 24,
+        "Multimedia": 2,
+        "Spatiotemporal models": 7,
+        "Recommendation": 23,
+        "Reinforcement learning": 25,
+        "Clustering": 1,
+        "Optimization": 2,
+        "Image generation": 3,
+        "Evaluation": 36,
+        "Computer vision": 29,
+        "Programming languages": 1,
+        "Model efficiency": 39,
+        "Scientific computing": 18,
+        "Robotics": 8,
+        "Causal inference": 1,
+        "Video compression": 7,
+        "Image compression": 4,
+        "Privacy": 4,
+        "Reasoning": 2,
+        "Visualization": 2,
+        "Video generation": 6,
+        "Multimodal models": 14,
+        "Machine learning": 11,
+        "Speech": 5
+      },
+      "queued": 659,
       "matches": 284
     }
   ],
@@ -74571,6 +74939,378 @@
       "title": "TUTA: Tree-based Transformers for Generally Structured Table Pre-training",
       "published": "2020-10-21",
       "links": []
+    },
+    "2612.51199": {
+      "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51197": {
+      "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51192": {
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51184": {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51179": {
+      "title": "Clio: Long Video Generation with Memory Caching",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51173": {
+      "title": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51172": {
+      "title": "Cross-solver multibody modelling and verification with language-model agents",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51164": {
+      "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51150": {
+      "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51148": {
+      "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51147": {
+      "title": "When Features Need Supervision: Optimal Community Recovery via Adaptive Data Fusion under Unknown Sub-Gaussian Noise",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51139": {
+      "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51133": {
+      "title": "Derived rigid bodies in global-coordinate multibody DAEs: hybrid relative-coordinate embedding and single-sweep analytical RNEA linearization",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51130": {
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51123": {
+      "title": "I-Init: IMU-Only Initialization for Learning Inertial Odometry",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51122": {
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51119": {
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51117": {
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "published": "2026-12-31",
+      "links": [
+        "xzx34/State-Tracking-MLLM"
+      ]
+    },
+    "2612.51114": {
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51113": {
+      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51111": {
+      "title": "A Statistical Framework for Systemic Knowledge Collapse in Human and AI Collectives",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51110": {
+      "title": "Post-linearization physical-state realization for constrained rigid-flexible multibody systems at moving operating points",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51103": {
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51096": {
+      "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51095": {
+      "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51092": {
+      "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51084": {
+      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51082": {
+      "title": "The Weight of Intelligence: How Many Experts Does a Robot Need?",
+      "published": "2026-12-31",
+      "links": [
+        "NVlabs/USDCraft"
+      ]
+    },
+    "2612.51081": {
+      "title": "Post-Training Compression of Triangle Splatting with Geometry-Guided Appearance Coding",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51079": {
+      "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
+      "published": "2026-12-31",
+      "links": [
+        "SanthoshAshish/delta-crdt-mobile-sync"
+      ]
+    },
+    "2612.51075": {
+      "title": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51073": {
+      "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51072": {
+      "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51071": {
+      "title": "TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51062": {
+      "title": "CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51061": {
+      "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51060": {
+      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+      "published": "2026-12-31",
+      "links": [
+        "Skyress1/ARM-FAT."
+      ]
+    },
+    "2612.51058": {
+      "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51054": {
+      "title": "PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting",
+      "published": "2026-12-31",
+      "links": []
+    },
+    "2612.51048": {
+      "title": "Circular Topological Transforms: Geometric Chirality with Completeness",
+      "published": "2026-12-31",
+      "links": [
+        "Aalto-QuML/Circuit"
+      ]
+    },
+    "2208.08661": {
+      "title": "Domain-Specific Risk Minimization for Out-of-Distribution Generalization",
+      "published": "2022-08-18",
+      "links": []
+    },
+    "2209.13603": {
+      "title": "Scalable and Equivariant Spherical CNNs by Discrete-Continuous (DISCO) Convolutions",
+      "published": "2022-09-27",
+      "links": []
+    },
+    "2204.09179": {
+      "title": "On the Representation Collapse of Sparse Mixture of Experts",
+      "published": "2022-04-20",
+      "links": []
+    },
+    "2205.16007": {
+      "title": "Improved Vector Quantized Diffusion Models",
+      "published": "2022-05-31",
+      "links": []
+    },
+    "2205.10350": {
+      "title": "Lossless Acceleration for Seq2seq Generation with Aggressive Decoding",
+      "published": "2022-05-20",
+      "links": []
+    },
+    "2110.06341": {
+      "title": "Learning Compact Metrics for MT",
+      "published": "2021-10-12",
+      "links": []
+    },
+    "2111.14822": {
+      "title": "Vector Quantized Diffusion Model for Text-to-Image Synthesis",
+      "published": "2021-11-29",
+      "links": []
+    },
+    "2104.08415": {
+      "title": "Risk score learning for COVID-19 contact tracing apps",
+      "published": "2021-04-17",
+      "links": []
+    },
+    "2202.02195": {
+      "title": "Deep End-to-end Causal Inference",
+      "published": "2022-02-04",
+      "links": []
+    },
+    "2106.08279": {
+      "title": "First Place Solution of KDD Cup 2021 & OGB Large-Scale Challenge Graph Prediction Track",
+      "published": "2021-06-15",
+      "links": []
+    },
+    "2202.11214": {
+      "title": "FourCastNet: A Global Data-driven High-resolution Weather Model using Adaptive Fourier Neural Operators",
+      "published": "2022-02-22",
+      "links": []
+    },
+    "2208.10442": {
+      "title": "Image as a Foreign Language: BEiT Pretraining for All Vision and Vision-Language Tasks",
+      "published": "2022-08-22",
+      "links": []
+    },
+    "2208.01174": {
+      "title": "TextWorldExpress: Simulating Text Games at One Million Steps Per Second",
+      "published": "2022-08-01",
+      "links": []
+    },
+    "2203.00555": {
+      "title": "DeepNet: Scaling Transformers to 1,000 Layers",
+      "published": "2022-03-01",
+      "links": []
+    },
+    "2204.14198": {
+      "title": "Flamingo: a Visual Language Model for Few-Shot Learning",
+      "published": "2022-04-29",
+      "links": []
+    },
+    "2204.08387": {
+      "title": "LayoutLMv3: Pre-training for Document AI with Unified Text and Image Masking",
+      "published": "2022-04-18",
+      "links": []
+    },
+    "2203.07540": {
+      "title": "ScienceWorld: Is your Agent Smarter than a 5th Grader?",
+      "published": "2022-03-14",
+      "links": []
+    },
+    "2208.14565": {
+      "title": "Optimizing Bi-Encoder for Named Entity Recognition via Contrastive Learning",
+      "published": "2022-08-30",
+      "links": [
+        "microsoft/binder."
+      ]
+    },
+    "2112.07225": {
+      "title": "Margin Calibration for Long-Tailed Visual Recognition",
+      "published": "2021-12-14",
+      "links": []
+    },
+    "2203.04810": {
+      "title": "Benchmarking Graphormer on Large-Scale Molecular Modeling Datasets",
+      "published": "2022-03-09",
+      "links": [
+        "Microsoft/Graphormer."
+      ]
+    },
+    "2203.14465": {
+      "title": "STaR: Bootstrapping Reasoning With Reasoning",
+      "published": "2022-03-28",
+      "links": []
+    },
+    "2209.07027": {
+      "title": "Out-of-Distribution Representation Learning for Time Series Classification",
+      "published": "2022-09-15",
+      "links": [
+        "microsoft/robustlearn.",
+        "microsoft/robustlearn"
+      ]
+    },
+    "2212.04356": {
+      "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "published": "2022-12-06",
+      "links": []
+    },
+    "2203.02378": {
+      "title": "DiT: Self-supervised Pre-training for Document Image Transformer",
+      "published": "2022-03-04",
+      "links": []
+    },
+    "2207.05894": {
+      "title": "Hybrid Spatial-Temporal Entropy Modelling for Neural Video Compression",
+      "published": "2022-07-13",
+      "links": [
+        "microsoft/DCVC.",
+        "microsoft/DCVC"
+      ]
+    },
+    "2206.06629": {
+      "title": "Semantic-Discriminative Mixup for Generalizable Sensor-based Cross-domain Activity Recognition",
+      "published": "2022-06-14",
+      "links": []
+    },
+    "2109.07323": {
+      "title": "FORTAP: Using Formulas for Numerical-Reasoning-Aware Table Pretraining",
+      "published": "2021-09-15",
+      "links": []
+    },
+    "2109.10282": {
+      "title": "TrOCR: Transformer-based Optical Character Recognition with Pre-trained Models",
+      "published": "2021-09-21",
+      "links": []
+    },
+    "2109.15047": {
+      "title": "Deep Contextual Video Compression",
+      "published": "2021-09-30",
+      "links": [
+        "DeepMC-DCVC/DCVC"
+      ]
+    },
+    "2111.13850": {
+      "title": "Temporal Context Mining for Learned Video Compression",
+      "published": "2021-11-27",
+      "links": []
     }
   },
   "visits": {
@@ -74783,7 +75523,77 @@
     "2012.14740": 90,
     "1909.01187": 90,
     "2001.09518": 90,
-    "2010.12537": 90
+    "2010.12537": 90,
+    "2612.51199": 0,
+    "2612.51197": 0,
+    "2612.51192": 0,
+    "2612.51184": 0,
+    "2612.51179": 0,
+    "2612.51173": 0,
+    "2612.51172": 0,
+    "2612.51164": 0,
+    "2612.51150": 0,
+    "2612.51148": 0,
+    "2612.51147": 0,
+    "2612.51139": 0,
+    "2612.51133": 0,
+    "2612.51130": 0,
+    "2612.51123": 0,
+    "2612.51122": 0,
+    "2612.51119": 0,
+    "2612.51117": 0,
+    "2612.51114": 0,
+    "2612.51113": 0,
+    "2612.51111": 0,
+    "2612.51110": 0,
+    "2612.51103": 0,
+    "2612.51096": 0,
+    "2612.51095": 0,
+    "2612.51092": 0,
+    "2612.51084": 0,
+    "2612.51082": 0,
+    "2612.51081": 0,
+    "2612.51079": 0,
+    "2612.51075": 0,
+    "2612.51073": 0,
+    "2612.51072": 0,
+    "2612.51071": 0,
+    "2612.51062": 0,
+    "2612.51061": 0,
+    "2612.51060": 0,
+    "2612.51058": 0,
+    "2612.51054": 0,
+    "2612.51048": 0,
+    "2208.08661": 90,
+    "2209.13603": 90,
+    "2204.09179": 90,
+    "2205.16007": 90,
+    "2205.10350": 90,
+    "2110.06341": 90,
+    "2111.14822": 90,
+    "2104.08415": 90,
+    "2202.02195": 90,
+    "2106.08279": 90,
+    "2202.11214": 90,
+    "2208.10442": 90,
+    "2208.01174": 90,
+    "2203.00555": 90,
+    "2204.14198": 90,
+    "2204.08387": 90,
+    "2203.07540": 90,
+    "2208.14565": 90,
+    "2112.07225": 90,
+    "2203.04810": 90,
+    "2203.14465": 90,
+    "2209.07027": 90,
+    "2212.04356": 90,
+    "2203.02378": 90,
+    "2207.05894": 90,
+    "2206.06629": 90,
+    "2109.07323": 90,
+    "2109.10282": 90,
+    "2109.15047": 90,
+    "2111.13850": 90
   },
   "duplicates": 69,
   "drain": {

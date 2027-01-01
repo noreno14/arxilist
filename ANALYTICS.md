@@ -37,7 +37,7 @@ Programming languages [................] 1/351
 
 ## Discovery
 
-4865 pending pairs · 677 repos awaiting inspection · 0 unresolved search windows
+4865 pending pairs · 659 repos awaiting inspection · 0 unresolved search windows
 
 | Source | Inspected | Pairs | Approved | Rejected |
 |---|---:|---:|---:|---:|
@@ -81,6 +81,7 @@ Programming languages [................] 1/351
 | 2026-12-31 | discover | 93 | 374 | 281 | 618 |
 | 2027-01-01 | discover | 37 | 377 | 284 | 600 |
 | 2027-01-01 | daily | 35 | 377 | 284 | 677 |
+| 2027-01-01 | papers | 33 | 377 | 284 | 659 |
 
 ## Papers with multiple projects
 
@@ -92,9 +93,9 @@ Programming languages [................] 1/351
 
 ## Cross-source quality
 
-- GitHub calls per active approval: 4.7 (1387/296)
+- GitHub calls per active approval: 4.8 (1420/296)
 - Rejected among reviewed pairs: 97/393
-- Median repository creation relative to publication: 0 days (63 pairs)
+- Median repository creation relative to publication: 0 days (94 pairs)
 - Archived or unavailable repositories: 22
 - Duplicate discovery events: 69 since tracking began.
 
