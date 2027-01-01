@@ -901,7 +901,12 @@
     "dao-ailab/sonic-moe": "1116708894",
     "lightning-ai/litgpt": "636372163",
     "jzhang38/tinyllama": "686267501",
-    "fla-org/flash-linear-attention": "733802106"
+    "fla-org/flash-linear-attention": "733802106",
+    "nvidia/transformerengine": "539057023",
+    "arthur-null/srd": "619082729",
+    "haotian-liu/llava": "629102662",
+    "osu-nlp-group/mind2web": "631014879",
+    "simpler-env/simplerenv": "776527409"
   },
   "repos": {
     "35127847": {
@@ -1990,7 +1995,7 @@
       "name": "facebookresearch/SparseConvNet",
       "branch": "main",
       "push": "2024-01-09T01:47:27Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 2142,
       "archived": true,
       "source": "facebookresearch",
@@ -2081,7 +2086,7 @@
       "name": "facebookresearch/DrQA",
       "branch": "main",
       "push": "2023-10-01T21:46:08Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 4464,
       "archived": true,
       "source": "facebookresearch",
@@ -2125,7 +2130,7 @@
       "created": "2017-07-27T17:53:21Z",
       "branch": "main",
       "push": "2026-12-18T08:08:35Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 3729,
       "archived": false,
       "source": "facebookresearch",
@@ -2350,7 +2355,7 @@
       "created": "2017-11-16T14:51:38Z",
       "branch": "main",
       "push": "2021-08-16T09:12:01Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 258,
       "archived": false,
       "source": "facebookresearch",
@@ -2387,8 +2392,8 @@
       "created": "2018-06-27T04:52:40Z",
       "branch": "main",
       "push": "2026-12-16T22:33:39Z",
-      "checked": "2026-12-29",
-      "stars": 5637,
+      "checked": "2027-01-01",
+      "stars": 5636,
       "archived": false,
       "source": "facebookresearch",
       "depth": 0,
@@ -2432,7 +2437,7 @@
       "created": "2018-11-05T16:14:53Z",
       "branch": "main",
       "push": "2023-12-14T12:42:57Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 52,
       "archived": false,
       "source": "facebookresearch",
@@ -2468,8 +2473,8 @@
       "created": "2018-11-21T00:33:17Z",
       "branch": "main",
       "push": "2026-12-24T14:03:34Z",
-      "checked": "2026-12-29",
-      "stars": 4251,
+      "checked": "2027-01-01",
+      "stars": 4250,
       "archived": false,
       "source": "facebookresearch",
       "depth": 0,
@@ -2553,7 +2558,7 @@
       "created": "2018-11-22T19:48:50Z",
       "branch": "main",
       "push": "2021-11-14T17:44:43Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 12,
       "archived": false,
       "source": "facebookresearch",
@@ -2577,9 +2582,9 @@
       "name": "microsoft/SkillOpt",
       "created": "2026-05-08T06:41:01Z",
       "branch": "main",
-      "push": "2026-12-29T02:12:04Z",
-      "checked": "2026-12-29",
-      "stars": 20392,
+      "push": "2027-01-01T02:11:57Z",
+      "checked": "2027-01-01",
+      "stars": 20432,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -2637,7 +2642,7 @@
           "links": []
         },
         "docs/guide/configuration.md": {
-          "sha": "fd0307a4ade718b23bc45792e9574c8b90f810db",
+          "sha": "9ec8b3f116878a90132a5cdd087456f0fbefe213",
           "evidence": {},
           "links": []
         },
@@ -2652,7 +2657,7 @@
           "links": []
         }
       },
-      "revision": "ea3777735adbf88a78d9081075f870c5d0978c51",
+      "revision": "ae5fc936fce3cf8590eb38c71b4bd096d7c07d66",
       "first": "2026-12-29",
       "papers": [
         "2605.23899",
@@ -2669,8 +2674,8 @@
       "created": "2025-06-18T07:28:45Z",
       "branch": "main",
       "push": "2026-12-18T09:05:25Z",
-      "checked": "2026-12-29",
-      "stars": 19379,
+      "checked": "2027-01-01",
+      "stars": 19392,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -2740,9 +2745,9 @@
       "name": "microsoft/FreeHand",
       "created": "2026-11-17T09:07:41Z",
       "branch": "main",
-      "push": "2026-12-29T20:22:52Z",
-      "checked": "2026-12-29",
-      "stars": 15150,
+      "push": "2027-01-01T10:17:03Z",
+      "checked": "2027-01-01",
+      "stars": 15572,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -2751,9 +2756,10 @@
       "maturity": 100,
       "cache": {
         "README.md": {
-          "sha": "6899eb458154e1ff6f76467313df030187f887d0",
+          "sha": "62a9340b6d762e7bb16e8c1da7923201c5697453",
           "evidence": {
             "2612.02442": {
+              "section": "",
               "path": "README.md",
               "context": "reeHand/\"><img alt=\"Project Page\" src=\"https://img.shields.io/badge/project_page-FreeHand-FF8A2A?style=for-the-badge&labelColor=0B0B0C\"></a> <a href=\"https://arxiv.org/abs/2612.02442\"><img alt=\"arXiv\" src=\"https://img.shields.io/badge/arXiv-2612.02442-FF4A4A?style=for-the-badge&logo=arxiv&logoColor=white&labelColor=0B0B0C\"></a> <a href=\"h",
               "version": null,
@@ -2762,30 +2768,35 @@
               }
             },
             "2605.23899": {
+              "section": "🧭 AgentOpt Series",
               "path": "README.md",
               "context": "e | Project page | |---|---|---|---|---| | SkillLens | Studies what makes model-generated skills useful, from experience to extraction to use | [arXiv](https://arxiv.org/abs/2605.23899) | [Code](https://github.com/microsoft/SkillLens) | [Project page](https://microsoft.github.io/SkillLens/) | | SkillOpt | Trains reusable natural-language skil",
               "version": null,
               "rules": {}
             },
             "2605.23904": {
+              "section": "🧭 AgentOpt Series",
               "path": "README.md",
               "context": "/SkillLens) | [Project page](https://microsoft.github.io/SkillLens/) | | SkillOpt | Trains reusable natural-language skills for frozen agents | [arXiv](https://arxiv.org/abs/2605.23904) | [Code](https://github.com/microsoft/SkillOpt) | [Project page](https://microsoft.github.io/SkillOpt/) | | Resource2Skill | Distills human tutorials and reso",
               "version": null,
               "rules": {}
             },
             "2606.29538": {
+              "section": "🧭 AgentOpt Series",
               "path": "README.md",
               "context": "Project page](https://microsoft.github.io/SkillOpt/) | | Resource2Skill | Distills human tutorials and resources into executable agent skills | [arXiv](https://arxiv.org/abs/2606.29538) | [Code](https://github.com/microsoft/Resource2Skill) | [Project page](https://microsoft.github.io/Resource2Skill/) | | EnvOpt | Builds the training environme",
               "version": null,
               "rules": {}
             },
             "2611.41901": {
+              "section": "🧭 AgentOpt Series",
               "path": "README.md",
               "context": "ft/Resource2Skill) | [Project page](https://microsoft.github.io/Resource2Skill/) | | EnvOpt | Builds the training environments an agent needs | [arXiv](https://arxiv.org/abs/2611.41901) | [Code](https://github.com/microsoft/EnvOpt) | [Project page](https://microsoft.github.io/EnvOpt/) | | EvalOpt | Evolves evaluators for open-ended tasks from",
               "version": null,
               "rules": {}
             },
             "2612.02431": {
+              "section": "🧭 AgentOpt Series",
               "path": "README.md",
               "context": "osoft/EnvOpt) | [Project page](https://microsoft.github.io/EnvOpt/) | | EvalOpt | Evolves evaluators for open-ended tasks from human feedback | [arXiv](https://arxiv.org/abs/2612.02431) | [Code](https://github.com/microsoft/EvalOpt) | [Project page](https://microsoft.github.io/EvalOpt/) | | **Freehand** (this repo) | An agent harness that lea",
               "version": null,
@@ -2815,7 +2826,7 @@
           "links": []
         }
       },
-      "revision": "fc3c049be17dd60fd3f0ce834dee93ab6b105dbf",
+      "revision": "d99e89f386375084ed0730e6e27992e6f3c260c5",
       "first": "2026-12-29",
       "papers": [
         "2605.23899",
@@ -2825,15 +2836,15 @@
         "2612.02431",
         "2612.02442"
       ],
-      "remaining": 16
+      "remaining": 17
     },
     "860252770": {
       "name": "microsoft/OmniParser",
       "created": "2024-09-20T05:18:18Z",
       "branch": "master",
       "push": "2026-11-25T00:07:51Z",
-      "checked": "2026-12-29",
-      "stars": 25718,
+      "checked": "2027-01-01",
+      "stars": 25726,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -2873,8 +2884,8 @@
       "created": "2024-04-03T03:39:33Z",
       "branch": "main",
       "push": "2026-12-10T16:02:43Z",
-      "checked": "2026-12-29",
-      "stars": 15996,
+      "checked": "2027-01-01",
+      "stars": 16054,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -2990,8 +3001,8 @@
       "created": "2026-04-27T07:31:09Z",
       "branch": "main",
       "push": "2026-12-25T05:19:54Z",
-      "checked": "2026-12-29",
-      "stars": 4117,
+      "checked": "2027-01-01",
+      "stars": 4128,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -3035,8 +3046,8 @@
       "created": "2017-02-14T00:52:29Z",
       "branch": "main",
       "push": "2026-09-15T16:17:06Z",
-      "checked": "2026-12-29",
-      "stars": 18724,
+      "checked": "2027-01-01",
+      "stars": 18728,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -3089,8 +3100,8 @@
       "created": "2024-01-08T05:07:52Z",
       "branch": "main",
       "push": "2026-10-30T21:40:57Z",
-      "checked": "2026-12-29",
-      "stars": 10272,
+      "checked": "2027-01-01",
+      "stars": 10278,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -3146,8 +3157,8 @@
       "created": "2026-06-15T07:22:30Z",
       "branch": "main",
       "push": "2026-11-02T16:02:14Z",
-      "checked": "2026-12-29",
-      "stars": 1826,
+      "checked": "2027-01-01",
+      "stars": 1827,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -3200,8 +3211,8 @@
       "created": "2023-03-30T02:57:12Z",
       "branch": "main",
       "push": "2025-07-29T13:44:13Z",
-      "checked": "2026-12-29",
-      "stars": 26021,
+      "checked": "2027-01-01",
+      "stars": 26038,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -3267,9 +3278,9 @@
       "name": "microsoft/Agensh",
       "created": "2026-08-27T02:56:13Z",
       "branch": "main",
-      "push": "2026-12-29T14:29:40Z",
-      "checked": "2026-12-29",
-      "stars": 2231,
+      "push": "2026-12-30T06:15:54Z",
+      "checked": "2027-01-01",
+      "stars": 2292,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -3293,7 +3304,7 @@
           "links": []
         }
       },
-      "revision": "eab38a0f9204e42b824208620ec469575849af73",
+      "revision": "c52a3cd57b49dbaf2a71300323634cce671f222c",
       "first": "2026-12-29",
       "papers": [
         "2609.26781"
@@ -3305,8 +3316,8 @@
       "created": "2024-03-27T17:57:52Z",
       "branch": "main",
       "push": "2026-12-28T00:58:55Z",
-      "checked": "2026-12-29",
-      "stars": 37573,
+      "checked": "2027-01-01",
+      "stars": 37591,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -3368,8 +3379,8 @@
       "created": "2021-05-27T05:31:18Z",
       "branch": "main",
       "push": "2026-11-14T01:03:13Z",
-      "checked": "2026-12-29",
-      "stars": 2492,
+      "checked": "2027-01-01",
+      "stars": 2493,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -3441,8 +3452,8 @@
       "created": "2026-05-12T18:31:15Z",
       "branch": "main",
       "push": "2026-12-02T18:59:11Z",
-      "checked": "2026-12-29",
-      "stars": 672,
+      "checked": "2027-01-01",
+      "stars": 677,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -3526,7 +3537,7 @@
       "created": "2022-03-22T01:31:55Z",
       "branch": "main",
       "push": "2026-08-25T02:44:47Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 878,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -3613,8 +3624,8 @@
       "created": "2024-09-06T07:34:07Z",
       "branch": "main",
       "push": "2026-12-22T04:43:48Z",
-      "checked": "2026-12-29",
-      "stars": 620,
+      "checked": "2027-01-01",
+      "stars": 621,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -67135,30 +67146,6 @@
     }
   },
   "links": {
-    "NVIDIA/TransformerEngine": [
-      1,
-      "microsoft/ArchScale"
-    ],
-    "Arthur-Null/SRD": [
-      1,
-      "microsoft/SeqSNN"
-    ],
-    "haotian-liu/LLaVA": [
-      1,
-      "microsoft/Magma"
-    ],
-    "openvla/openvla": [
-      1,
-      "microsoft/Magma"
-    ],
-    "OSU-NLP-Group/Mind2Web": [
-      1,
-      "microsoft/Magma"
-    ],
-    "simpler-env/SimplerEnv": [
-      1,
-      "microsoft/Magma"
-    ],
     "Lifelong-Robot-Learning/LIBERO": [
       1,
       "microsoft/Magma"
@@ -67717,150 +67704,6 @@
     ]
   },
   "pending": {
-    "96553587": [
-      "facebookresearch/SparseConvNet",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "96581737": [
-      "facebookresearch/DrQA",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "98565575": [
-      "facebookresearch/ReAgent",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "110984017": [
-      "facebookresearch/kbc",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "138831170": [
-      "facebookresearch/mmf",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "156246276": [
-      "facebookresearch/text-simplification-evaluation",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "158468845": [
-      "facebookresearch/nevergrad",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "158744364": [
-      "facebookresearch/fbooja",
-      "facebookresearch",
-      0,
-      false
-    ],
-    "1232669890": [
-      "microsoft/SkillOpt",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1004147641": [
-      "microsoft/agent-lightning",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1461163610": [
-      "microsoft/FreeHand",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "860252770": [
-      "microsoft/OmniParser",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "781261349": [
-      "microsoft/RD-Agent",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1222257602": [
-      "microsoft/ResearchStudio",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "81887991": [
-      "microsoft/AirSim",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "740316987": [
-      "microsoft/UFO",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1269879658": [
-      "microsoft/Mage",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "621118467": [
-      "microsoft/JARVIS",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1348005664": [
-      "microsoft/Agensh",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "778431525": [
-      "microsoft/graphrag",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "371257414": [
-      "microsoft/Graphormer",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1236957585": [
-      "microsoft/Resource2Skill",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "472572915": [
-      "microsoft/DCVC",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "853204060": [
-      "microsoft/mattersim",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
     "861761349": [
       "microsoft/MoGe",
       "arxiv in:readme org:microsoft",
@@ -70973,6 +70816,607 @@
       "fla-org/flash-linear-attention",
       "microsoft/ArchScale",
       1
+    ],
+    "539057023": [
+      "NVIDIA/TransformerEngine",
+      "microsoft/ArchScale",
+      1
+    ],
+    "619082729": [
+      "Arthur-Null/SRD",
+      "microsoft/SeqSNN",
+      1
+    ],
+    "629102662": [
+      "haotian-liu/LLaVA",
+      "microsoft/Magma",
+      1
+    ],
+    "631014879": [
+      "OSU-NLP-Group/Mind2Web",
+      "microsoft/Magma",
+      1
+    ],
+    "776527409": [
+      "simpler-env/SimplerEnv",
+      "microsoft/Magma",
+      1
+    ],
+    "1016423859": [
+      "sapientinc/HRM",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "948904124": [
+      "SkyworkAI/Skywork-R1V",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "932076703": [
+      "mbzuai-oryx/Awesome-LLM-Post-training",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1004563738": [
+      "DavidZWZ/Awesome-RAG-Reasoning",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "565563619": [
+      "ysymyth/ReAct",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "929050264": [
+      "seal-rg/recurrent-pretraining",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1323919094": [
+      "UditAkhourii/neuroarxiv",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "742667785": [
+      "shure-dev/Awesome-LLM-Papers-Comprehensive-Topics",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "910395438": [
+      "PRIME-RL/PRIME",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "881292539": [
+      "NJUAgent/Awesome-LLM-Reasoning-with-NeSy",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1161038816": [
+      "sunrainyg/RandOpt",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "494468353": [
+      "OpenBioLink/ThoughtSource",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "911680526": [
+      "RUC-NLPIR/Search-o1",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "721539172": [
+      "reasoning-survey/Awesome-Reasoning-Foundation-Models",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "231780455": [
+      "ccclyu/awesome-deeplogic",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "886448921": [
+      "masamasa59/ai-agent-papers",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "971091060": [
+      "PRIME-RL/TTRL",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "567774780": [
+      "reasoning-machines/pal",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "971293318": [
+      "stepfun-ai/Step1X-Edit",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "622581880": [
+      "posgnu/rci-agent",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "956332356": [
+      "RUC-NLPIR/WebThinker",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1071726124": [
+      "lucidrains/tiny-recursive-model",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "923252926": [
+      "open-thoughts/open-thoughts",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "945406461": [
+      "hustvl/AlphaDrive",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "702183597": [
+      "SuperBruceJia/Awesome-LLM-Self-Consistency",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "872813089": [
+      "sail-sg/oat",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "891746957": [
+      "balrog-ai/BALROG",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "939771962": [
+      "Wild-Cooperation-Hub/Awesome-MLLM-Reasoning-Benchmarks",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "989893422": [
+      "PRIME-RL/SimpleVLA-RL",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "161720525": [
+      "rowanz/r2c",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1099546176": [
+      "NVlabs/alpamayo",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "967908227": [
+      "GAIR-NLP/OctoThinker",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "857617034": [
+      "pseudotensor/open-strawberry",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "886164888": [
+      "clement-bonnet/lpn",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1003770391": [
+      "UMass-Embodied-AGI/Mirage",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "808947743": [
+      "IAAR-Shanghai/ICSFSurvey",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1468373092": [
+      "mbzuai-oryx/LoopedWSP",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1395116154": [
+      "StartLuxLabs/StartLux-Decision",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "720608869": [
+      "meta-prompting/meta-prompting",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "930488698": [
+      "LLM360/Reasoning360",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1066471156": [
+      "RUC-NLPIR/DeepAgent",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "676875275": [
+      "iiis-ai/cumulative-reasoning",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "177295490": [
+      "leduckhai/Sentiment-Reasoning",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "937837971": [
+      "turningpoint-ai/VisualThinker-R1-Zero",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "958321496": [
+      "UCSC-VLAA/MedReason",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "991919898": [
+      "PRIME-RL/Entropy-Mechanism-of-RL",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1064849471": [
+      "NVlabs/RLP",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "996392031": [
+      "zhenyi4/codi",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "698799276": [
+      "allenai/lumos",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1054631603": [
+      "blacksnail789521/Time-Series-Reasoning-Survey",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "962524911": [
+      "eqimp/hogwild_llm",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1124623083": [
+      "lcqysl/DiffThinker",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "610618451": [
+      "zjunlp/EasyInstruct",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1249719310": [
+      "zchoi/Awesome-Post-Training-for-MLLMs",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "994415380": [
+      "bowang-lab/BioReason",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "981865038": [
+      "DataArcTech/SQL-R1",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "997120524": [
+      "DavidZWZ/Awesome-Deep-Research",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "902393964": [
+      "lucidrains/coconut-pytorch",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1195892036": [
+      "lcqysl/GEMS",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1129387981": [
+      "AMAP-ML/Thinking-with-Map",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1098112571": [
+      "ekonwang/GeoVista",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "748922831": [
+      "yifanzhang-pro/AutoMathText",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "926933005": [
+      "tyler-romero/microR1",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "901162780": [
+      "zjunlp/LightThinker",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1141366737": [
+      "lasgroup/SDPO",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "679079596": [
+      "Alab-NII/chain-of-thought",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1025660537": [
+      "lucidrains/HRM",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "763236204": [
+      "TIGER-AI-Lab/StructLM",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1007705288": [
+      "Hoar012/Awesome-Multimodal-Embodied-AI",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1008775535": [
+      "alexiglad/EBT",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "873703999": [
+      "genrm-star/genrm-critiques",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1248392769": [
+      "NVlabs/alpamayo-coc-autolabeler",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "687815603": [
+      "TIGER-AI-Lab/MAmmoTH",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "746422578": [
+      "RManLuo/ChatRule",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "991431218": [
+      "vaew/Awesome-spatial-visual-reasoning-MLLMs",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1356607698": [
+      "Mrkkew/Awesome-Loop-Transformers",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "637456816": [
+      "TianHongZXY/CoRe",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1112757335": [
+      "NVlabs/GDPO",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1171205135": [
+      "NVlabs/alpamayo1.5",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "688046236": [
+      "zjunlp/KnowAgent",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "875867769": [
+      "HKUNLP/diffusion-vs-ar",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "754690615": [
+      "WooooDyy/LLM-Reverse-Curriculum-RL",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1070226056": [
+      "tmlr-group/AlphaApollo",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "622628228": [
+      "debjitpaul/refiner",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1010055053": [
+      "zai-org/GLM-V",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "857705179": [
+      "diagram-of-thought/diagram-of-thought",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "931557915": [
+      "BaohaoLiao/RSD",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "945930963": [
+      "sileod/reasoning-core",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "927943606": [
+      "zou-group/sirius",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "705967381": [
+      "uclaml/Rephrase-and-Respond",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "929766311": [
+      "CJReinforce/PURE",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "877145640": [
+      "liziniu/GEM",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1000161083": [
+      "NVlabs/NFT",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "620333997": [
+      "madaan/self-refine",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "1062171191": [
+      "NVlabs/qerl",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
+    ],
+    "701868592": [
+      "anchen1011/FireAct",
+      "arxiv in:readme topic:reasoning",
+      0,
+      false
     ]
   },
   "cursors": {
@@ -72925,6 +73369,46 @@
         "Speech": 5
       },
       "queued": 600,
+      "matches": 284
+    },
+    {
+      "day": "2027-01-01",
+      "mode": "daily",
+      "requests": 35,
+      "scanned": 377,
+      "areas": {
+        "Retrieval": 7,
+        "Coding": 6,
+        "Scientific discovery": 9,
+        "Agents": 43,
+        "Education": 1,
+        "Graph learning": 11,
+        "Language models": 24,
+        "Multimedia": 2,
+        "Spatiotemporal models": 7,
+        "Recommendation": 23,
+        "Reinforcement learning": 25,
+        "Clustering": 1,
+        "Optimization": 2,
+        "Image generation": 3,
+        "Evaluation": 36,
+        "Computer vision": 29,
+        "Programming languages": 1,
+        "Model efficiency": 39,
+        "Scientific computing": 18,
+        "Robotics": 8,
+        "Causal inference": 1,
+        "Video compression": 7,
+        "Image compression": 4,
+        "Privacy": 4,
+        "Reasoning": 2,
+        "Visualization": 2,
+        "Video generation": 6,
+        "Multimodal models": 14,
+        "Machine learning": 11,
+        "Speech": 5
+      },
+      "queued": 677,
       "matches": 284
     }
   ],
