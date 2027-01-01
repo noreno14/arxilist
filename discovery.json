@@ -912,7 +912,13 @@
     "compvis/taming-transformers": "322324704",
     "openai/improved-diffusion": "337207225",
     "openai/clip": "321960447",
-    "zhaojingjing713/spatia": "1110373886"
+    "zhaojingjing713/spatia": "1110373886",
+    "wan-video/wan2.2": "1027579552",
+    "facebookresearch/map-anything": "1050515012",
+    "facebookresearch/sam3": "1021587722",
+    "haoyi-duan/worldscore": "958229916",
+    "facebookresearch/mask2former": "431546588",
+    "openai/video-pre-training": "506356072"
   },
   "repos": {
     "35127847": {
@@ -5178,7 +5184,7 @@
       "created": "2025-05-19T23:30:33Z",
       "branch": "main",
       "push": "2026-11-11T06:23:27Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 426,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -5222,8 +5228,8 @@
       "created": "2025-06-06T08:04:52Z",
       "branch": "main",
       "push": "2026-12-23T05:45:14Z",
-      "checked": "2026-12-29",
-      "stars": 66,
+      "checked": "2027-01-01",
+      "stars": 67,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -5276,7 +5282,7 @@
       "created": "2023-05-18T05:53:58Z",
       "branch": "main",
       "push": "2026-12-15T01:02:50Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 123,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -5339,8 +5345,8 @@
       "created": "2024-12-02T05:44:19Z",
       "branch": "main",
       "push": "2026-10-27T05:03:08Z",
-      "checked": "2026-12-29",
-      "stars": 14749,
+      "checked": "2027-01-01",
+      "stars": 14812,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -5375,8 +5381,8 @@
       "created": "2023-05-20T18:04:43Z",
       "branch": "main",
       "push": "2025-06-04T15:56:12Z",
-      "checked": "2026-12-29",
-      "stars": 2244,
+      "checked": "2027-01-01",
+      "stars": 2243,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -5418,8 +5424,8 @@
       "created": "2024-10-08T07:55:53Z",
       "branch": "main",
       "push": "2026-12-22T04:24:27Z",
-      "checked": "2026-12-29",
-      "stars": 227,
+      "checked": "2027-01-01",
+      "stars": 226,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -5476,8 +5482,8 @@
       "created": "2025-06-26T06:51:05Z",
       "branch": "main",
       "push": "2026-07-10T12:45:20Z",
-      "checked": "2026-12-29",
-      "stars": 429,
+      "checked": "2027-01-01",
+      "stars": 435,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -5512,7 +5518,7 @@
       "created": "2025-06-27T04:44:22Z",
       "branch": "main",
       "push": "2026-03-31T04:26:25Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 350,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -5594,7 +5600,7 @@
       "created": "2025-06-04T07:52:32Z",
       "branch": "main",
       "push": "2026-12-03T09:03:56Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 432,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -5632,8 +5638,8 @@
       "created": "2024-10-09T09:06:30Z",
       "branch": "main",
       "push": "2026-12-22T05:38:19Z",
-      "checked": "2026-12-29",
-      "stars": 102,
+      "checked": "2027-01-01",
+      "stars": 103,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -5668,7 +5674,7 @@
       "created": "2024-02-15T07:03:33Z",
       "branch": "main",
       "push": "2025-10-28T06:54:38Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 291,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -5713,8 +5719,8 @@
       "created": "2022-06-14T10:41:36Z",
       "branch": "main",
       "push": "2026-11-19T23:09:31Z",
-      "checked": "2026-12-29",
-      "stars": 536,
+      "checked": "2027-01-01",
+      "stars": 537,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -5773,8 +5779,8 @@
       "created": "2026-07-22T16:39:39Z",
       "branch": "main",
       "push": "2026-12-27T17:09:14Z",
-      "checked": "2026-12-29",
-      "stars": 68,
+      "checked": "2027-01-01",
+      "stars": 71,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -5844,7 +5850,7 @@
       "created": "2024-05-23T06:54:33Z",
       "branch": "main",
       "push": "2026-12-10T05:21:04Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 97,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -5900,8 +5906,8 @@
       "created": "2019-07-23T04:15:28Z",
       "branch": "master",
       "push": "2026-12-23T09:25:00Z",
-      "checked": "2026-12-29",
-      "stars": 22260,
+      "checked": "2027-01-01",
+      "stars": 22256,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -6100,7 +6106,7 @@
       "created": "2024-08-27T09:52:56Z",
       "branch": "main",
       "push": "2025-09-12T08:26:02Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 1434,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -6145,7 +6151,7 @@
       "created": "2024-11-22T21:51:45Z",
       "branch": "main",
       "push": "2026-03-03T00:16:38Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 1951,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -6188,9 +6194,9 @@
       "name": "microsoft/RepoLaunch",
       "created": "2025-09-08T13:35:28Z",
       "branch": "main",
-      "push": "2026-12-22T11:35:11Z",
-      "checked": "2026-12-29",
-      "stars": 315,
+      "push": "2027-01-01T01:31:02Z",
+      "checked": "2027-01-01",
+      "stars": 316,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -6247,7 +6253,7 @@
       "created": "2021-11-26T09:55:23Z",
       "branch": "main",
       "push": "2024-04-17T09:11:25Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 988,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -6297,9 +6303,9 @@
       "name": "microsoft/flint-chart",
       "created": "2026-05-13T00:00:28Z",
       "branch": "main",
-      "push": "2026-12-23T05:55:02Z",
-      "checked": "2026-12-29",
-      "stars": 4671,
+      "push": "2026-12-31T13:14:31Z",
+      "checked": "2027-01-01",
+      "stars": 4680,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -6354,7 +6360,7 @@
       "created": "2025-05-23T13:42:46Z",
       "branch": "main",
       "push": "2025-05-30T16:17:47Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 136,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -6396,7 +6402,7 @@
       "created": "2022-11-11T17:24:12Z",
       "branch": "main",
       "push": "2026-09-10T23:33:53Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 94,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -6432,7 +6438,7 @@
       "created": "2025-10-29T16:23:22Z",
       "branch": "main",
       "push": "2026-09-22T14:45:27Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 6266,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -6480,7 +6486,7 @@
       "created": "2025-05-25T02:09:28Z",
       "branch": "main",
       "push": "2026-07-02T09:19:29Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "stars": 161,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -67152,30 +67158,6 @@
     }
   },
   "links": {
-    "Wan-Video/Wan2.2": [
-      1,
-      "microsoft/LatentSpatialMemory"
-    ],
-    "facebookresearch/map-anything": [
-      1,
-      "microsoft/LatentSpatialMemory"
-    ],
-    "facebookresearch/sam3": [
-      1,
-      "microsoft/LatentSpatialMemory"
-    ],
-    "haoyi-duan/WorldScore": [
-      1,
-      "microsoft/LatentSpatialMemory"
-    ],
-    "facebookresearch/Mask2Former": [
-      1,
-      "microsoft/X-Decoder"
-    ],
-    "openai/Video-Pre-Training": [
-      1,
-      "microsoft/mineworld"
-    ],
     "Stability-AI/generative-models": [
       1,
       "microsoft/mineworld"
@@ -67726,150 +67708,6 @@
     ]
   },
   "pending": {
-    "986645923": [
-      "microsoft/GUI-Actor",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "997254640": [
-      "microsoft/GenCodec",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "642236923": [
-      "microsoft/DPSDA",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "897148306": [
-      "microsoft/TRELLIS",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "643298473": [
-      "microsoft/LLaVA-Med",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "869385351": [
-      "microsoft/SeerAttention",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1008830587": [
-      "microsoft/DAViD",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1009405275": [
-      "microsoft/ArchScale",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "995925757": [
-      "microsoft/DeepVideoDiscovery",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "869996621": [
-      "microsoft/PEACE",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "757877046": [
-      "microsoft/LongRoPE",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "503315788": [
-      "microsoft/causica",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1309039999": [
-      "microsoft/EnvOpt",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "804733113": [
-      "microsoft/SeqSNN",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "198350484": [
-      "microsoft/unilm",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "848189443": [
-      "microsoft/rStar",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "892836375": [
-      "microsoft/Magma",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1052739483": [
-      "microsoft/RepoLaunch",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "432129876": [
-      "microsoft/VQ-Diffusion",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1237164513": [
-      "microsoft/flint-chart",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "989056491": [
-      "microsoft/fides",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "564864688": [
-      "microsoft/binder",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1085876386": [
-      "microsoft/fara",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "989867911": [
-      "microsoft/wina",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
     "764420850": [
       "microsoft/chunk-attention",
       "arxiv in:readme org:microsoft",
@@ -71325,6 +71163,36 @@
       "ZhaoJingjing713/Spatia",
       "microsoft/LatentSpatialMemory",
       1
+    ],
+    "1027579552": [
+      "Wan-Video/Wan2.2",
+      "microsoft/LatentSpatialMemory",
+      1
+    ],
+    "1050515012": [
+      "facebookresearch/map-anything",
+      "microsoft/LatentSpatialMemory",
+      1
+    ],
+    "1021587722": [
+      "facebookresearch/sam3",
+      "microsoft/LatentSpatialMemory",
+      1
+    ],
+    "958229916": [
+      "haoyi-duan/WorldScore",
+      "microsoft/LatentSpatialMemory",
+      1
+    ],
+    "431546588": [
+      "facebookresearch/Mask2Former",
+      "microsoft/X-Decoder",
+      1
+    ],
+    "506356072": [
+      "openai/Video-Pre-Training",
+      "microsoft/mineworld",
+      1
     ]
   },
   "cursors": {
@@ -73777,6 +73645,46 @@
         "Speech": 5
       },
       "queued": 659,
+      "matches": 284
+    },
+    {
+      "day": "2027-01-01",
+      "mode": "discover",
+      "requests": 32,
+      "scanned": 377,
+      "areas": {
+        "Retrieval": 7,
+        "Coding": 6,
+        "Scientific discovery": 9,
+        "Agents": 43,
+        "Education": 1,
+        "Graph learning": 11,
+        "Language models": 24,
+        "Multimedia": 2,
+        "Spatiotemporal models": 7,
+        "Recommendation": 23,
+        "Reinforcement learning": 25,
+        "Clustering": 1,
+        "Optimization": 2,
+        "Image generation": 3,
+        "Evaluation": 36,
+        "Computer vision": 29,
+        "Programming languages": 1,
+        "Model efficiency": 39,
+        "Scientific computing": 18,
+        "Robotics": 8,
+        "Causal inference": 1,
+        "Video compression": 7,
+        "Image compression": 4,
+        "Privacy": 4,
+        "Reasoning": 2,
+        "Visualization": 2,
+        "Video generation": 6,
+        "Multimodal models": 14,
+        "Machine learning": 11,
+        "Speech": 5
+      },
+      "queued": 641,
       "matches": 284
     }
   ],
