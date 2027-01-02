@@ -918,7 +918,13 @@
     "facebookresearch/sam3": "1021587722",
     "haoyi-duan/worldscore": "958229916",
     "facebookresearch/mask2former": "431546588",
-    "openai/video-pre-training": "506356072"
+    "openai/video-pre-training": "506356072",
+    "stability-ai/generative-models": "656933936",
+    "sgl-project/sglang": "740303686",
+    "nvidia/physicsnemo": "593782352",
+    "google-deepmind/weathernext": "666376652",
+    "junyanz/pytorch-cyclegan-and-pix2pix": "88612945",
+    "nvidia/pix2pixhd": "112777740"
   },
   "repos": {
     "35127847": {
@@ -6522,7 +6528,7 @@
       "created": "2024-02-28T03:23:49Z",
       "branch": "main",
       "push": "2025-04-18T05:02:01Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 90,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -6558,7 +6564,7 @@
       "created": "2020-08-10T20:52:55Z",
       "branch": "main",
       "push": "2022-05-05T11:49:58Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 520,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -6594,8 +6600,8 @@
       "created": "2024-05-30T08:05:17Z",
       "branch": "main",
       "push": "2025-10-13T21:51:01Z",
-      "checked": "2026-12-29",
-      "stars": 4040,
+      "checked": "2027-01-02",
+      "stars": 4041,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -6630,7 +6636,7 @@
       "created": "2022-10-20T09:46:22Z",
       "branch": "main",
       "push": "2026-12-24T00:24:16Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 512,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -6746,9 +6752,9 @@
       "name": "microsoft/AutoSaddler",
       "created": "2026-05-11T04:58:22Z",
       "branch": "main",
-      "push": "2026-12-29T07:14:29Z",
-      "checked": "2026-12-29",
-      "stars": 266,
+      "push": "2027-01-01T02:18:57Z",
+      "checked": "2027-01-02",
+      "stars": 289,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -6757,11 +6763,30 @@
       "maturity": 100,
       "cache": {
         "README.md": {
-          "sha": "1408df2d0d2a8303782d782570c36203fed3875f",
+          "sha": "e8c8cb483046447edaddae3a2d5150cfd6cf7a67",
           "evidence": {
             "2608.23041": {
+              "section": "📝 Citation",
               "path": "README.md",
-              "context": "n and Pengfei Gao and Chanyoung Park and Yongqiang Yao and Rao Fu and Elsie Nallipogu and Qingwei Lin and Saravan Rajmohan and Dongmei Zhang}, year={2026}, eprint={2608.23041}, archivePrefix={arXiv}, primaryClass={cs.AI}, url={https://arxiv.org/abs/2608.23041}, } ```",
+              "context": "n and Pengfei Gao and Chanyoung Park and Yongqiang Yao and Rao Fu and Elsie Nallipogu and Qingwei Lin and Saravan Rajmohan and Dongmei Zhang}, year={2026}, eprint={2608.23041}, archivePrefix={arXiv}, primaryClass={cs.AI}, url={https://arxiv.org/abs/2608.23041}, } ``` If you use ActiveSaddler or ParetoSaddler, please also cite",
+              "version": null,
+              "rules": {
+                "structured": 15
+              }
+            },
+            "2610.00906": {
+              "section": "📝 Citation",
+              "path": "README.md",
+              "context": "Zhang and Wook-Shin Han and Pengfei Gao and Chanyoung Park and Yongqiang Yao and Rao Fu and Elsie Nallipogu and Qingwei Lin and Victor Rühle}, year={2026}, eprint={2610.00906}, archivePrefix={arXiv}, primaryClass={cs.AI}, url={https://arxiv.org/abs/2610.00906}, } @misc{qian2026paretosaddler, title={ParetoSaddler: Pareto-Gui",
+              "version": null,
+              "rules": {
+                "structured": 15
+              }
+            },
+            "2611.02079": {
+              "section": "📝 Citation",
+              "path": "README.md",
+              "context": "zhi Chen and Xinnuo Xu and Yu Kang and Xinran Zheng and Gagan Somashekar and Xuchao Zhang and Chetan Bansal and Qingwei Lin and Victor Rühle}, year={2026}, eprint={2611.02079}, archivePrefix={arXiv}, primaryClass={cs.AI}, url={https://arxiv.org/abs/2611.02079}, } ```",
               "version": null,
               "rules": {
                 "structured": 15
@@ -6776,7 +6801,7 @@
           "links": []
         },
         "docs/design/autosaddler_v3_architecture_overview.md": {
-          "sha": "6262f7a8d72b03f6493da7a45e771d585baee49c",
+          "sha": "d1e9760029116e6e5ca25d1575aeb968e23d4439",
           "evidence": {},
           "links": []
         },
@@ -6791,10 +6816,12 @@
           "links": []
         }
       },
-      "revision": "cdaab12cde6d8529a25b628e22df0ef58f459d42",
+      "revision": "0912eebc84fa08efebdc5ac8bd0c170a29802c90",
       "first": "2026-12-29",
       "papers": [
-        "2608.23041"
+        "2608.23041",
+        "2610.00906",
+        "2611.02079"
       ],
       "remaining": 1
     },
@@ -6803,8 +6830,8 @@
       "created": "2025-02-04T19:33:15Z",
       "branch": "main",
       "push": "2026-11-24T15:07:38Z",
-      "checked": "2026-12-29",
-      "stars": 106,
+      "checked": "2027-01-02",
+      "stars": 108,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
       "depth": 0,
@@ -6839,7 +6866,7 @@
       "created": "2023-05-01T03:31:11Z",
       "branch": "main",
       "push": "2023-07-22T23:28:32Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 67,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -6875,7 +6902,7 @@
       "created": "2024-04-09T02:45:25Z",
       "branch": "main",
       "push": "2024-04-18T07:28:16Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 477,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -6911,7 +6938,7 @@
       "created": "2026-05-01T00:50:32Z",
       "branch": "main",
       "push": "2026-08-27T14:41:41Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 347,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -6953,7 +6980,7 @@
       "created": "2025-06-18T05:50:25Z",
       "branch": "main",
       "push": "2026-09-16T06:58:50Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 213,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -6989,7 +7016,7 @@
       "created": "2026-07-23T06:09:54Z",
       "branch": "main",
       "push": "2026-09-15T07:15:45Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 316,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -7025,7 +7052,7 @@
       "created": "2024-10-31T04:51:40Z",
       "branch": "main",
       "push": "2026-04-13T20:51:40Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 67,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -7061,7 +7088,7 @@
       "created": "2024-07-16T17:32:00Z",
       "branch": "main",
       "push": "2026-12-24T06:33:53Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 38,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -7161,7 +7188,7 @@
       "created": "2022-11-28T02:02:55Z",
       "branch": "v2.0",
       "push": "2023-10-05T04:07:00Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 1343,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -7206,7 +7233,7 @@
       "created": "2026-04-06T23:29:53Z",
       "branch": "main",
       "push": "2026-06-12T03:31:45Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 125,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -7243,7 +7270,7 @@
       "created": "2025-09-30T21:59:59Z",
       "branch": "main",
       "push": "2025-10-14T08:12:20Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 144,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -7281,7 +7308,7 @@
       "created": "2018-10-02T18:09:18Z",
       "branch": "master",
       "push": "2026-12-15T15:49:01Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 343,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -7337,7 +7364,7 @@
       "created": "2025-09-25T19:11:27Z",
       "branch": "main",
       "push": "2026-09-25T20:46:08Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 189,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -7371,7 +7398,7 @@
       "created": "2023-10-10T01:15:30Z",
       "branch": "main",
       "push": "2024-05-31T20:49:50Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 89,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -7407,7 +7434,7 @@
       "created": "2024-07-26T19:51:30Z",
       "branch": "main",
       "push": "2026-12-21T19:52:45Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 169,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -7443,7 +7470,7 @@
       "created": "2025-02-20T12:28:45Z",
       "branch": "main",
       "push": "2026-05-08T15:04:42Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 501,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -7491,7 +7518,7 @@
       "created": "2023-04-27T07:46:20Z",
       "branch": "main",
       "push": "2026-12-03T09:17:40Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 100,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -7528,7 +7555,7 @@
       "created": "2023-12-14T03:13:15Z",
       "branch": "main",
       "push": "2024-04-15T19:00:19Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 110,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -7565,7 +7592,7 @@
       "created": "2025-11-25T08:31:39Z",
       "branch": "main",
       "push": "2026-02-06T08:58:17Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 85,
       "archived": false,
       "source": "arxiv in:readme org:microsoft",
@@ -67158,30 +67185,6 @@
     }
   },
   "links": {
-    "Stability-AI/generative-models": [
-      1,
-      "microsoft/mineworld"
-    ],
-    "sgl-project/sglang": [
-      1,
-      "microsoft/llm-42"
-    ],
-    "NVIDIA/modulus": [
-      1,
-      "NVIDIA/earth2mip"
-    ],
-    "google-deepmind/graphcast": [
-      1,
-      "NVIDIA/earth2mip"
-    ],
-    "junyanz/pytorch-CycleGAN-and-pix2pix": [
-      1,
-      "NVIDIA/vid2vid"
-    ],
-    "NVIDIA/pix2pixHD": [
-      1,
-      "NVIDIA/vid2vid"
-    ],
     "NVlabs/SPADE": [
       1,
       "NVIDIA/UnsupervisedLandmarkLearning"
@@ -67708,150 +67711,6 @@
     ]
   },
   "pending": {
-    "764420850": [
-      "microsoft/chunk-attention",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "286576609": [
-      "microsoft/HoloLens2ForCV",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "808015120": [
-      "microsoft/PromptWizard",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "554730813": [
-      "microsoft/robustlearn",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1235183972": [
-      "microsoft/AutoSaddler",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "927333828": [
-      "microsoft/retrochimera",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "634734380": [
-      "microsoft/clinical-self-verification",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "784017467": [
-      "microsoft/rho",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1226087495": [
-      "microsoft/LatentSpatialMemory",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1004098930": [
-      "microsoft/villa-x",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1309587458": [
-      "microsoft/VibeASR.cpp",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "881200692": [
-      "microsoft/InvisMark",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "829565581": [
-      "microsoft/tale-suite",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "571382750": [
-      "microsoft/X-Decoder",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1203307976": [
-      "microsoft/delegate52",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1067453203": [
-      "microsoft/acon",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "151300728": [
-      "microsoft/jericho",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1064257469": [
-      "microsoft/global-renewables-watch",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "702765850": [
-      "microsoft/ToolTalk",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "834265687": [
-      "microsoft/SecRL",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "936035561": [
-      "microsoft/mineworld",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "633298050": [
-      "microsoft/CoML",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "731416069": [
-      "microsoft/Peekaboo",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
-    "1103711787": [
-      "microsoft/InfoAgent",
-      "arxiv in:readme org:microsoft",
-      0,
-      false
-    ],
     "716013291": [
       "microsoft/Everything-of-Thoughts-XoT",
       "arxiv in:readme org:microsoft",
@@ -71193,6 +71052,36 @@
       "openai/Video-Pre-Training",
       "microsoft/mineworld",
       1
+    ],
+    "656933936": [
+      "Stability-AI/generative-models",
+      "microsoft/mineworld",
+      1
+    ],
+    "740303686": [
+      "sgl-project/sglang",
+      "microsoft/llm-42",
+      1
+    ],
+    "593782352": [
+      "NVIDIA/physicsnemo",
+      "NVIDIA/earth2mip",
+      1
+    ],
+    "666376652": [
+      "google-deepmind/weathernext",
+      "NVIDIA/earth2mip",
+      1
+    ],
+    "88612945": [
+      "junyanz/pytorch-CycleGAN-and-pix2pix",
+      "NVIDIA/vid2vid",
+      1
+    ],
+    "112777740": [
+      "NVIDIA/pix2pixHD",
+      "NVIDIA/vid2vid",
+      1
     ]
   },
   "cursors": {
@@ -73685,6 +73574,46 @@
         "Speech": 5
       },
       "queued": 641,
+      "matches": 284
+    },
+    {
+      "day": "2027-01-02",
+      "mode": "discover",
+      "requests": 33,
+      "scanned": 377,
+      "areas": {
+        "Retrieval": 7,
+        "Coding": 6,
+        "Scientific discovery": 9,
+        "Agents": 43,
+        "Education": 1,
+        "Graph learning": 11,
+        "Language models": 24,
+        "Multimedia": 2,
+        "Spatiotemporal models": 7,
+        "Recommendation": 23,
+        "Reinforcement learning": 25,
+        "Clustering": 1,
+        "Optimization": 2,
+        "Image generation": 3,
+        "Evaluation": 36,
+        "Computer vision": 29,
+        "Programming languages": 1,
+        "Model efficiency": 39,
+        "Scientific computing": 18,
+        "Robotics": 8,
+        "Causal inference": 1,
+        "Video compression": 7,
+        "Image compression": 4,
+        "Privacy": 4,
+        "Reasoning": 2,
+        "Visualization": 2,
+        "Video generation": 6,
+        "Multimodal models": 14,
+        "Machine learning": 11,
+        "Speech": 5
+      },
+      "queued": 623,
       "matches": 284
     }
   ],
