@@ -929,7 +929,13 @@
     "tomasjakab/imm": "159856751",
     "verbiiz/rigl-torch": "306570898",
     "bdi-pathogens/openabm-covid19": "256169935",
-    "googlecloudplatform/covid-19-open-data": "282079576"
+    "googlecloudplatform/covid-19-open-data": "282079576",
+    "mars-eai/robofactory": "952483489",
+    "real-stanford/diffusion_policy": "610943527",
+    "tri-ml/prismatic-vlms": "756761504",
+    "facebookresearch/vggt": "934997412",
+    "qwenlm/qwen3": "752925682",
+    "facebookresearch/dinov2": "620911108"
   },
   "repos": {
     "35127847": {
@@ -8905,7 +8911,7 @@
       "created": "2024-11-06T19:23:20Z",
       "branch": "main",
       "push": "2026-12-09T16:52:21Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 1290,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
@@ -9151,7 +9157,7 @@
       "created": "2023-08-25T20:22:59Z",
       "branch": "main",
       "push": "2026-01-28T18:37:34Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 257,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
@@ -9218,7 +9224,7 @@
       "created": "2026-03-23T19:58:28Z",
       "branch": "main",
       "push": "2026-11-16T17:39:50Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 78,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
@@ -9259,8 +9265,8 @@
       "created": "2025-06-09T20:15:50Z",
       "branch": "main",
       "push": "2025-10-24T03:19:50Z",
-      "checked": "2026-12-29",
-      "stars": 635,
+      "checked": "2027-01-02",
+      "stars": 636,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
       "depth": 0,
@@ -9295,7 +9301,7 @@
       "created": "2026-03-04T23:59:22Z",
       "branch": "main",
       "push": "2026-12-16T04:35:36Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 362,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
@@ -9351,8 +9357,8 @@
       "created": "2025-08-08T08:43:42Z",
       "branch": "main",
       "push": "2025-10-15T19:23:37Z",
-      "checked": "2026-12-29",
-      "stars": 130,
+      "checked": "2027-01-02",
+      "stars": 131,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
       "depth": 0,
@@ -9407,8 +9413,8 @@
       "created": "2025-07-15T17:01:58Z",
       "branch": "main",
       "push": "2025-08-13T23:31:35Z",
-      "checked": "2026-12-29",
-      "stars": 164,
+      "checked": "2027-01-02",
+      "stars": 165,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
       "depth": 0,
@@ -9444,8 +9450,8 @@
       "created": "2025-08-08T18:31:21Z",
       "branch": "main",
       "push": "2025-08-28T14:22:28Z",
-      "checked": "2026-12-29",
-      "stars": 257,
+      "checked": "2027-01-02",
+      "stars": 265,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
       "depth": 0,
@@ -9485,8 +9491,8 @@
       "created": "2024-04-09T23:13:20Z",
       "branch": "main",
       "push": "2026-11-03T17:25:22Z",
-      "checked": "2026-12-29",
-      "stars": 1663,
+      "checked": "2027-01-02",
+      "stars": 1664,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
       "depth": 0,
@@ -9563,7 +9569,7 @@
       "created": "2024-11-06T14:42:24Z",
       "branch": "main",
       "push": "2024-11-19T03:22:57Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 218,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
@@ -9600,8 +9606,8 @@
       "created": "2025-03-11T18:34:24Z",
       "branch": "main",
       "push": "2026-12-08T17:45:23Z",
-      "checked": "2026-12-29",
-      "stars": 8548,
+      "checked": "2027-01-02",
+      "stars": 8561,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
       "depth": 0,
@@ -9636,8 +9642,8 @@
       "created": "2018-08-14T23:27:15Z",
       "branch": "master",
       "push": "2022-05-17T05:09:30Z",
-      "checked": "2026-12-29",
-      "stars": 8689,
+      "checked": "2027-01-02",
+      "stars": 8687,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
       "depth": 0,
@@ -9676,8 +9682,8 @@
       "created": "2026-05-19T15:39:32Z",
       "branch": "main",
       "push": "2026-11-26T10:14:50Z",
-      "checked": "2026-12-29",
-      "stars": 118,
+      "checked": "2027-01-02",
+      "stars": 119,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
       "depth": 0,
@@ -9721,7 +9727,7 @@
       "created": "2026-06-22T14:44:07Z",
       "branch": "main",
       "push": "2026-10-19T22:36:21Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 15,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
@@ -9771,7 +9777,7 @@
       "created": "2025-10-15T01:48:04Z",
       "branch": "main",
       "push": "2026-12-27T19:00:40Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 48,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
@@ -9819,7 +9825,7 @@
       "created": "2020-01-13T22:56:07Z",
       "branch": "master",
       "push": "2020-02-12T00:13:38Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 48,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
@@ -9867,7 +9873,7 @@
       "created": "2025-05-06T22:57:20Z",
       "branch": "main",
       "push": "2026-12-14T14:19:43Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 11,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
@@ -9912,7 +9918,7 @@
       "created": "2026-09-18T21:05:06Z",
       "branch": "main",
       "push": "2026-12-17T21:09:51Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 27,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
@@ -9953,7 +9959,7 @@
       "created": "2025-10-15T01:52:34Z",
       "branch": "main",
       "push": "2026-12-28T21:55:22Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 44,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
@@ -9989,8 +9995,8 @@
       "created": "2026-05-22T18:08:59Z",
       "branch": "main",
       "push": "2026-12-21T12:17:04Z",
-      "checked": "2026-12-29",
-      "stars": 298,
+      "checked": "2027-01-02",
+      "stars": 300,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
       "depth": 0,
@@ -10035,7 +10041,7 @@
       "created": "2026-03-03T01:07:10Z",
       "branch": "main",
       "push": "2026-12-29T20:45:44Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 126,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
@@ -10069,7 +10075,7 @@
       "created": "2026-07-24T17:43:16Z",
       "branch": "main",
       "push": "2026-08-20T22:56:01Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 7,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
@@ -10120,7 +10126,7 @@
       "created": "2026-10-22T15:51:23Z",
       "branch": "main",
       "push": "2026-11-25T23:39:00Z",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "stars": 0,
       "archived": false,
       "source": "arxiv in:readme org:NVIDIA",
@@ -10156,9 +10162,9 @@
       "name": "google-research/google-research",
       "created": "2018-10-04T18:42:48Z",
       "branch": "master",
-      "push": "2026-12-21T21:34:18Z",
-      "checked": "2026-12-29",
-      "stars": 39956,
+      "push": "2026-12-31T22:00:05Z",
+      "checked": "2027-01-02",
+      "stars": 39993,
       "archived": false,
       "source": "google-research",
       "depth": 0,
@@ -10172,7 +10178,7 @@
           "links": []
         }
       },
-      "revision": "b58316bfe718ba898b4a6f332624186b17140061",
+      "revision": "c44fd359ce786bf536bf25f1add33835474b1036",
       "first": "2026-12-29",
       "papers": [],
       "remaining": 0
@@ -67190,30 +67196,6 @@
     }
   },
   "links": {
-    "MARS-EAI/RoboFactory": [
-      1,
-      "y-y-sheng/Look-Ahead-Together-Act-Locally"
-    ],
-    "real-stanford/diffusion_policy": [
-      1,
-      "y-y-sheng/Look-Ahead-Together-Act-Locally"
-    ],
-    "TRI-ML/prismatic-vlms": [
-      1,
-      "y-y-sheng/Look-Ahead-Together-Act-Locally"
-    ],
-    "facebookresearch/vggt": [
-      1,
-      "y-y-sheng/Look-Ahead-Together-Act-Locally"
-    ],
-    "QwenLM/Qwen2.5": [
-      1,
-      "y-y-sheng/Look-Ahead-Together-Act-Locally"
-    ],
-    "facebookresearch/dinov2": [
-      1,
-      "y-y-sheng/Look-Ahead-Together-Act-Locally"
-    ],
     "google-research/big_vision": [
       1,
       "y-y-sheng/Look-Ahead-Together-Act-Locally"
@@ -67689,153 +67671,45 @@
     "DeepMC-DCVC/DCVC": [
       0,
       "arxiv:2109.15047"
+    ],
+    "mit-han-lab/streaming-llm.": [
+      0,
+      "arxiv:2309.17453"
+    ],
+    "microsoft/ToolTalk.": [
+      0,
+      "arxiv:2311.10775"
+    ],
+    "microsoft/CoML.": [
+      0,
+      "arxiv:2304.14979"
+    ],
+    "microsoft/DPSDA.": [
+      0,
+      "arxiv:2305.15560"
+    ],
+    "FMInference/H2O.": [
+      0,
+      "arxiv:2306.14048"
+    ],
+    "microsoft/SoM.": [
+      0,
+      "arxiv:2310.11441"
+    ],
+    "microsoft/PersonalizedFL.": [
+      0,
+      "arxiv:2302.13485"
+    ],
+    "microsoft/PersonalizedFL": [
+      0,
+      "arxiv:2302.13485"
+    ],
+    "llm-attacks/llm-attacks.": [
+      0,
+      "arxiv:2307.15043"
     ]
   },
   "pending": {
-    "884452470": [
-      "NVIDIA/kvpress",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "683192493": [
-      "NVIDIA/earth2mip",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "1189925573": [
-      "NVIDIA/Kumo-TS",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "999149797": [
-      "NVIDIA/GR00T-Dreams",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "1173029243": [
-      "NVIDIA/SOL-ExecBench",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "1034347645": [
-      "NVIDIA/Audio2Face-3D-Training-Framework",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "1020309620": [
-      "NVIDIA/diffusion-audio-restoration",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "1034647520": [
-      "NVIDIA/Audio2Face-3D-SDK",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "784470957": [
-      "NVIDIA/RULER",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "884321161": [
-      "NVIDIA/ngpt",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "946829547": [
-      "NVIDIA/Isaac-GR00T",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "144782044": [
-      "NVIDIA/vid2vid",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "1243714244": [
-      "NVIDIA/harmonizer",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "1277059539": [
-      "NVIDIA/Spatial-IQ",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "1076526906": [
-      "NVIDIA/OWL",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "233710742": [
-      "NVIDIA/UnsupervisedLandmarkLearning",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "979041818": [
-      "NVIDIA/whetstone",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "1376432890": [
-      "NVIDIA/swe-serve",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "1076528530": [
-      "NVIDIA/barney",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "1246936444": [
-      "NVIDIA/instant-nurec",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "1171196334": [
-      "NVIDIA/Ising-Decoding",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "1311287704": [
-      "NVIDIA/SymNMF-factors",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "1429957135": [
-      "NVIDIA/atom-game",
-      "arxiv in:readme org:NVIDIA",
-      0,
-      false
-    ],
-    "151619717": [
-      "google-research/google-research",
-      "google-research",
-      0,
-      false
-    ],
     "153201352": [
       "google-research/language",
       "google-research",
@@ -71520,6 +71394,36 @@
       "arxiv in:readme topic:reasoning",
       0,
       false
+    ],
+    "952483489": [
+      "MARS-EAI/RoboFactory",
+      "y-y-sheng/Look-Ahead-Together-Act-Locally",
+      1
+    ],
+    "610943527": [
+      "real-stanford/diffusion_policy",
+      "y-y-sheng/Look-Ahead-Together-Act-Locally",
+      1
+    ],
+    "756761504": [
+      "TRI-ML/prismatic-vlms",
+      "y-y-sheng/Look-Ahead-Together-Act-Locally",
+      1
+    ],
+    "934997412": [
+      "facebookresearch/vggt",
+      "y-y-sheng/Look-Ahead-Together-Act-Locally",
+      1
+    ],
+    "752925682": [
+      "QwenLM/Qwen3",
+      "y-y-sheng/Look-Ahead-Together-Act-Locally",
+      1
+    ],
+    "620911108": [
+      "facebookresearch/dinov2",
+      "y-y-sheng/Look-Ahead-Together-Act-Locally",
+      1
     ]
   },
   "cursors": {
@@ -73273,6 +73177,186 @@
       "2008-01-01",
       "2027-01-01",
       1
+    ],
+    [
+      "2311.04254 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2310.12583 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2303.18190 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2302.12095 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2309.17453 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2311.10775 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2306.03838 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2306.04641 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2304.14979 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2304.06906 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2308.02533 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2307.08214 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2212.11270 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2305.15560 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2307.03875 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2306.14048 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2302.05071 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2307.02486 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2310.11441 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2311.10779 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2304.08485 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2306.00890 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2310.19796 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2311.01616 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2303.17580 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2302.13485 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2302.14402 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2306.00024 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2307.15043 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
+    ],
+    [
+      "2301.10677 in:readme",
+      "2008-01-01",
+      "2027-01-02",
+      1
     ]
   ],
   "search": [
@@ -74092,6 +74176,46 @@
         "Speech": 5
       },
       "queued": 700,
+      "matches": 284
+    },
+    {
+      "day": "2027-01-02",
+      "mode": "papers",
+      "requests": 31,
+      "scanned": 377,
+      "areas": {
+        "Retrieval": 7,
+        "Coding": 6,
+        "Scientific discovery": 9,
+        "Agents": 43,
+        "Education": 1,
+        "Graph learning": 11,
+        "Language models": 24,
+        "Multimedia": 2,
+        "Spatiotemporal models": 7,
+        "Recommendation": 23,
+        "Reinforcement learning": 25,
+        "Clustering": 1,
+        "Optimization": 2,
+        "Image generation": 3,
+        "Evaluation": 36,
+        "Computer vision": 29,
+        "Programming languages": 1,
+        "Model efficiency": 39,
+        "Scientific computing": 18,
+        "Robotics": 8,
+        "Causal inference": 1,
+        "Video compression": 7,
+        "Image compression": 4,
+        "Privacy": 4,
+        "Reasoning": 2,
+        "Visualization": 2,
+        "Video generation": 6,
+        "Multimodal models": 14,
+        "Machine learning": 11,
+        "Speech": 5
+      },
+      "queued": 682,
       "matches": 284
     }
   ],
@@ -75626,6 +75750,190 @@
       "title": "Temporal Context Mining for Learned Video Compression",
       "published": "2021-11-27",
       "links": []
+    },
+    "2311.04254": {
+      "title": "Everything of Thoughts: Defying the Law of Penrose Triangle for Thought Generation",
+      "published": "2023-11-07",
+      "links": []
+    },
+    "2310.12583": {
+      "title": "Diverse Diffusion: Enhancing Image Diversity in Text-to-Image Generation",
+      "published": "2023-10-19",
+      "links": []
+    },
+    "2303.18190": {
+      "title": "Assessing Language Model Deployment with Risk Cards",
+      "published": "2023-03-31",
+      "links": []
+    },
+    "2302.12095": {
+      "title": "On the Robustness of ChatGPT: An Adversarial and Out-of-distribution Perspective",
+      "published": "2023-02-22",
+      "links": [
+        "microsoft/robustlearn"
+      ]
+    },
+    "2309.17453": {
+      "title": "Efficient Streaming Language Models with Attention Sinks",
+      "published": "2023-09-29",
+      "links": [
+        "mit-han-lab/streaming-llm."
+      ]
+    },
+    "2311.10775": {
+      "title": "ToolTalk: Evaluating Tool-Usage in a Conversational Setting",
+      "published": "2023-11-15",
+      "links": [
+        "microsoft/ToolTalk.",
+        "microsoft/ToolTalk"
+      ]
+    },
+    "2306.03838": {
+      "title": "Spherical Fourier Neural Operators: Learning Stable Dynamics on the Sphere",
+      "published": "2023-06-06",
+      "links": []
+    },
+    "2306.04641": {
+      "title": "Generalizable Low-Resource Activity Recognition with Diverse and Discriminative Representation Learning",
+      "published": "2023-05-25",
+      "links": [
+        "microsoft/robustlearn.",
+        "microsoft/robustlearn"
+      ]
+    },
+    "2304.14979": {
+      "title": "MLCopilot: Unleashing the Power of Large Language Models in Solving Machine Learning Tasks",
+      "published": "2023-04-28",
+      "links": [
+        "microsoft/CoML."
+      ]
+    },
+    "2304.06906": {
+      "title": "Swin3D: A Pretrained Transformer Backbone for 3D Indoor Scene Understanding",
+      "published": "2023-04-14",
+      "links": [
+        "microsoft/Swin3D"
+      ]
+    },
+    "2308.02533": {
+      "title": "Improving Generalization of Adversarial Training via Robust Critical Fine-Tuning",
+      "published": "2023-08-01",
+      "links": [
+        "microsoft/robustlearn.",
+        "microsoft/robustlearn"
+      ]
+    },
+    "2307.08214": {
+      "title": "Forward Laplacian: A New Computational Framework for Neural Network-based Variational Monte Carlo",
+      "published": "2023-07-17",
+      "links": []
+    },
+    "2212.11270": {
+      "title": "Generalized Decoding for Pixel, Image, and Language",
+      "published": "2022-12-21",
+      "links": []
+    },
+    "2305.15560": {
+      "title": "Differentially Private Synthetic Data via Foundation Model APIs 1: Images",
+      "published": "2023-05-24",
+      "links": [
+        "microsoft/DPSDA."
+      ]
+    },
+    "2307.03875": {
+      "title": "Large Language Models for Supply Chain Optimization",
+      "published": "2023-07-08",
+      "links": []
+    },
+    "2306.14048": {
+      "title": "H$_2$O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models",
+      "published": "2023-06-24",
+      "links": [
+        "FMInference/H2O."
+      ]
+    },
+    "2302.05071": {
+      "title": "EVC: Towards Real-Time Neural Image Compression with Mask Decay",
+      "published": "2023-02-10",
+      "links": [
+        "microsoft/DCVC.",
+        "microsoft/DCVC"
+      ]
+    },
+    "2307.02486": {
+      "title": "LongNet: Scaling Transformers to 1,000,000,000 Tokens",
+      "published": "2023-07-05",
+      "links": []
+    },
+    "2310.11441": {
+      "title": "Set-of-Mark Prompting Unleashes Extraordinary Visual Grounding in GPT-4V",
+      "published": "2023-10-17",
+      "links": [
+        "microsoft/SoM."
+      ]
+    },
+    "2311.10779": {
+      "title": "Knowledge Plugins: Enhancing Large Language Models for Domain-Specific Recommendations",
+      "published": "2023-11-16",
+      "links": []
+    },
+    "2304.08485": {
+      "title": "Visual Instruction Tuning",
+      "published": "2023-04-17",
+      "links": []
+    },
+    "2306.00890": {
+      "title": "LLaVA-Med: Training a Large Language-and-Vision Assistant for Biomedicine in One Day",
+      "published": "2023-06-01",
+      "links": []
+    },
+    "2310.19796": {
+      "title": "Re-evaluating Retrosynthesis Algorithms with Syntheseus",
+      "published": "2023-10-30",
+      "links": []
+    },
+    "2311.01616": {
+      "title": "Adapting Frechet Audio Distance for Generative Music Evaluation",
+      "published": "2023-11-02",
+      "links": []
+    },
+    "2303.17580": {
+      "title": "HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face",
+      "published": "2023-03-30",
+      "links": []
+    },
+    "2302.13485": {
+      "title": "FedCLIP: Fast Generalization and Personalization for CLIP in Federated Learning",
+      "published": "2023-02-27",
+      "links": [
+        "microsoft/PersonalizedFL.",
+        "microsoft/PersonalizedFL"
+      ]
+    },
+    "2302.14402": {
+      "title": "Neural Video Compression with Diverse Contexts",
+      "published": "2023-02-28",
+      "links": [
+        "microsoft/DCVC.",
+        "microsoft/DCVC"
+      ]
+    },
+    "2306.00024": {
+      "title": "Self-Verification Improves Few-Shot Clinical Information Extraction",
+      "published": "2023-05-30",
+      "links": []
+    },
+    "2307.15043": {
+      "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
+      "published": "2023-07-27",
+      "links": [
+        "llm-attacks/llm-attacks."
+      ]
+    },
+    "2301.10677": {
+      "title": "Imitating Human Behaviour with Diffusion Models",
+      "published": "2023-01-25",
+      "links": []
     }
   },
   "visits": {
@@ -75908,7 +76216,37 @@
     "2109.07323": 90,
     "2109.10282": 90,
     "2109.15047": 90,
-    "2111.13850": 90
+    "2111.13850": 90,
+    "2311.04254": 90,
+    "2310.12583": 90,
+    "2303.18190": 90,
+    "2302.12095": 90,
+    "2309.17453": 90,
+    "2311.10775": 90,
+    "2306.03838": 90,
+    "2306.04641": 90,
+    "2304.14979": 90,
+    "2304.06906": 90,
+    "2308.02533": 90,
+    "2307.08214": 90,
+    "2212.11270": 90,
+    "2305.15560": 90,
+    "2307.03875": 90,
+    "2306.14048": 90,
+    "2302.05071": 90,
+    "2307.02486": 90,
+    "2310.11441": 90,
+    "2311.10779": 90,
+    "2304.08485": 90,
+    "2306.00890": 90,
+    "2310.19796": 90,
+    "2311.01616": 90,
+    "2303.17580": 90,
+    "2302.13485": 90,
+    "2302.14402": 90,
+    "2306.00024": 90,
+    "2307.15043": 90,
+    "2301.10677": 90
   },
   "duplicates": 69,
   "drain": {
